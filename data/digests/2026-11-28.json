@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T19:23:49.600Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "51e0eb9f7901",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "canonicalUrl": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "domain": "cs.stanford.edu",
+      "createdAt": "2026-11-28T17:53:02.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 205,
+          "comments": 31,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50680168"
+        }
+      ],
+      "normalized": 0.778,
+      "score": 8.102
+    },
+    {
+      "id": "71c7aad5f1d4",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "canonicalUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-11-28T17:45:40.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 4.896
+    },
+    {
+      "id": "f222dfc6f0d8",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "canonicalUrl": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "domain": "twitter.com",
+      "createdAt": "2026-11-28T15:55:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 270,
+          "comments": 96,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50678901"
+        }
+      ],
+      "normalized": 0.859,
+      "score": 4.037
+    },
+    {
+      "id": "6febf49b07c6",
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "canonicalUrl": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "domain": "coryalthoff.com",
+      "createdAt": "2026-11-28T16:09:11.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 43,
+          "comments": 140,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50679023"
+        }
+      ],
+      "normalized": 0.303,
+      "score": 1.535
+    },
+    {
+      "id": "787cdf12ea13",
+      "title": "AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "canonicalUrl": "https://verysane.ai/p/ai-isnt-that-dangerous",
+      "domain": "verysane.ai",
+      "createdAt": "2026-11-28T14:42:41.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 54,
+          "comments": 68,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50678186"
+        }
+      ],
+      "normalized": 0.414,
+      "score": 1.355
+    },
+    {
+      "id": "00b58e4385b8",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "canonicalUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "domain": "xinyadu.github.io",
+      "createdAt": "2026-11-28T10:37:40.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 688,
+          "comments": 229,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
+        }
+      ],
+      "normalized": 0.96,
+      "score": 1.331
+    },
+    {
+      "id": "a47ff2eccf68",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "canonicalUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "domain": "malspark.com",
+      "createdAt": "2026-11-28T11:57:04.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 179,
+          "comments": 58,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50676752"
+        }
+      ],
+      "normalized": 0.747,
+      "score": 1.313
+    },
+    {
+      "id": "be5385e90aa3",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "canonicalUrl": "https://github.com/RiccardoSottini/AffrescoUI",
+      "domain": "github.com",
+      "createdAt": "2026-11-28T14:09:39.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 59,
+          "comments": 54,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50677861"
+        }
+      ],
+      "normalized": 0.434,
+      "score": 1.232
+    },
+    {
+      "id": "bddeec819ad4",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "canonicalUrl": "https://koppar.ai/blog/lte-modem-bring-up",
+      "domain": "koppar.ai",
+      "createdAt": "2026-11-28T14:06:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 45,
+          "comments": 31,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50677822"
+        }
+      ],
+      "normalized": 0.343,
+      "score": 0.961
+    },
+    {
+      "id": "1384f5cbfba2",
+      "title": "10x faster than Spark on a laptop",
+      "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+      "canonicalUrl": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+      "domain": "krishiv.ai",
+      "createdAt": "2026-11-28T16:48:03.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 14,
+          "comments": 11,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50679459"
+        }
+      ],
+      "normalized": 0.02,
+      "score": 0.13
+    },
+    {
+      "id": "fba254ca12db",
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "canonicalUrl": "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "domain": "theguardian.com",
+      "createdAt": "2026-11-28T06:43:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 29,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50675303"
+        }
+      ],
+      "normalized": 0.141,
+      "score": 0.112
+    },
+    {
+      "id": "353a978363de",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "canonicalUrl": "https://fleetlayer.ai/",
+      "domain": "fleetlayer.ai",
+      "createdAt": "2026-11-28T08:37:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 24,
+          "comments": 16,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50675831"
+        }
+      ],
+      "normalized": 0.101,
+      "score": 0.103
+    },
+    {
+      "id": "f433b8597cc3",
+      "title": "Google adding official Google AI plan support to Pi coding agent",
+      "url": "https://github.com/earendil-works/pi/pull/12614",
+      "canonicalUrl": "https://github.com/earendil-works/pi/pull/12614",
+      "domain": "github.com",
+      "createdAt": "2026-11-28T05:42:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 28,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50675069"
+        }
+      ],
+      "normalized": 0.121,
+      "score": 0.085
+    },
+    {
+      "id": "4414b189ec4a",
+      "title": "Banks look to dump AI debt",
+      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+      "canonicalUrl": "https://semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+      "domain": "semafor.com",
+      "createdAt": "2026-11-27T20:56:17.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 38,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50671559"
+        }
+      ],
+      "normalized": 0.253,
+      "score": 0.08
+    },
+    {
+      "id": "ff6c420047b6",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "domain": "bbc.co.uk",
+      "createdAt": "2026-11-28T09:59:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 19,
+          "comments": 14,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50676233"
+        }
+      ],
+      "normalized": 0.051,
+      "score": 0.063
+    }
+  ]
+}
