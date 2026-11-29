@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T19:45:02.927Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "645f74465cdc",
+      "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+      "url": "https://arxiv.org/html/2605.10754",
+      "canonicalUrl": "https://arxiv.org/html/2605.10754",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-29T18:42:55.292Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 1,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 6.776
+    },
+    {
+      "id": "2fa5b8ed1ab2",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "canonicalUrl": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
+      "domain": "torrentfreak.com",
+      "createdAt": "2026-11-29T16:24:27.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 159,
+          "comments": 43,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50689389"
+        }
+      ],
+      "normalized": 0.731,
+      "score": 3.579
+    },
+    {
+      "id": "df7354f9899b",
+      "title": "Google account banned due to Gemini usage?",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "canonicalUrl": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "domain": "twitter.com",
+      "createdAt": "2026-11-29T14:01:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 538,
+          "comments": 339,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50687973"
+        }
+      ],
+      "normalized": 0.933,
+      "score": 2.349
+    },
+    {
+      "id": "9a9856c86d17",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "canonicalUrl": "https://hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "domain": "hirundo.io",
+      "createdAt": "2026-11-29T15:38:02.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 97,
+          "comments": 82,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50688934"
+        }
+      ],
+      "normalized": 0.577,
+      "score": 2.215
+    },
+    {
+      "id": "e32c8892af81",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "canonicalUrl": "https://pequalnp.com/pnp",
+      "domain": "pequalnp.com",
+      "createdAt": "2026-11-29T13:43:04.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 88,
+          "comments": 84,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50687817"
+        }
+      ],
+      "normalized": 0.567,
+      "score": 1.334
+    },
+    {
+      "id": "00d9fb80f81b",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "canonicalUrl": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "domain": "ailately.com",
+      "createdAt": "2026-11-29T18:28:11.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 23,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50690625"
+        }
+      ],
+      "normalized": 0.106,
+      "score": 1.246
+    },
+    {
+      "id": "319c1a171324",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "canonicalUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "domain": "github.com",
+      "createdAt": "2026-11-29T10:46:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 514,
+          "comments": 262,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50686688"
+        }
+      ],
+      "normalized": 0.913,
+      "score": 1.224
+    },
+    {
+      "id": "0af536c0cb67",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "canonicalUrl": "https://twitter.com/nixonist/status/2126542374914650114",
+      "domain": "twitter.com",
+      "createdAt": "2026-11-29T08:00:29.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 64,
+          "comments": 22,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50685907"
+        }
+      ],
+      "normalized": 0.462,
+      "score": 0.413
+    },
+    {
+      "id": "3168a8b0e795",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50685061",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-11-29T04:43:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 37,
+          "comments": 47,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50685061"
+        }
+      ],
+      "normalized": 0.288,
+      "score": 0.176
+    },
+    {
+      "id": "41acefd64c7b",
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "canonicalUrl": "https://cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "domain": "cs.virginia.edu",
+      "createdAt": "2026-11-29T04:05:39.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 23,
+          "comments": 4,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50684898"
+        }
+      ],
+      "normalized": 0.106,
+      "score": 0.06
+    },
+    {
+      "id": "51222a26b785",
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "canonicalUrl": "https://ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "domain": "ft.com",
+      "createdAt": "2026-11-29T05:24:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 19,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50688743"
+        }
+      ],
+      "normalized": 0.087,
+      "score": 0.057
+    },
+    {
+      "id": "c234aca81abe",
+      "title": "AI wiki clones are hurting your favourite wiki",
+      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "canonicalUrl": "https://wiki.arenatech.dev/ai-wiki-clones",
+      "domain": "wiki.arenatech.dev",
+      "createdAt": "2026-11-29T08:25:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 17,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50686027"
+        }
+      ],
+      "normalized": 0.058,
+      "score": 0.055
+    },
+    {
+      "id": "353a978363de",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "canonicalUrl": "https://fleetlayer.ai/",
+      "domain": "fleetlayer.ai",
+      "createdAt": "2026-11-28T08:37:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 34,
+          "comments": 21,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50675831"
+        }
+      ],
+      "normalized": 0.221,
+      "score": 0.033
+    },
+    {
+      "id": "ff6c420047b6",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "domain": "bbc.co.uk",
+      "createdAt": "2026-11-28T09:59:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 22,
+          "comments": 18,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50676233"
+        }
+      ],
+      "normalized": 0.096,
+      "score": 0.015
+    },
+    {
+      "id": "a63082a71314",
+      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "canonicalUrl": "https://nature.com/articles/d41586-026-03875-6",
+      "domain": "nature.com",
+      "createdAt": "2026-11-28T08:47:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 18,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50675878"
+        }
+      ],
+      "normalized": 0.077,
+      "score": 0.012
+    }
+  ]
+}
