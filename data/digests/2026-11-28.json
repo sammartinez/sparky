@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T19:23:49.600Z",
+  "generatedAt": "2026-11-29T05:38:11.426Z",
   "windowHours": 36,
   "stories": [
     {
@@ -20,25 +20,26 @@
         }
       ],
       "normalized": 0.778,
-      "score": 8.102
+      "score": 0.695
     },
     {
-      "id": "71c7aad5f1d4",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "canonicalUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "domain": "simonwillison.net",
-      "createdAt": "2026-11-28T17:45:40.000Z",
+      "id": "2dc2301cf149",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "canonicalUrl": "https://chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+      "domain": "chosun.com",
+      "createdAt": "2026-11-28T20:10:36.000Z",
       "appearances": [
         {
-          "source": "rss",
-          "label": "Simon Willison",
-          "points": null,
-          "comments": null
+          "source": "hn",
+          "label": "HN",
+          "points": 63,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50681538"
         }
       ],
-      "normalized": 0.5,
-      "score": 4.896
+      "normalized": 0.524,
+      "score": 0.65
     },
     {
       "id": "f222dfc6f0d8",
@@ -57,45 +58,44 @@
         }
       ],
       "normalized": 0.859,
-      "score": 4.037
+      "score": 0.604
     },
     {
-      "id": "6febf49b07c6",
-      "title": "If AI takes every job who will buy things?",
-      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "canonicalUrl": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "domain": "coryalthoff.com",
-      "createdAt": "2026-11-28T16:09:11.000Z",
+      "id": "407b7ee41633",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "canonicalUrl": "https://github.com/webbrain-one/webbrain",
+      "domain": "github.com",
+      "createdAt": "2026-11-29T02:52:45.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 43,
-          "comments": 140,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50679023"
+          "points": 22,
+          "comments": 11,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50684551"
         }
       ],
-      "normalized": 0.303,
-      "score": 1.535
+      "normalized": 0.097,
+      "score": 0.586
     },
     {
-      "id": "787cdf12ea13",
-      "title": "AI Isn't That Dangerous",
-      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-      "canonicalUrl": "https://verysane.ai/p/ai-isnt-that-dangerous",
-      "domain": "verysane.ai",
-      "createdAt": "2026-11-28T14:42:41.000Z",
+      "id": "71c7aad5f1d4",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "canonicalUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-11-28T17:45:40.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 54,
-          "comments": 68,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50678186"
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
         }
       ],
-      "normalized": 0.414,
-      "score": 1.355
+      "normalized": 0.5,
+      "score": 0.439
     },
     {
       "id": "00b58e4385b8",
@@ -114,7 +114,7 @@
         }
       ],
       "normalized": 0.96,
-      "score": 1.331
+      "score": 0.4
     },
     {
       "id": "a47ff2eccf68",
@@ -133,7 +133,26 @@
         }
       ],
       "normalized": 0.747,
-      "score": 1.313
+      "score": 0.35
+    },
+    {
+      "id": "787cdf12ea13",
+      "title": "AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "canonicalUrl": "https://verysane.ai/p/ai-isnt-that-dangerous",
+      "domain": "verysane.ai",
+      "createdAt": "2026-11-28T14:42:41.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 54,
+          "comments": 68,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50678186"
+        }
+      ],
+      "normalized": 0.414,
+      "score": 0.255
     },
     {
       "id": "be5385e90aa3",
@@ -152,7 +171,45 @@
         }
       ],
       "normalized": 0.434,
-      "score": 1.232
+      "score": 0.252
+    },
+    {
+      "id": "35d9cb5ea0d5",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat",
+      "canonicalUrl": "https://pippin.chat/",
+      "domain": "pippin.chat",
+      "createdAt": "2026-11-28T18:17:58.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 34,
+          "comments": 22,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50680411"
+        }
+      ],
+      "normalized": 0.243,
+      "score": 0.229
+    },
+    {
+      "id": "6febf49b07c6",
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "canonicalUrl": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "domain": "coryalthoff.com",
+      "createdAt": "2026-11-28T16:09:11.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 43,
+          "comments": 140,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50679023"
+        }
+      ],
+      "normalized": 0.303,
+      "score": 0.219
     },
     {
       "id": "bddeec819ad4",
@@ -171,121 +228,64 @@
         }
       ],
       "normalized": 0.343,
-      "score": 0.961
+      "score": 0.198
     },
     {
-      "id": "1384f5cbfba2",
-      "title": "10x faster than Spark on a laptop",
-      "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-      "canonicalUrl": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-      "domain": "krishiv.ai",
-      "createdAt": "2026-11-28T16:48:03.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 14,
-          "comments": 11,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50679459"
-        }
-      ],
-      "normalized": 0.02,
-      "score": 0.13
-    },
-    {
-      "id": "fba254ca12db",
-      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "canonicalUrl": "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "domain": "theguardian.com",
-      "createdAt": "2026-11-28T06:43:19.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 29,
-          "comments": 0,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50675303"
-        }
-      ],
-      "normalized": 0.141,
-      "score": 0.112
-    },
-    {
-      "id": "353a978363de",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai/",
-      "canonicalUrl": "https://fleetlayer.ai/",
-      "domain": "fleetlayer.ai",
-      "createdAt": "2026-11-28T08:37:09.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 24,
-          "comments": 16,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50675831"
-        }
-      ],
-      "normalized": 0.101,
-      "score": 0.103
-    },
-    {
-      "id": "f433b8597cc3",
-      "title": "Google adding official Google AI plan support to Pi coding agent",
-      "url": "https://github.com/earendil-works/pi/pull/12614",
-      "canonicalUrl": "https://github.com/earendil-works/pi/pull/12614",
-      "domain": "github.com",
-      "createdAt": "2026-11-28T05:42:49.000Z",
+      "id": "b7c52d6c017c",
+      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+      "url": "https://elliotbonneville.com/a-715-painting/",
+      "canonicalUrl": "https://elliotbonneville.com/a-715-painting",
+      "domain": "elliotbonneville.com",
+      "createdAt": "2026-11-28T19:55:00.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
           "points": 28,
-          "comments": 6,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50675069"
+          "comments": 29,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50681407"
         }
       ],
-      "normalized": 0.121,
-      "score": 0.085
+      "normalized": 0.126,
+      "score": 0.15
     },
     {
-      "id": "4414b189ec4a",
-      "title": "Banks look to dump AI debt",
-      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-      "canonicalUrl": "https://semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-      "domain": "semafor.com",
-      "createdAt": "2026-11-27T20:56:17.000Z",
+      "id": "8c5c3b42d42a",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "canonicalUrl": "https://tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "domain": "tomshardware.com",
+      "createdAt": "2026-11-29T02:49:46.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 38,
-          "comments": 6,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50671559"
+          "points": 13,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50684534"
         }
       ],
-      "normalized": 0.253,
-      "score": 0.08
+      "normalized": 0.019,
+      "score": 0.115
     },
     {
-      "id": "ff6c420047b6",
-      "title": "GTA 6: The AI race to clone the biggest video game for PC",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c64gn8pe5eeqo",
-      "domain": "bbc.co.uk",
-      "createdAt": "2026-11-28T09:59:57.000Z",
+      "id": "59ed202eb665",
+      "title": "Connect to a livestream and make a robot toss balls",
+      "url": "https://balltoss.comma.ai/",
+      "canonicalUrl": "https://balltoss.comma.ai/",
+      "domain": "balltoss.comma.ai",
+      "createdAt": "2026-11-28T21:07:14.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 19,
-          "comments": 14,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50676233"
+          "points": 17,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50682041"
         }
       ],
-      "normalized": 0.051,
-      "score": 0.063
+      "normalized": 0.068,
+      "score": 0.098
     }
   ]
 }
