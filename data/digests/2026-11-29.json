@@ -1,292 +1,292 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T19:45:02.927Z",
+  "generatedAt": "2026-11-30T06:11:16.443Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "645f74465cdc",
-      "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
-      "url": "https://arxiv.org/html/2605.10754",
-      "canonicalUrl": "https://arxiv.org/html/2605.10754",
+      "id": "6810a09b612a",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "url": "https://arxiv.org/abs/2611.24578",
+      "canonicalUrl": "https://arxiv.org/abs/2611.24578",
       "domain": "arxiv.org",
-      "createdAt": "2026-11-29T18:42:55.292Z",
+      "createdAt": "2026-11-30T00:00:00.000Z",
       "appearances": [
         {
-          "source": "lobsters",
-          "label": "Lobsters",
-          "points": 1,
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 52,
           "comments": 0,
-          "discussionUrl": "https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics"
+          "discussionUrl": "https://huggingface.co/papers/2611.24578"
         }
       ],
-      "normalized": 0.5,
-      "score": 6.776
+      "normalized": 0.963,
+      "score": 2.187
     },
     {
-      "id": "2fa5b8ed1ab2",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "canonicalUrl": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
-      "domain": "torrentfreak.com",
-      "createdAt": "2026-11-29T16:24:27.000Z",
+      "id": "383c2b17bfbc",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "url": "https://arxiv.org/abs/2611.35081",
+      "canonicalUrl": "https://arxiv.org/abs/2611.35081",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 51,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.35081"
+        }
+      ],
+      "normalized": 0.926,
+      "score": 2.103
+    },
+    {
+      "id": "836390a42111",
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "url": "https://arxiv.org/abs/2611.32172",
+      "canonicalUrl": "https://arxiv.org/abs/2611.32172",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 28,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.32172"
+        }
+      ],
+      "normalized": 0.852,
+      "score": 1.935
+    },
+    {
+      "id": "bff1c51cc215",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "canonicalUrl": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "domain": "videocardz.com",
+      "createdAt": "2026-11-30T00:53:27.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 159,
-          "comments": 43,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50689389"
+          "points": 130,
+          "comments": 65,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50694304"
         }
       ],
-      "normalized": 0.731,
-      "score": 3.579
+      "normalized": 0.673,
+      "score": 1.881
     },
     {
-      "id": "df7354f9899b",
-      "title": "Google account banned due to Gemini usage?",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "canonicalUrl": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "domain": "twitter.com",
-      "createdAt": "2026-11-29T14:01:07.000Z",
+      "id": "c41f582b0818",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "url": "https://arxiv.org/abs/2611.37375",
+      "canonicalUrl": "https://arxiv.org/abs/2611.37375",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 538,
-          "comments": 339,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50687973"
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 26,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.37375"
         }
       ],
-      "normalized": 0.933,
-      "score": 2.349
+      "normalized": 0.815,
+      "score": 1.851
     },
     {
-      "id": "9a9856c86d17",
-      "title": "Perplexity and Cloudflare decision models carry China bias",
-      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "canonicalUrl": "https://hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "domain": "hirundo.io",
-      "createdAt": "2026-11-29T15:38:02.000Z",
+      "id": "d8155ccb000d",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.34703",
+      "canonicalUrl": "https://arxiv.org/abs/2611.34703",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 97,
-          "comments": 82,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50688934"
-        }
-      ],
-      "normalized": 0.577,
-      "score": 2.215
-    },
-    {
-      "id": "e32c8892af81",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
-      "canonicalUrl": "https://pequalnp.com/pnp",
-      "domain": "pequalnp.com",
-      "createdAt": "2026-11-29T13:43:04.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 88,
-          "comments": 84,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50687817"
-        }
-      ],
-      "normalized": 0.567,
-      "score": 1.334
-    },
-    {
-      "id": "00d9fb80f81b",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "canonicalUrl": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "domain": "ailately.com",
-      "createdAt": "2026-11-29T18:28:11.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
+          "source": "hf",
+          "label": "HF Papers",
           "points": 23,
-          "comments": 1,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50690625"
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.34703"
         }
       ],
-      "normalized": 0.106,
-      "score": 1.246
+      "normalized": 0.778,
+      "score": 1.767
     },
     {
-      "id": "319c1a171324",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "canonicalUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "id": "d29d74c6430c",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "canonicalUrl": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "domain": "joshuawolk.com",
+      "createdAt": "2026-11-29T23:39:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 261,
+          "comments": 111,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50693649"
+        }
+      ],
+      "normalized": 0.827,
+      "score": 1.746
+    },
+    {
+      "id": "b08ff8c68a2c",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "url": "https://arxiv.org/abs/2611.29912",
+      "canonicalUrl": "https://arxiv.org/abs/2611.29912",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 21,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.29912"
+        }
+      ],
+      "normalized": 0.741,
+      "score": 1.683
+    },
+    {
+      "id": "5a2ccbb84ee9",
+      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+      "url": "https://arxiv.org/abs/2611.34043",
+      "canonicalUrl": "https://arxiv.org/abs/2611.34043",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 14,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.34043"
+        }
+      ],
+      "normalized": 0.704,
+      "score": 1.598
+    },
+    {
+      "id": "6542b3c9f059",
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "canonicalUrl": "https://arxiv.org/abs/2611.33896",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T01:08:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 82,
+          "comments": 13,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50694426"
+        }
+      ],
+      "normalized": 0.51,
+      "score": 1.519
+    },
+    {
+      "id": "c86668c7fe20",
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "url": "https://arxiv.org/abs/2611.35765",
+      "canonicalUrl": "https://arxiv.org/abs/2611.35765",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.35765"
+        }
+      ],
+      "normalized": 0.593,
+      "score": 1.346
+    },
+    {
+      "id": "f8c160f93a9d",
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "url": "https://arxiv.org/abs/2611.32016",
+      "canonicalUrl": "https://arxiv.org/abs/2611.32016",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.32016"
+        }
+      ],
+      "normalized": 0.593,
+      "score": 1.346
+    },
+    {
+      "id": "1af241637b31",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "canonicalUrl": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
       "domain": "github.com",
-      "createdAt": "2026-11-29T10:46:31.000Z",
+      "createdAt": "2026-11-29T21:46:02.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 514,
-          "comments": 262,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50686688"
+          "points": 287,
+          "comments": 185,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50692564"
         }
       ],
-      "normalized": 0.913,
-      "score": 1.224
+      "normalized": 0.856,
+      "score": 1.259
     },
     {
-      "id": "0af536c0cb67",
-      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-      "url": "https://twitter.com/nixonist/status/2126542374914650114",
-      "canonicalUrl": "https://twitter.com/nixonist/status/2126542374914650114",
-      "domain": "twitter.com",
-      "createdAt": "2026-11-29T08:00:29.000Z",
+      "id": "3fac4f2c40ab",
+      "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+      "url": "https://arxiv.org/abs/2611.36484",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36484",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 64,
-          "comments": 22,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50685907"
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.36484"
         }
       ],
-      "normalized": 0.462,
-      "score": 0.413
+      "normalized": 0.519,
+      "score": 1.178
     },
     {
-      "id": "3168a8b0e795",
-      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-      "url": "https://news.ycombinator.com/item?id=50685061",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=50685061",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-11-29T04:43:45.000Z",
+      "id": "88d41221c75a",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "url": "https://arxiv.org/abs/2611.36564",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36564",
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-30T00:00:00.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 37,
-          "comments": 47,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50685061"
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.36564"
         }
       ],
-      "normalized": 0.288,
-      "score": 0.176
-    },
-    {
-      "id": "41acefd64c7b",
-      "title": "Learning Smalltalk with AI after reading a 1981 paper",
-      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
-      "canonicalUrl": "https://cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
-      "domain": "cs.virginia.edu",
-      "createdAt": "2026-11-29T04:05:39.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 23,
-          "comments": 4,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50684898"
-        }
-      ],
-      "normalized": 0.106,
-      "score": 0.06
-    },
-    {
-      "id": "51222a26b785",
-      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
-      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-      "canonicalUrl": "https://ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-      "domain": "ft.com",
-      "createdAt": "2026-11-29T05:24:19.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 19,
-          "comments": 5,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50688743"
-        }
-      ],
-      "normalized": 0.087,
-      "score": 0.057
-    },
-    {
-      "id": "c234aca81abe",
-      "title": "AI wiki clones are hurting your favourite wiki",
-      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
-      "canonicalUrl": "https://wiki.arenatech.dev/ai-wiki-clones",
-      "domain": "wiki.arenatech.dev",
-      "createdAt": "2026-11-29T08:25:26.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 17,
-          "comments": 5,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50686027"
-        }
-      ],
-      "normalized": 0.058,
-      "score": 0.055
-    },
-    {
-      "id": "353a978363de",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai/",
-      "canonicalUrl": "https://fleetlayer.ai/",
-      "domain": "fleetlayer.ai",
-      "createdAt": "2026-11-28T08:37:09.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 34,
-          "comments": 21,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50675831"
-        }
-      ],
-      "normalized": 0.221,
-      "score": 0.033
-    },
-    {
-      "id": "ff6c420047b6",
-      "title": "GTA 6: The AI race to clone the biggest video game for PC",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c64gn8pe5eeqo",
-      "domain": "bbc.co.uk",
-      "createdAt": "2026-11-28T09:59:57.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 22,
-          "comments": 18,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50676233"
-        }
-      ],
-      "normalized": 0.096,
-      "score": 0.015
-    },
-    {
-      "id": "a63082a71314",
-      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6",
-      "canonicalUrl": "https://nature.com/articles/d41586-026-03875-6",
-      "domain": "nature.com",
-      "createdAt": "2026-11-28T08:47:48.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 18,
-          "comments": 6,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50675878"
-        }
-      ],
-      "normalized": 0.077,
-      "score": 0.012
+      "normalized": 0.519,
+      "score": 1.178
     }
   ]
 }
