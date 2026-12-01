@@ -1,0 +1,290 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T00:44:27.056Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "56333e76468c",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "canonicalUrl": "https://cirg.org/statements/1?dedupe=",
+      "domain": "cirg.org",
+      "createdAt": "2026-11-30T22:55:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 225,
+          "comments": 147,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50707834"
+        }
+      ],
+      "normalized": 0.752,
+      "score": 6.751
+    },
+    {
+      "id": "e093bb0035b6",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "canonicalUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "domain": "huggingface.co",
+      "createdAt": "2026-11-30T22:15:02.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Hugging Face",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 3.349
+    },
+    {
+      "id": "3b019f59db59",
+      "title": "Opus 5.5 is the most condescending model",
+      "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+      "canonicalUrl": "https://micjm.com/blog/opus-5.5-most-condescending",
+      "domain": "micjm.com",
+      "createdAt": "2026-11-30T22:54:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 48,
+          "comments": 50,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50707829"
+        }
+      ],
+      "normalized": 0.353,
+      "score": 3.155
+    },
+    {
+      "id": "c66d4d19a424",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "canonicalUrl": "https://crowdgpt.net/",
+      "domain": "crowdgpt.net",
+      "createdAt": "2026-11-30T19:48:01.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 277,
+          "comments": 108,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50705136"
+        }
+      ],
+      "normalized": 0.789,
+      "score": 2.414
+    },
+    {
+      "id": "7aea384b326d",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "canonicalUrl": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+      "domain": "openai.com",
+      "createdAt": "2026-12-01T00:22:15.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 18,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50708911"
+        }
+      ],
+      "normalized": 0.083,
+      "score": 1.75
+    },
+    {
+      "id": "88174a0783cc",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "canonicalUrl": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "domain": "careersatdoordash.com",
+      "createdAt": "2026-11-30T18:11:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 173,
+          "comments": 157,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50703563"
+        }
+      ],
+      "normalized": 0.699,
+      "score": 1.471
+    },
+    {
+      "id": "a034944dd9a6",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "canonicalUrl": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "domain": "twitter.com",
+      "createdAt": "2026-11-30T15:41:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 501,
+          "comments": 695,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50701252"
+        }
+      ],
+      "normalized": 0.925,
+      "score": 1.225
+    },
+    {
+      "id": "1ce9d49b2793",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "canonicalUrl": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "domain": "newsletter.maartengrootendorst.com",
+      "createdAt": "2026-11-30T16:45:17.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 154,
+          "comments": 22,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50702171"
+        }
+      ],
+      "normalized": 0.677,
+      "score": 1.075
+    },
+    {
+      "id": "f4035bcc72c4",
+      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "canonicalUrl": "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "domain": "theguardian.com",
+      "createdAt": "2026-11-30T18:46:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 53,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50704044"
+        }
+      ],
+      "normalized": 0.383,
+      "score": 0.916
+    },
+    {
+      "id": "74bd35bb1a96",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "canonicalUrl": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "domain": "claude.com",
+      "createdAt": "2026-11-30T15:52:05.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 139,
+          "comments": 53,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50701430"
+        }
+      ],
+      "normalized": 0.639,
+      "score": 0.871
+    },
+    {
+      "id": "aaf7a170ff7e",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "canonicalUrl": "https://weights-as-code.pages.dev/",
+      "domain": "weights-as-code.pages.dev",
+      "createdAt": "2026-11-30T13:00:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 474,
+          "comments": 154,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50699217"
+        }
+      ],
+      "normalized": 0.917,
+      "score": 0.821
+    },
+    {
+      "id": "bb62c582697b",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "canonicalUrl": "https://github.com/QuixiAI/nvdriver",
+      "domain": "github.com",
+      "createdAt": "2026-11-30T12:24:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 779,
+          "comments": 391,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50698903"
+        }
+      ],
+      "normalized": 0.97,
+      "score": 0.805
+    },
+    {
+      "id": "a4f0bd60150e",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "canonicalUrl": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+      "domain": "reddit.com",
+      "createdAt": "2026-11-30T12:09:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1026,
+          "comments": 348,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50698797"
+        }
+      ],
+      "normalized": 0.992,
+      "score": 0.798
+    },
+    {
+      "id": "4dbb5820bd85",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "canonicalUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "domain": "huggingface.co",
+      "createdAt": "2026-11-30T16:17:39.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Hugging Face",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.733
+    },
+    {
+      "id": "aca57ea8df87",
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "canonicalUrl": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "domain": "geohot.github.io",
+      "createdAt": "2026-11-30T12:56:40.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 193,
+          "comments": 211,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50699176"
+        }
+      ],
+      "normalized": 0.729,
+      "score": 0.648
+    }
+  ]
+}
