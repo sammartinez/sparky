@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T14:16:58.739Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "8240c66d1894",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "canonicalUrl": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "domain": "lkml.iu.edu",
+      "createdAt": "2026-12-01T12:13:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 137,
+          "comments": 88,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50713966"
+        }
+      ],
+      "normalized": 0.596,
+      "score": 4.773
+    },
+    {
+      "id": "11cdfbad29b1",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "canonicalUrl": "https://draftmux.raine.dev/",
+      "domain": "draftmux.raine.dev",
+      "createdAt": "2026-12-01T11:29:50.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 81,
+          "comments": 24,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50713581"
+        }
+      ],
+      "normalized": 0.462,
+      "score": 2.756
+    },
+    {
+      "id": "00d0ad161b5f",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "canonicalUrl": "https://hetzner.com/ai/inference-api",
+      "domain": "hetzner.com",
+      "createdAt": "2026-12-01T08:51:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 329,
+          "comments": 118,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50712416"
+        }
+      ],
+      "normalized": 0.837,
+      "score": 2.269
+    },
+    {
+      "id": "79b71893e69d",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "canonicalUrl": "https://blog.cloudflare.com/open-clairic",
+      "domain": "blog.cloudflare.com",
+      "createdAt": "2026-12-01T03:08:58.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 223,
+          "comments": 46,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50710269"
+        }
+      ],
+      "normalized": 0.721,
+      "score": 0.7
+    },
+    {
+      "id": "39fab10158b0",
+      "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+      "url": "https://arxiv.org/abs/2611.41506",
+      "canonicalUrl": "https://arxiv.org/abs/2611.41506",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 26,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.41506"
+        }
+      ],
+      "normalized": 0.9,
+      "score": 0.593
+    },
+    {
+      "id": "0e3bf56e0ae9",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "canonicalUrl": "https://cirg.org/statements/1",
+      "domain": "cirg.org",
+      "createdAt": "2026-11-30T22:55:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 725,
+          "comments": 374,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50707834"
+        }
+      ],
+      "normalized": 0.971,
+      "score": 0.57
+    },
+    {
+      "id": "c048700c3ece",
+      "title": "It seems a Gemini ban might not be limited to just Gemini",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "canonicalUrl": "https://flaviocopes.com/google-ai-account-bans",
+      "domain": "flaviocopes.com",
+      "createdAt": "2026-12-01T08:57:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 39,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50712458"
+        }
+      ],
+      "normalized": 0.202,
+      "score": 0.56
+    },
+    {
+      "id": "23f82bb85c61",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2611.41879",
+      "canonicalUrl": "https://arxiv.org/abs/2611.41879",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 23,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.41879"
+        }
+      ],
+      "normalized": 0.85,
+      "score": 0.56
+    },
+    {
+      "id": "e6bbe623052b",
+      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      "url": "https://arxiv.org/abs/2611.39431",
+      "canonicalUrl": "https://arxiv.org/abs/2611.39431",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.39431"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 0.461
+    },
+    {
+      "id": "86eb851954be",
+      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+      "url": "https://arxiv.org/abs/2611.40952",
+      "canonicalUrl": "https://arxiv.org/abs/2611.40952",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.40952"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 0.461
+    },
+    {
+      "id": "7b01205b9cf0",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "canonicalUrl": "https://bel.belfortlabs.com/",
+      "domain": "bel.belfortlabs.com",
+      "createdAt": "2026-11-30T22:27:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 217,
+          "comments": 87,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50707490"
+        }
+      ],
+      "normalized": 0.702,
+      "score": 0.393
+    },
+    {
+      "id": "e9c442fefb38",
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "url": "https://arxiv.org/abs/2611.39694",
+      "canonicalUrl": "https://arxiv.org/abs/2611.39694",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.39694"
+        }
+      ],
+      "normalized": 0.55,
+      "score": 0.362
+    },
+    {
+      "id": "9b7f048743a0",
+      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
+      "url": "https://arxiv.org/abs/2611.36487",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36487",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.36487"
+        }
+      ],
+      "normalized": 0.55,
+      "score": 0.362
+    },
+    {
+      "id": "cd90b027349f",
+      "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
+      "url": "https://arxiv.org/abs/2611.40544",
+      "canonicalUrl": "https://arxiv.org/abs/2611.40544",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 7,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.40544"
+        }
+      ],
+      "normalized": 0.525,
+      "score": 0.346
+    },
+    {
+      "id": "4f6cf3977322",
+      "title": "From one Claude Code session to a team of agents",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "canonicalUrl": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "domain": "rjcorwin.github.io",
+      "createdAt": "2026-12-01T02:30:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 53,
+          "comments": 16,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50710011"
+        }
+      ],
+      "normalized": 0.375,
+      "score": 0.334
+    }
+  ]
+}
