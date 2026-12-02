@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T09:51:39.173Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "15bdad2e1628",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "canonicalUrl": "https://deepmind.google/models/gemma/cellgemma",
+      "domain": "deepmind.google",
+      "createdAt": "2026-12-02T08:41:23.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 83,
+          "comments": 12,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50726701"
+        }
+      ],
+      "normalized": 0.446,
+      "score": 5.581
+    },
+    {
+      "id": "ebc711ec638f",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "url": "https://arxiv.org/abs/2612.02428",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02428",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 104,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02428"
+        }
+      ],
+      "normalized": 0.975,
+      "score": 1.137
+    },
+    {
+      "id": "a4e36b23cff6",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02442",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 84,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02442"
+        }
+      ],
+      "normalized": 0.95,
+      "score": 1.107
+    },
+    {
+      "id": "4387ab13e58f",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901",
+      "canonicalUrl": "https://arxiv.org/abs/2611.41901",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 59,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.41901"
+        }
+      ],
+      "normalized": 0.925,
+      "score": 1.078
+    },
+    {
+      "id": "218225b68161",
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "url": "https://arxiv.org/abs/2612.02356",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02356",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 55,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02356"
+        }
+      ],
+      "normalized": 0.9,
+      "score": 1.049
+    },
+    {
+      "id": "7a277ab1cb53",
+      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+      "url": "https://arxiv.org/abs/2612.02084",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02084",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 52,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02084"
+        }
+      ],
+      "normalized": 0.875,
+      "score": 1.02
+    },
+    {
+      "id": "39c9873c9256",
+      "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.02452",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02452",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 30,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02452"
+        }
+      ],
+      "normalized": 0.825,
+      "score": 0.962
+    },
+    {
+      "id": "a18f28aab77c",
+      "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+      "url": "https://arxiv.org/abs/2612.02077",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02077",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 24,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02077"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 0.933
+    },
+    {
+      "id": "60cad66c89e8",
+      "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+      "url": "https://arxiv.org/abs/2611.39488",
+      "canonicalUrl": "https://arxiv.org/abs/2611.39488",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 19,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.39488"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 0.816
+    },
+    {
+      "id": "a4404659ad7b",
+      "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
+      "url": "https://arxiv.org/abs/2611.35509",
+      "canonicalUrl": "https://arxiv.org/abs/2611.35509",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 17,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.35509"
+        }
+      ],
+      "normalized": 0.675,
+      "score": 0.787
+    },
+    {
+      "id": "fb5adf67b0ba",
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2612.01681",
+      "canonicalUrl": "https://arxiv.org/abs/2612.01681",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.01681"
+        }
+      ],
+      "normalized": 0.65,
+      "score": 0.758
+    },
+    {
+      "id": "6deb49d1d8ed",
+      "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.02012",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02012",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02012"
+        }
+      ],
+      "normalized": 0.625,
+      "score": 0.729
+    },
+    {
+      "id": "d412cdb5e1b7",
+      "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+      "url": "https://arxiv.org/abs/2612.01696",
+      "canonicalUrl": "https://arxiv.org/abs/2612.01696",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 7,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.01696"
+        }
+      ],
+      "normalized": 0.575,
+      "score": 0.67
+    },
+    {
+      "id": "8b6c7e98b9de",
+      "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+      "url": "https://arxiv.org/abs/2612.00985",
+      "canonicalUrl": "https://arxiv.org/abs/2612.00985",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 5,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.00985"
+        }
+      ],
+      "normalized": 0.525,
+      "score": 0.612
+    },
+    {
+      "id": "2fab1b5d17b3",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "canonicalUrl": "https://aboutamazon.com/amazon-ergo",
+      "domain": "aboutamazon.com",
+      "createdAt": "2026-12-01T17:52:30.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1468,
+          "comments": 594,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50718402"
+        }
+      ],
+      "normalized": 0.98,
+      "score": 0.54
+    }
+  ]
+}
