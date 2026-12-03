@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T14:13:41.216Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "e095c6061f0d",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "canonicalUrl": "https://ai-killchain.airwars.org/",
+      "domain": "ai-killchain.airwars.org",
+      "createdAt": "2026-12-03T08:18:38.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 342,
+          "comments": 241,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50742477"
+        }
+      ],
+      "normalized": 0.849,
+      "score": 2.05
+    },
+    {
+      "id": "69a7a6e56b25",
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "canonicalUrl": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+      "domain": "ut-infraai.github.io",
+      "createdAt": "2026-12-03T03:55:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 215,
+          "comments": 53,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50740535"
+        }
+      ],
+      "normalized": 0.72,
+      "score": 0.787
+    },
+    {
+      "id": "89c5d2b005a4",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "canonicalUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-03T05:01:31.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Hugging Face",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.646
+    },
+    {
+      "id": "a0e72f2267fd",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "url": "https://arxiv.org/abs/2612.04359",
+      "canonicalUrl": "https://arxiv.org/abs/2612.04359",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 39,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.04359"
+        }
+      ],
+      "normalized": 0.925,
+      "score": 0.613
+    },
+    {
+      "id": "c97fd8335c8e",
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "url": "https://arxiv.org/abs/2612.02018",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02018",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 31,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02018"
+        }
+      ],
+      "normalized": 0.875,
+      "score": 0.58
+    },
+    {
+      "id": "83a32a73842e",
+      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+      "url": "https://arxiv.org/abs/2612.02632",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02632",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 25,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02632"
+        }
+      ],
+      "normalized": 0.85,
+      "score": 0.564
+    },
+    {
+      "id": "bec590f67933",
+      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+      "url": "https://arxiv.org/abs/2612.04228",
+      "canonicalUrl": "https://arxiv.org/abs/2612.04228",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.04228"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 0.497
+    },
+    {
+      "id": "902bface9520",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "canonicalUrl": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "domain": "lists.zx2c4.com",
+      "createdAt": "2026-12-02T21:26:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 897,
+          "comments": 202,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50736464"
+        }
+      ],
+      "normalized": 0.957,
+      "score": 0.487
+    },
+    {
+      "id": "076a2847d436",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "canonicalUrl": "https://dwarkesh.com/p/no-internal-external-gap",
+      "domain": "dwarkesh.com",
+      "createdAt": "2026-12-02T20:28:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 802,
+          "comments": 515,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50735572"
+        }
+      ],
+      "normalized": 0.946,
+      "score": 0.441
+    },
+    {
+      "id": "aeea3f67a89f",
+      "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+      "url": "https://arxiv.org/abs/2611.36547",
+      "canonicalUrl": "https://arxiv.org/abs/2611.36547",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 6,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.36547"
+        }
+      ],
+      "normalized": 0.65,
+      "score": 0.431
+    },
+    {
+      "id": "79e7e68fa480",
+      "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+      "url": "https://arxiv.org/abs/2612.00098",
+      "canonicalUrl": "https://arxiv.org/abs/2612.00098",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 5,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.00098"
+        }
+      ],
+      "normalized": 0.625,
+      "score": 0.414
+    },
+    {
+      "id": "c1929d823f6f",
+      "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+      "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+      "canonicalUrl": "https://maccus.fr/en/icecat-openai-lawsuit",
+      "domain": "maccus.fr",
+      "createdAt": "2026-12-03T10:20:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 30,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50743541"
+        }
+      ],
+      "normalized": 0.086,
+      "score": 0.354
+    },
+    {
+      "id": "5051fa412fc3",
+      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+      "url": "https://arxiv.org/abs/2611.39516",
+      "canonicalUrl": "https://arxiv.org/abs/2611.39516",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.39516"
+        }
+      ],
+      "normalized": 0.525,
+      "score": 0.348
+    },
+    {
+      "id": "5dfc7028f20d",
+      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.03790",
+      "canonicalUrl": "https://arxiv.org/abs/2612.03790",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.03790"
+        }
+      ],
+      "normalized": 0.525,
+      "score": 0.348
+    },
+    {
+      "id": "52e11ecf9285",
+      "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+      "url": "https://arxiv.org/abs/2611.31891",
+      "canonicalUrl": "https://arxiv.org/abs/2611.31891",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.31891"
+        }
+      ],
+      "normalized": 0.525,
+      "score": 0.348
+    }
+  ]
+}
