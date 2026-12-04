@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T12:57:11.088Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "6d1c89afe915",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "canonicalUrl": "https://timdbg.com/posts/dbgos-actor-model",
+      "domain": "timdbg.com",
+      "createdAt": "2026-12-04T09:34:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 91,
+          "comments": 31,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50758542"
+        }
+      ],
+      "normalized": 0.52,
+      "score": 2.513
+    },
+    {
+      "id": "25e8d7178483",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "canonicalUrl": "https://noemamag.com/intellectual-debt-after-generative-ai",
+      "domain": "noemamag.com",
+      "createdAt": "2026-12-04T07:24:44.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 225,
+          "comments": 196,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50757517"
+        }
+      ],
+      "normalized": 0.73,
+      "score": 1.923
+    },
+    {
+      "id": "0f95fa92ee4c",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "canonicalUrl": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "domain": "futurism.com",
+      "createdAt": "2026-12-04T04:14:12.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 274,
+          "comments": 229,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50756365"
+        }
+      ],
+      "normalized": 0.78,
+      "score": 1.091
+    },
+    {
+      "id": "d7c31a933606",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "canonicalUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-04T02:12:12.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 788,
+          "comments": 178,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50755448"
+        }
+      ],
+      "normalized": 0.95,
+      "score": 0.972
+    },
+    {
+      "id": "6adc200fb4c4",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "canonicalUrl": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "createdAt": "2026-12-04T00:55:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 667,
+          "comments": 326,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50754860"
+        }
+      ],
+      "normalized": 0.93,
+      "score": 0.802
+    },
+    {
+      "id": "3f0e92942e30",
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/abs/2612.06322",
+      "canonicalUrl": "https://arxiv.org/abs/2612.06322",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 53,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.06322"
+        }
+      ],
+      "normalized": 0.975,
+      "score": 0.749
+    },
+    {
+      "id": "f78d0196d3a3",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://arxiv.org/abs/2612.05163",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05163",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 36,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05163"
+        }
+      ],
+      "normalized": 0.95,
+      "score": 0.73
+    },
+    {
+      "id": "2d407e4dbb17",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "url": "https://arxiv.org/abs/2612.05524",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05524",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 34,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05524"
+        }
+      ],
+      "normalized": 0.925,
+      "score": 0.711
+    },
+    {
+      "id": "760215047e3e",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.06137",
+      "canonicalUrl": "https://arxiv.org/abs/2612.06137",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 28,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.06137"
+        }
+      ],
+      "normalized": 0.9,
+      "score": 0.691
+    },
+    {
+      "id": "ad1012913e8c",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.40817",
+      "canonicalUrl": "https://arxiv.org/abs/2611.40817",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 18,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.40817"
+        }
+      ],
+      "normalized": 0.825,
+      "score": 0.634
+    },
+    {
+      "id": "693a29768a27",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "url": "https://arxiv.org/abs/2612.05233",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05233",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05233"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 0.615
+    },
+    {
+      "id": "cca8d6eb4f7c",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02332",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02332"
+        }
+      ],
+      "normalized": 0.775,
+      "score": 0.595
+    },
+    {
+      "id": "00183b004892",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "canonicalUrl": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "domain": "claude.com",
+      "createdAt": "2026-12-04T00:23:05.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 182,
+          "comments": 178,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50754549"
+        }
+      ],
+      "normalized": 0.71,
+      "score": 0.572
+    },
+    {
+      "id": "8a95e39a69ca",
+      "title": "Probabilistic Transformers for Generative Models",
+      "url": "https://arxiv.org/abs/2612.05810",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05810",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 7,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05810"
+        }
+      ],
+      "normalized": 0.6,
+      "score": 0.461
+    },
+    {
+      "id": "938ee3a976e9",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "url": "https://arxiv.org/abs/2611.38866",
+      "canonicalUrl": "https://arxiv.org/abs/2611.38866",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 7,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.38866"
+        }
+      ],
+      "normalized": 0.6,
+      "score": 0.461
+    }
+  ]
+}
