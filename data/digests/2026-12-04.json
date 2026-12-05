@@ -1,26 +1,140 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T20:08:34.400Z",
+  "generatedAt": "2026-12-05T06:00:25.806Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "977b13d55e77",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "canonicalUrl": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "domain": "spectrum.ieee.org",
-      "createdAt": "2026-12-04T18:03:19.000Z",
+      "id": "2ced144ca303",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "canonicalUrl": "https://echo.ls/dots-cwc",
+      "domain": "echo.ls",
+      "createdAt": "2026-12-05T00:32:42.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 138,
-          "comments": 54,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50764475"
+          "points": 407,
+          "comments": 166,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50768834"
         }
       ],
-      "normalized": 0.595,
-      "score": 4.72
+      "normalized": 0.872,
+      "score": 2.34
+    },
+    {
+      "id": "adf0b0fa9efb",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "canonicalUrl": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "domain": "github.com",
+      "createdAt": "2026-12-05T01:56:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 144,
+          "comments": 79,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50769342"
+        }
+      ],
+      "normalized": 0.569,
+      "score": 2.214
+    },
+    {
+      "id": "4087016f96fa",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "canonicalUrl": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "domain": "github.com",
+      "createdAt": "2026-12-05T01:08:51.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 97,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50769076"
+        }
+      ],
+      "normalized": 0.514,
+      "score": 1.605
+    },
+    {
+      "id": "bcd077b20f26",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "canonicalUrl": "https://andonlabs.com/evals/mmm-bench",
+      "domain": "andonlabs.com",
+      "createdAt": "2026-12-05T01:02:50.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 46,
+          "comments": 32,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50769052"
+        }
+      ],
+      "normalized": 0.376,
+      "score": 1.145
+    },
+    {
+      "id": "0b74c056464b",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "canonicalUrl": "https://wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "domain": "wsj.com",
+      "createdAt": "2026-12-04T22:12:40.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 174,
+          "comments": 118,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50767641"
+        }
+      ],
+      "normalized": 0.615,
+      "score": 1.011
+    },
+    {
+      "id": "6359d7780e5a",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "canonicalUrl": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "domain": "newscientist.com",
+      "createdAt": "2026-12-04T22:01:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 135,
+          "comments": 18,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50767519"
+        }
+      ],
+      "normalized": 0.55,
+      "score": 0.875
+    },
+    {
+      "id": "3267369d6539",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "canonicalUrl": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "domain": "anthropic.com",
+      "createdAt": "2026-12-04T19:32:35.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 161,
+          "comments": 76,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50765700"
+        }
+      ],
+      "normalized": 0.606,
+      "score": 0.646
     },
     {
       "id": "28b623dd60bf",
@@ -39,25 +153,45 @@
         }
       ],
       "normalized": 0.884,
-      "score": 3.372
+      "score": 0.601
     },
     {
-      "id": "9d2088865661",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "canonicalUrl": "https://openai.com/index/expanding-ai-access-california-government",
-      "domain": "openai.com",
-      "createdAt": "2026-12-04T16:00:00.000Z",
+      "id": "1630ce80ae49",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "canonicalUrl": "https://artificialanalysis.ai/models/minimax-m4",
+      "domain": "artificialanalysis.ai",
+      "createdAt": "2026-12-04T20:35:27.000Z",
       "appearances": [
         {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
+          "source": "hn",
+          "label": "HN",
+          "points": 57,
+          "comments": 29,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50766453"
         }
       ],
-      "normalized": 0.5,
-      "score": 1.905
+      "normalized": 0.45,
+      "score": 0.561
+    },
+    {
+      "id": "977b13d55e77",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "canonicalUrl": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "domain": "spectrum.ieee.org",
+      "createdAt": "2026-12-04T18:03:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 138,
+          "comments": 54,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50764475"
+        }
+      ],
+      "normalized": 0.595,
+      "score": 0.518
     },
     {
       "id": "fd55e5d2d0fc",
@@ -76,25 +210,26 @@
         }
       ],
       "normalized": 0.868,
-      "score": 1.824
+      "score": 0.458
     },
     {
-      "id": "294380d1fa5d",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "canonicalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "domain": "huggingface.co",
-      "createdAt": "2026-12-04T15:30:06.000Z",
+      "id": "9f333241f43e",
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "canonicalUrl": "https://harvardmagazine.com/ai/ai-legal-responsibility",
+      "domain": "harvardmagazine.com",
+      "createdAt": "2026-12-04T19:20:57.000Z",
       "appearances": [
         {
-          "source": "rss",
-          "label": "Hugging Face",
-          "points": null,
-          "comments": null
+          "source": "hn",
+          "label": "HN",
+          "points": 49,
+          "comments": 64,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50765531"
         }
       ],
-      "normalized": 0.5,
-      "score": 1.655
+      "normalized": 0.404,
+      "score": 0.419
     },
     {
       "id": "f51f5f4dfa94",
@@ -113,178 +248,44 @@
         }
       ],
       "normalized": 0.702,
-      "score": 1.565
-    },
-    {
-      "id": "4d5642ed2a28",
-      "title": "AI Victory Conditions",
-      "url": "https://cottageindustry.ai/p/victory-conditions",
-      "canonicalUrl": "https://cottageindustry.ai/p/victory-conditions",
-      "domain": "cottageindustry.ai",
-      "createdAt": "2026-12-04T16:42:32.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 32,
-          "comments": 66,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50763235"
-        }
-      ],
-      "normalized": 0.264,
-      "score": 1.256
-    },
-    {
-      "id": "1a7d0172129d",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "canonicalUrl": "https://github.com/needlestack/lest-c64",
-      "domain": "github.com",
-      "createdAt": "2026-12-04T19:33:25.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 14,
-          "comments": 1,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50765708"
-        }
-      ],
-      "normalized": 0.066,
-      "score": 1.196
-    },
-    {
-      "id": "ae479ee5b670",
-      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "canonicalUrl": "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "domain": "cnbc.com",
-      "createdAt": "2026-12-04T18:44:07.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 15,
-          "comments": 4,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50765013"
-        }
-      ],
-      "normalized": 0.083,
-      "score": 0.91
-    },
-    {
-      "id": "b3e4163dca83",
-      "title": "Ask HN: What non-AI products are you working on?",
-      "url": "https://news.ycombinator.com/item?id=50760079",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=50760079",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-04T12:52:27.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 60,
-          "comments": 80,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50760079"
-        }
-      ],
-      "normalized": 0.438,
-      "score": 0.796
-    },
-    {
-      "id": "25e8d7178483",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "canonicalUrl": "https://noemamag.com/intellectual-debt-after-generative-ai",
-      "domain": "noemamag.com",
-      "createdAt": "2026-12-04T07:24:44.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 225,
-          "comments": 196,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50757517"
-        }
-      ],
-      "normalized": 0.73,
-      "score": 0.576
-    },
-    {
-      "id": "6d1c89afe915",
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "canonicalUrl": "https://timdbg.com/posts/dbgos-actor-model",
-      "domain": "timdbg.com",
-      "createdAt": "2026-12-04T09:34:13.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 91,
-          "comments": 31,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50758542"
-        }
-      ],
-      "normalized": 0.52,
-      "score": 0.546
-    },
-    {
-      "id": "d7c31a933606",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "canonicalUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "domain": "huggingface.co",
-      "createdAt": "2026-12-04T02:12:12.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 788,
-          "comments": 178,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50755448"
-        }
-      ],
-      "normalized": 0.95,
-      "score": 0.435
-    },
-    {
-      "id": "0f95fa92ee4c",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "canonicalUrl": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "domain": "futurism.com",
-      "createdAt": "2026-12-04T04:14:12.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 274,
-          "comments": 229,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50756365"
-        }
-      ],
-      "normalized": 0.78,
-      "score": 0.433
-    },
-    {
-      "id": "6adc200fb4c4",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "canonicalUrl": "https://drawsolve.com/blog/building-with-ai",
-      "domain": "drawsolve.com",
-      "createdAt": "2026-12-04T00:55:48.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 667,
-          "comments": 326,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50754860"
-        }
-      ],
-      "normalized": 0.93,
       "score": 0.381
+    },
+    {
+      "id": "f893e76357e9",
+      "title": "OpenAI Discloses P=BQP to Intelligence Community",
+      "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+      "canonicalUrl": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-04T20:04:12.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 33,
+          "comments": 9,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50766072"
+        }
+      ],
+      "normalized": 0.303,
+      "score": 0.349
+    },
+    {
+      "id": "9d2088865661",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "canonicalUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "domain": "openai.com",
+      "createdAt": "2026-12-04T16:00:00.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.34
     }
   ]
 }
