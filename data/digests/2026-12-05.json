@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T19:42:52.281Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "9ed20d42d186",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-05T18:13:53.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 5.29
+    },
+    {
+      "id": "5e0b8e738453",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "canonicalUrl": "https://mistral.ai/products/vibe",
+      "domain": "mistral.ai",
+      "createdAt": "2026-12-05T15:38:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 168,
+          "comments": 60,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50774578"
+        }
+      ],
+      "normalized": 0.633,
+      "score": 2.463
+    },
+    {
+      "id": "817d02069a64",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "canonicalUrl": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "domain": "ctvnews.ca",
+      "createdAt": "2026-12-05T15:34:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 66,
+          "comments": 11,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50774533"
+        }
+      ],
+      "normalized": 0.44,
+      "score": 1.676
+    },
+    {
+      "id": "dd698acc72be",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "canonicalUrl": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "domain": "reddit.com",
+      "createdAt": "2026-12-05T14:04:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 147,
+          "comments": 75,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50773686"
+        }
+      ],
+      "normalized": 0.587,
+      "score": 1.511
+    },
+    {
+      "id": "49b843588943",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "canonicalUrl": "https://xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
+      "domain": "xda-developers.com",
+      "createdAt": "2026-12-05T17:04:27.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 33,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50775498"
+        }
+      ],
+      "normalized": 0.202,
+      "score": 1.274
+    },
+    {
+      "id": "efc461748eb8",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "canonicalUrl": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "domain": "journals.sagepub.com",
+      "createdAt": "2026-12-05T14:23:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 66,
+          "comments": 19,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50773867"
+        }
+      ],
+      "normalized": 0.44,
+      "score": 1.224
+    },
+    {
+      "id": "e46dffe41dff",
+      "title": "Nepotism at Anthropic",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "canonicalUrl": "https://reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic",
+      "domain": "reddit.com",
+      "createdAt": "2026-12-05T15:16:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 43,
+          "comments": 18,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50774350"
+        }
+      ],
+      "normalized": 0.321,
+      "score": 1.122
+    },
+    {
+      "id": "fde640dfb22c",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "canonicalUrl": "https://github.com/openai/mcpfs",
+      "domain": "github.com",
+      "createdAt": "2026-12-05T13:06:08.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 85,
+          "comments": 46,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50773105"
+        }
+      ],
+      "normalized": 0.505,
+      "score": 1.046
+    },
+    {
+      "id": "7c08f69e9a61",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "canonicalUrl": "https://kidger.site/thoughts/just-know-stuff",
+      "domain": "kidger.site",
+      "createdAt": "2026-12-05T13:36:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 47,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50773386"
+        }
+      ],
+      "normalized": 0.349,
+      "score": 0.808
+    },
+    {
+      "id": "819f28e69b8a",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "canonicalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "domain": "openai.com",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 87,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50775658"
+        },
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.514,
+      "score": 0.793
+    },
+    {
+      "id": "f6f8e69ef51d",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "canonicalUrl": "https://fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "domain": "fastcompany.com",
+      "createdAt": "2026-12-05T15:23:40.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 26,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50774430"
+        }
+      ],
+      "normalized": 0.128,
+      "score": 0.465
+    },
+    {
+      "id": "97e5681464af",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "canonicalUrl": "https://github.com/jiaminres/drop-the-ffn",
+      "domain": "github.com",
+      "createdAt": "2026-12-05T12:25:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 29,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50772813"
+        }
+      ],
+      "normalized": 0.165,
+      "score": 0.299
+    },
+    {
+      "id": "42f748cf326e",
+      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "url": "https://github.com/haschka/qe",
+      "canonicalUrl": "https://github.com/haschka/qe",
+      "domain": "github.com",
+      "createdAt": "2026-12-05T14:41:55.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 13,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50774037"
+        }
+      ],
+      "normalized": 0.064,
+      "score": 0.193
+    },
+    {
+      "id": "1a7d0172129d",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "canonicalUrl": "https://github.com/needlestack/lest-c64",
+      "domain": "github.com",
+      "createdAt": "2026-12-04T19:33:25.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 125,
+          "comments": 52,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50765708"
+        }
+      ],
+      "normalized": 0.569,
+      "score": 0.16
+    },
+    {
+      "id": "12c0107f271e",
+      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+      "canonicalUrl": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+      "domain": "jessesingal.substack.com",
+      "createdAt": "2026-12-05T01:54:12.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 40,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50769329"
+        }
+      ],
+      "normalized": 0.312,
+      "score": 0.144
+    }
+  ]
+}
