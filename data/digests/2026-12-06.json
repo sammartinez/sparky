@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T19:43:17.063Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "f2d94beae2b6",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "canonicalUrl": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "domain": "hy.tencent.ai",
+      "createdAt": "2026-12-06T16:04:41.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 558,
+          "comments": 206,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50784883"
+        }
+      ],
+      "normalized": 0.951,
+      "score": 4.221
+    },
+    {
+      "id": "87d1cf356f2b",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "canonicalUrl": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-06T14:46:23.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 266,
+          "comments": 132,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50784182"
+        }
+      ],
+      "normalized": 0.804,
+      "score": 2.454
+    },
+    {
+      "id": "36c7f1e7a273",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "canonicalUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "domain": "blog.google",
+      "createdAt": "2026-12-06T17:08:35.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 45,
+          "comments": 10,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50785466"
+        }
+      ],
+      "normalized": 0.343,
+      "score": 2.219
+    },
+    {
+      "id": "ee15c5b8f713",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "canonicalUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "gist.github.com",
+      "createdAt": "2026-12-06T13:36:11.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 426,
+          "comments": 188,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
+        }
+      ],
+      "normalized": 0.912,
+      "score": 2.103
+    },
+    {
+      "id": "e7fba0029b55",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "canonicalUrl": "https://potluria.com/blog/local-models-are-good-enough-now",
+      "domain": "potluria.com",
+      "createdAt": "2026-12-06T12:32:50.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 396,
+          "comments": 340,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50783316"
+        }
+      ],
+      "normalized": 0.882,
+      "score": 1.633
+    },
+    {
+      "id": "b44dd0074b01",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://opsh.dev/",
+      "canonicalUrl": "https://opsh.dev/",
+      "domain": "opsh.dev",
+      "createdAt": "2026-12-06T17:20:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 14,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50785564"
+        }
+      ],
+      "normalized": 0.039,
+      "score": 0.275
+    },
+    {
+      "id": "96fd1773fa9b",
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "canonicalUrl": "https://openexecutive.ai/",
+      "domain": "openexecutive.ai",
+      "createdAt": "2026-12-06T03:58:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 46,
+          "comments": 62,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50780803"
+        }
+      ],
+      "normalized": 0.353,
+      "score": 0.199
+    },
+    {
+      "id": "c23d21a9c13d",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "canonicalUrl": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "domain": "koody.co.uk",
+      "createdAt": "2026-12-06T03:58:14.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 37,
+          "comments": 32,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50780801"
+        }
+      ],
+      "normalized": 0.294,
+      "score": 0.166
+    },
+    {
+      "id": "efc461748eb8",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "canonicalUrl": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "domain": "journals.sagepub.com",
+      "createdAt": "2026-12-05T14:23:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 148,
+          "comments": 59,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50773867"
+        }
+      ],
+      "normalized": 0.667,
+      "score": 0.135
+    },
+    {
+      "id": "819f28e69b8a",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "canonicalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "domain": "openai.com",
+      "createdAt": "2026-12-05T09:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 90,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50775658"
+        },
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.559,
+      "score": 0.128
+    },
+    {
+      "id": "fde640dfb22c",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "canonicalUrl": "https://github.com/openai/mcpfs",
+      "domain": "github.com",
+      "createdAt": "2026-12-05T13:06:08.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 133,
+          "comments": 59,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50773105"
+        }
+      ],
+      "normalized": 0.627,
+      "score": 0.118
+    },
+    {
+      "id": "7c08f69e9a61",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "canonicalUrl": "https://kidger.site/thoughts/just-know-stuff",
+      "domain": "kidger.site",
+      "createdAt": "2026-12-05T13:36:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 106,
+          "comments": 44,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50773386"
+        }
+      ],
+      "normalized": 0.598,
+      "score": 0.116
+    },
+    {
+      "id": "817d02069a64",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "canonicalUrl": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "domain": "ctvnews.ca",
+      "createdAt": "2026-12-05T15:34:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 82,
+          "comments": 12,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50774533"
+        }
+      ],
+      "normalized": 0.52,
+      "score": 0.113
+    },
+    {
+      "id": "49b843588943",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "canonicalUrl": "https://xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
+      "domain": "xda-developers.com",
+      "createdAt": "2026-12-05T17:04:27.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 60,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50775498"
+        }
+      ],
+      "normalized": 0.431,
+      "score": 0.103
+    },
+    {
+      "id": "e46dffe41dff",
+      "title": "Nepotism at Anthropic",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "canonicalUrl": "https://reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic",
+      "domain": "reddit.com",
+      "createdAt": "2026-12-05T15:16:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 49,
+          "comments": 18,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50774350"
+        }
+      ],
+      "normalized": 0.402,
+      "score": 0.086
+    }
+  ]
+}
