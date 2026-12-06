@@ -1,8 +1,196 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T19:42:52.281Z",
+  "generatedAt": "2026-12-06T05:50:02.845Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "6a7d365698bd",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "canonicalUrl": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "domain": "microsoft.ai",
+      "createdAt": "2026-12-06T04:03:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 83,
+          "comments": 17,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50780836"
+        }
+      ],
+      "normalized": 0.538,
+      "score": 4.944
+    },
+    {
+      "id": "25ccf90f4c6e",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "canonicalUrl": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "domain": "hatchery.build",
+      "createdAt": "2026-12-06T00:06:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 213,
+          "comments": 73,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50779419"
+        }
+      ],
+      "normalized": 0.778,
+      "score": 1.961
+    },
+    {
+      "id": "58b91e16b675",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "canonicalUrl": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "domain": "hazyresearch.stanford.edu",
+      "createdAt": "2026-12-06T02:30:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 42,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50780294"
+        }
+      ],
+      "normalized": 0.325,
+      "score": 1.595
+    },
+    {
+      "id": "4067f4c7924d",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "canonicalUrl": "https://oleksgorpynich.com/blog/claude-drone",
+      "domain": "oleksgorpynich.com",
+      "createdAt": "2026-12-05T23:13:03.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 122,
+          "comments": 35,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50778976"
+        }
+      ],
+      "normalized": 0.615,
+      "score": 1.275
+    },
+    {
+      "id": "34ef841fbb5f",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-05T23:57:34.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 1.218
+    },
+    {
+      "id": "3cf354dfaac5",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "canonicalUrl": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "domain": "lesswrong.com",
+      "createdAt": "2026-12-05T20:43:01.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 332,
+          "comments": 225,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50777628"
+        }
+      ],
+      "normalized": 0.897,
+      "score": 1.175
+    },
+    {
+      "id": "94cee7c0585c",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "canonicalUrl": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "domain": "latinamericanpost.com",
+      "createdAt": "2026-12-05T21:20:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 178,
+          "comments": 68,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50777949"
+        }
+      ],
+      "normalized": 0.718,
+      "score": 1.045
+    },
+    {
+      "id": "a388511cbc44",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-05T23:12:52.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 1.035
+    },
+    {
+      "id": "9c5bc6e00716",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "canonicalUrl": "https://ghollbeck.github.io/claude-coke-blog",
+      "domain": "ghollbeck.github.io",
+      "createdAt": "2026-12-06T00:06:27.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 40,
+          "comments": 24,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50779417"
+        }
+      ],
+      "normalized": 0.308,
+      "score": 0.776
+    },
+    {
+      "id": "f93ef65114e5",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "canonicalUrl": "https://roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "domain": "roboticscenter.ai",
+      "createdAt": "2026-12-05T22:28:18.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 53,
+          "comments": 34,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50778581"
+        }
+      ],
+      "normalized": 0.393,
+      "score": 0.702
+    },
     {
       "id": "9ed20d42d186",
       "title": "Quoting Joint statement from OpenAI and Anthropic",
@@ -19,7 +207,26 @@
         }
       ],
       "normalized": 0.5,
-      "score": 5.29
+      "score": 0.455
+    },
+    {
+      "id": "830a3bc4de5f",
+      "title": "All-Attention Transformer",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "canonicalUrl": "https://arxiv.org/abs/1907.01470",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-05T20:52:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 41,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50777717"
+        }
+      ],
+      "normalized": 0.316,
+      "score": 0.424
     },
     {
       "id": "5e0b8e738453",
@@ -38,26 +245,26 @@
         }
       ],
       "normalized": 0.633,
-      "score": 2.463
+      "score": 0.421
     },
     {
-      "id": "817d02069a64",
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "canonicalUrl": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
-      "domain": "ctvnews.ca",
-      "createdAt": "2026-12-05T15:34:07.000Z",
+      "id": "46f28dbd9349",
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+      "canonicalUrl": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good",
+      "domain": "thereader.mitpress.mit.edu",
+      "createdAt": "2026-12-06T02:04:16.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 66,
-          "comments": 11,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50774533"
+          "points": 14,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50780151"
         }
       ],
-      "normalized": 0.44,
-      "score": 1.676
+      "normalized": 0.085,
+      "score": 0.365
     },
     {
       "id": "dd698acc72be",
@@ -76,222 +283,7 @@
         }
       ],
       "normalized": 0.587,
-      "score": 1.511
-    },
-    {
-      "id": "49b843588943",
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-      "canonicalUrl": "https://xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
-      "domain": "xda-developers.com",
-      "createdAt": "2026-12-05T17:04:27.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 33,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50775498"
-        }
-      ],
-      "normalized": 0.202,
-      "score": 1.274
-    },
-    {
-      "id": "efc461748eb8",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "canonicalUrl": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "domain": "journals.sagepub.com",
-      "createdAt": "2026-12-05T14:23:49.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 66,
-          "comments": 19,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50773867"
-        }
-      ],
-      "normalized": 0.44,
-      "score": 1.224
-    },
-    {
-      "id": "e46dffe41dff",
-      "title": "Nepotism at Anthropic",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-      "canonicalUrl": "https://reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic",
-      "domain": "reddit.com",
-      "createdAt": "2026-12-05T15:16:06.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 43,
-          "comments": 18,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50774350"
-        }
-      ],
-      "normalized": 0.321,
-      "score": 1.122
-    },
-    {
-      "id": "fde640dfb22c",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "canonicalUrl": "https://github.com/openai/mcpfs",
-      "domain": "github.com",
-      "createdAt": "2026-12-05T13:06:08.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 85,
-          "comments": 46,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50773105"
-        }
-      ],
-      "normalized": 0.505,
-      "score": 1.046
-    },
-    {
-      "id": "7c08f69e9a61",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "canonicalUrl": "https://kidger.site/thoughts/just-know-stuff",
-      "domain": "kidger.site",
-      "createdAt": "2026-12-05T13:36:57.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 47,
-          "comments": 15,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50773386"
-        }
-      ],
-      "normalized": 0.349,
-      "score": 0.808
-    },
-    {
-      "id": "819f28e69b8a",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "canonicalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "domain": "openai.com",
-      "createdAt": "2026-12-05T09:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 87,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50775658"
-        },
-        {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.514,
-      "score": 0.793
-    },
-    {
-      "id": "f6f8e69ef51d",
-      "title": "AI data centers are paying up to 20x more than homebuilders for land",
-      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
-      "canonicalUrl": "https://fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
-      "domain": "fastcompany.com",
-      "createdAt": "2026-12-05T15:23:40.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 26,
-          "comments": 2,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50774430"
-        }
-      ],
-      "normalized": 0.128,
-      "score": 0.465
-    },
-    {
-      "id": "97e5681464af",
-      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-      "url": "https://github.com/jiaminres/drop-the-ffn",
-      "canonicalUrl": "https://github.com/jiaminres/drop-the-ffn",
-      "domain": "github.com",
-      "createdAt": "2026-12-05T12:25:26.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 29,
-          "comments": 2,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50772813"
-        }
-      ],
-      "normalized": 0.165,
-      "score": 0.299
-    },
-    {
-      "id": "42f748cf326e",
-      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
-      "url": "https://github.com/haschka/qe",
-      "canonicalUrl": "https://github.com/haschka/qe",
-      "domain": "github.com",
-      "createdAt": "2026-12-05T14:41:55.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 13,
-          "comments": 1,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50774037"
-        }
-      ],
-      "normalized": 0.064,
-      "score": 0.193
-    },
-    {
-      "id": "1a7d0172129d",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "canonicalUrl": "https://github.com/needlestack/lest-c64",
-      "domain": "github.com",
-      "createdAt": "2026-12-04T19:33:25.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 125,
-          "comments": 52,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50765708"
-        }
-      ],
-      "normalized": 0.569,
-      "score": 0.16
-    },
-    {
-      "id": "12c0107f271e",
-      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-      "canonicalUrl": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-      "domain": "jessesingal.substack.com",
-      "createdAt": "2026-12-05T01:54:12.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 40,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50769329"
-        }
-      ],
-      "normalized": 0.312,
-      "score": 0.144
+      "score": 0.331
     }
   ]
 }
