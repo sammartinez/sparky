@@ -1,8 +1,198 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T19:43:17.063Z",
+  "generatedAt": "2026-12-07T06:14:20.150Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "3b8c7c12b8db",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "canonicalUrl": "https://cnas.org/publications/reports/sovereign-agents",
+      "domain": "cnas.org",
+      "createdAt": "2026-12-07T03:10:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 69,
+          "comments": 48,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50790538"
+        }
+      ],
+      "normalized": 0.459,
+      "score": 2.481
+    },
+    {
+      "id": "e26e7ce24f5b",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "canonicalUrl": "https://arxiv.org/abs/2612.07890",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 29,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.07890"
+        }
+      ],
+      "normalized": 0.947,
+      "score": 2.128
+    },
+    {
+      "id": "b45446bf7794",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "url": "https://arxiv.org/abs/2612.07628",
+      "canonicalUrl": "https://arxiv.org/abs/2612.07628",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 19,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.07628"
+        }
+      ],
+      "normalized": 0.789,
+      "score": 1.773
+    },
+    {
+      "id": "712dc397109b",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "canonicalUrl": "https://arxiv.org/abs/2611.35062",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 15,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.35062"
+        }
+      ],
+      "normalized": 0.684,
+      "score": 1.537
+    },
+    {
+      "id": "597141b7e5cc",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "canonicalUrl": "https://twitter.com/game00dev/status/2129709935953076495",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-06T22:53:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 287,
+          "comments": 81,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50788769"
+        }
+      ],
+      "normalized": 0.816,
+      "score": 1.459
+    },
+    {
+      "id": "85480a1741f5",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "canonicalUrl": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-06T22:32:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 203,
+          "comments": 66,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50788570"
+        }
+      ],
+      "normalized": 0.704,
+      "score": 1.18
+    },
+    {
+      "id": "9365393c5cb8",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "canonicalUrl": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "domain": "newrepublic.com",
+      "createdAt": "2026-12-06T20:21:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 581,
+          "comments": 338,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50787332"
+        }
+      ],
+      "normalized": 0.959,
+      "score": 1.115
+    },
+    {
+      "id": "d0edc0c8ea1d",
+      "title": "Robots Should Not Start Over",
+      "url": "https://arxiv.org/abs/2612.05284",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05284",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05284"
+        }
+      ],
+      "normalized": 0.474,
+      "score": 1.064
+    },
+    {
+      "id": "af4959d56d60",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "canonicalUrl": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "domain": "reuters.com",
+      "createdAt": "2026-12-06T20:29:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 255,
+          "comments": 250,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50787397"
+        }
+      ],
+      "normalized": 0.776,
+      "score": 0.919
+    },
+    {
+      "id": "2603d008b7ae",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "canonicalUrl": "https://studybolt.ai/",
+      "domain": "studybolt.ai",
+      "createdAt": "2026-12-06T20:59:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 102,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50787683"
+        }
+      ],
+      "normalized": 0.582,
+      "score": 0.746
+    },
     {
       "id": "f2d94beae2b6",
       "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
@@ -20,279 +210,83 @@
         }
       ],
       "normalized": 0.951,
-      "score": 4.221
+      "score": 0.635
     },
     {
-      "id": "87d1cf356f2b",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "canonicalUrl": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-06T14:46:23.000Z",
+      "id": "4b3fac51bd36",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "canonicalUrl": "https://vectoral.com/blog/llm-honeypot-network",
+      "domain": "vectoral.com",
+      "createdAt": "2026-12-06T20:02:17.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 266,
-          "comments": 132,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50784182"
-        }
-      ],
-      "normalized": 0.804,
-      "score": 2.454
-    },
-    {
-      "id": "36c7f1e7a273",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "canonicalUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "domain": "blog.google",
-      "createdAt": "2026-12-06T17:08:35.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 45,
-          "comments": 10,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50785466"
-        }
-      ],
-      "normalized": 0.343,
-      "score": 2.219
-    },
-    {
-      "id": "ee15c5b8f713",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "canonicalUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "domain": "gist.github.com",
-      "createdAt": "2026-12-06T13:36:11.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 426,
-          "comments": 188,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
-        }
-      ],
-      "normalized": 0.912,
-      "score": 2.103
-    },
-    {
-      "id": "e7fba0029b55",
-      "title": "Local models are good enough now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "canonicalUrl": "https://potluria.com/blog/local-models-are-good-enough-now",
-      "domain": "potluria.com",
-      "createdAt": "2026-12-06T12:32:50.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 396,
-          "comments": 340,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50783316"
-        }
-      ],
-      "normalized": 0.882,
-      "score": 1.633
-    },
-    {
-      "id": "b44dd0074b01",
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "url": "https://opsh.dev/",
-      "canonicalUrl": "https://opsh.dev/",
-      "domain": "opsh.dev",
-      "createdAt": "2026-12-06T17:20:26.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 14,
-          "comments": 8,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50785564"
-        }
-      ],
-      "normalized": 0.039,
-      "score": 0.275
-    },
-    {
-      "id": "96fd1773fa9b",
-      "title": "Time to Replace the Managers with AI?",
-      "url": "https://openexecutive.ai",
-      "canonicalUrl": "https://openexecutive.ai/",
-      "domain": "openexecutive.ai",
-      "createdAt": "2026-12-06T03:58:28.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 46,
-          "comments": 62,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50780803"
-        }
-      ],
-      "normalized": 0.353,
-      "score": 0.199
-    },
-    {
-      "id": "c23d21a9c13d",
-      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
-      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
-      "canonicalUrl": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
-      "domain": "koody.co.uk",
-      "createdAt": "2026-12-06T03:58:14.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 37,
-          "comments": 32,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50780801"
-        }
-      ],
-      "normalized": 0.294,
-      "score": 0.166
-    },
-    {
-      "id": "efc461748eb8",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "canonicalUrl": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "domain": "journals.sagepub.com",
-      "createdAt": "2026-12-05T14:23:49.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 148,
-          "comments": 59,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50773867"
-        }
-      ],
-      "normalized": 0.667,
-      "score": 0.135
-    },
-    {
-      "id": "819f28e69b8a",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "canonicalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "domain": "openai.com",
-      "createdAt": "2026-12-05T09:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 90,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50775658"
-        },
-        {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.559,
-      "score": 0.128
-    },
-    {
-      "id": "fde640dfb22c",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "canonicalUrl": "https://github.com/openai/mcpfs",
-      "domain": "github.com",
-      "createdAt": "2026-12-05T13:06:08.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 133,
-          "comments": 59,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50773105"
-        }
-      ],
-      "normalized": 0.627,
-      "score": 0.118
-    },
-    {
-      "id": "7c08f69e9a61",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "canonicalUrl": "https://kidger.site/thoughts/just-know-stuff",
-      "domain": "kidger.site",
-      "createdAt": "2026-12-05T13:36:57.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 106,
-          "comments": 44,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50773386"
-        }
-      ],
-      "normalized": 0.598,
-      "score": 0.116
-    },
-    {
-      "id": "817d02069a64",
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "canonicalUrl": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
-      "domain": "ctvnews.ca",
-      "createdAt": "2026-12-05T15:34:07.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 82,
-          "comments": 12,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50774533"
-        }
-      ],
-      "normalized": 0.52,
-      "score": 0.113
-    },
-    {
-      "id": "49b843588943",
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-      "canonicalUrl": "https://xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
-      "domain": "xda-developers.com",
-      "createdAt": "2026-12-05T17:04:27.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 60,
-          "comments": 6,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50775498"
-        }
-      ],
-      "normalized": 0.431,
-      "score": 0.103
-    },
-    {
-      "id": "e46dffe41dff",
-      "title": "Nepotism at Anthropic",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-      "canonicalUrl": "https://reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic",
-      "domain": "reddit.com",
-      "createdAt": "2026-12-05T15:16:06.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 49,
+          "points": 92,
           "comments": 18,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50774350"
+          "discussionUrl": "https://news.ycombinator.com/item?id=50787125"
         }
       ],
-      "normalized": 0.402,
-      "score": 0.086
+      "normalized": 0.541,
+      "score": 0.599
+    },
+    {
+      "id": "be908e5445ac",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "url": "https://arxiv.org/abs/2612.03336",
+      "canonicalUrl": "https://arxiv.org/abs/2612.03336",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.03336"
+        }
+      ],
+      "normalized": 0.263,
+      "score": 0.591
+    },
+    {
+      "id": "893324f9705f",
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.06455",
+      "canonicalUrl": "https://arxiv.org/abs/2612.06455",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.06455"
+        }
+      ],
+      "normalized": 0.263,
+      "score": 0.591
+    },
+    {
+      "id": "51aa43d55502",
+      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+      "url": "https://arxiv.org/abs/2612.05783",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05783",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05783"
+        }
+      ],
+      "normalized": 0.263,
+      "score": 0.591
     }
   ]
 }
