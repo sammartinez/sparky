@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T01:00:38.059Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "52192d6e5921",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "canonicalUrl": "https://ai-circular-economy.com/",
+      "domain": "ai-circular-economy.com",
+      "createdAt": "2026-12-08T00:08:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 37,
+          "comments": 44,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50802529"
+        }
+      ],
+      "normalized": 0.239,
+      "score": 3.57
+    },
+    {
+      "id": "e5b760226359",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "canonicalUrl": "https://thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
+      "domain": "thecityreporter.nyc",
+      "createdAt": "2026-12-07T18:47:02.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 111,
+          "comments": 73,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50798847"
+        }
+      ],
+      "normalized": 0.531,
+      "score": 1.196
+    },
+    {
+      "id": "d4327896f5ce",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-07T15:39:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 142,
+          "comments": 137,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50796504"
+        }
+      ],
+      "normalized": 0.593,
+      "score": 0.747
+    },
+    {
+      "id": "35a862ba1c63",
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "canonicalUrl": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai",
+      "domain": "blog.pragmaticengineer.com",
+      "createdAt": "2026-12-07T22:04:30.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 26,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50801291"
+        }
+      ],
+      "normalized": 0.106,
+      "score": 0.6
+    },
+    {
+      "id": "d3176a8887ce",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "canonicalUrl": "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "domain": "newyorker.com",
+      "createdAt": "2026-12-07T13:37:15.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 152,
+          "comments": 125,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50795092"
+        }
+      ],
+      "normalized": 0.637,
+      "score": 0.597
+    },
+    {
+      "id": "c23e5b105743",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "canonicalUrl": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "domain": "vitalik.eth.limo",
+      "createdAt": "2026-12-07T07:08:03.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 236,
+          "comments": 96,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50792109"
+        },
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 1,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n"
+        }
+      ],
+      "normalized": 0.717,
+      "score": 0.495
+    },
+    {
+      "id": "02e219312c58",
+      "title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "canonicalUrl": "https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang",
+      "domain": "cbsnews.com",
+      "createdAt": "2026-12-07T16:51:16.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 37,
+          "comments": 7,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50797401"
+        }
+      ],
+      "normalized": 0.239,
+      "score": 0.368
+    },
+    {
+      "id": "7dc40c65088a",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "canonicalUrl": "https://doubleai.com/research/gb300-speed-on-b200-hardware",
+      "domain": "doubleai.com",
+      "createdAt": "2026-12-07T08:28:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 106,
+          "comments": 34,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50792703"
+        }
+      ],
+      "normalized": 0.522,
+      "score": 0.273
+    },
+    {
+      "id": "ff14d9a65555",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "canonicalUrl": "https://arxiv.org/abs/2612.04464",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 83,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.04464"
+        }
+      ],
+      "normalized": 0.975,
+      "score": 0.258
+    },
+    {
+      "id": "aa88497245a7",
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "url": "https://arxiv.org/abs/2612.06392",
+      "canonicalUrl": "https://arxiv.org/abs/2612.06392",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 19,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.06392"
+        }
+      ],
+      "normalized": 0.9,
+      "score": 0.238
+    },
+    {
+      "id": "8f0b39e840f1",
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "canonicalUrl": "https://schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "domain": "schneier.com",
+      "createdAt": "2026-12-07T19:26:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 20,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50799329"
+        }
+      ],
+      "normalized": 0.088,
+      "score": 0.232
+    },
+    {
+      "id": "ee15c5b8f713",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "canonicalUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "gist.github.com",
+      "createdAt": "2026-12-06T13:36:11.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1094,
+          "comments": 349,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
+        },
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.991,
+      "score": 0.219
+    },
+    {
+      "id": "0f48d6db66d9",
+      "title": "Asynchronous Agentic Poisoning",
+      "url": "https://arxiv.org/abs/2612.06851",
+      "canonicalUrl": "https://arxiv.org/abs/2612.06851",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 14,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.06851"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 0.212
+    },
+    {
+      "id": "c4b981aaf483",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "url": "https://arxiv.org/abs/2612.07941",
+      "canonicalUrl": "https://arxiv.org/abs/2612.07941",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 14,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.07941"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 0.212
+    },
+    {
+      "id": "bb6d2239bc67",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "url": "https://arxiv.org/abs/2612.02298",
+      "canonicalUrl": "https://arxiv.org/abs/2612.02298",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.02298"
+        }
+      ],
+      "normalized": 0.775,
+      "score": 0.205
+    }
+  ]
+}
