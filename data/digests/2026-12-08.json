@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T09:50:09.772Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "66498e8af092",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "url": "https://arxiv.org/abs/2612.11222",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11222",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 87,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11222"
+        }
+      ],
+      "normalized": 0.975,
+      "score": 1.141
+    },
+    {
+      "id": "ef4a665d35d1",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "url": "https://arxiv.org/abs/2612.11007",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11007",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 28,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11007"
+        }
+      ],
+      "normalized": 0.9,
+      "score": 1.053
+    },
+    {
+      "id": "cdef2e714fca",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "url": "https://arxiv.org/abs/2612.08340",
+      "canonicalUrl": "https://arxiv.org/abs/2612.08340",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 24,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.08340"
+        }
+      ],
+      "normalized": 0.875,
+      "score": 1.024
+    },
+    {
+      "id": "9f71187234a4",
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "url": "https://arxiv.org/abs/2612.06732",
+      "canonicalUrl": "https://arxiv.org/abs/2612.06732",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 18,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.06732"
+        }
+      ],
+      "normalized": 0.825,
+      "score": 0.965
+    },
+    {
+      "id": "36b582f52c6c",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "canonicalUrl": "https://zhoujingyu.com/nedo",
+      "domain": "zhoujingyu.com",
+      "createdAt": "2026-12-08T02:03:23.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 119,
+          "comments": 12,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50803387"
+        }
+      ],
+      "normalized": 0.559,
+      "score": 0.922
+    },
+    {
+      "id": "4682838198ed",
+      "title": "Nanolize Code with Agents",
+      "url": "https://arxiv.org/abs/2612.10354",
+      "canonicalUrl": "https://arxiv.org/abs/2612.10354",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.10354"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 0.878
+    },
+    {
+      "id": "9937d2e70e04",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "https://arxiv.org/abs/2611.39809",
+      "canonicalUrl": "https://arxiv.org/abs/2611.39809",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2611.39809"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 0.878
+    },
+    {
+      "id": "664af87e9b32",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "url": "https://arxiv.org/abs/2612.11533",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11533",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11533"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 0.819
+    },
+    {
+      "id": "4a06bfc5a1f7",
+      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+      "url": "https://arxiv.org/abs/2612.05684",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05684",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05684"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 0.819
+    },
+    {
+      "id": "c376931cbbf5",
+      "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.09775",
+      "canonicalUrl": "https://arxiv.org/abs/2612.09775",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 9,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.09775"
+        }
+      ],
+      "normalized": 0.65,
+      "score": 0.761
+    },
+    {
+      "id": "2060ee4e7c41",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "url": "https://arxiv.org/abs/2612.10424",
+      "canonicalUrl": "https://arxiv.org/abs/2612.10424",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 9,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.10424"
+        }
+      ],
+      "normalized": 0.65,
+      "score": 0.761
+    },
+    {
+      "id": "017656f71462",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "url": "https://arxiv.org/abs/2612.11709",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11709",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11709"
+        }
+      ],
+      "normalized": 0.625,
+      "score": 0.731
+    },
+    {
+      "id": "cbd1c882bfe6",
+      "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+      "url": "https://arxiv.org/abs/2612.00957",
+      "canonicalUrl": "https://arxiv.org/abs/2612.00957",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 7,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.00957"
+        }
+      ],
+      "normalized": 0.55,
+      "score": 0.644
+    },
+    {
+      "id": "440600b9fbba",
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "url": "https://arxiv.org/abs/2612.11071",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11071",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 5,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11071"
+        }
+      ],
+      "normalized": 0.525,
+      "score": 0.614
+    },
+    {
+      "id": "10262beebb6d",
+      "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+      "url": "https://arxiv.org/abs/2612.10944",
+      "canonicalUrl": "https://arxiv.org/abs/2612.10944",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.10944"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.585
+    }
+  ]
+}
