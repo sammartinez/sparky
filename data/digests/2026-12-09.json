@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T09:40:19.584Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "028d5d75929c",
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "url": "https://www.anthropic.com/legal/aup",
+      "canonicalUrl": "https://anthropic.com/legal/aup",
+      "domain": "anthropic.com",
+      "createdAt": "2026-12-09T06:18:25.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 49,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50819079"
+        }
+      ],
+      "normalized": 0.333,
+      "score": 1.62
+    },
+    {
+      "id": "906f91eaddff",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://arxiv.org/abs/2612.05657",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05657",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 63,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05657"
+        }
+      ],
+      "normalized": 0.975,
+      "score": 1.17
+    },
+    {
+      "id": "32f87eb073f9",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "url": "https://arxiv.org/abs/2612.12517",
+      "canonicalUrl": "https://arxiv.org/abs/2612.12517",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 47,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.12517"
+        }
+      ],
+      "normalized": 0.95,
+      "score": 1.14
+    },
+    {
+      "id": "0092603c14a9",
+      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+      "url": "https://arxiv.org/abs/2612.09718",
+      "canonicalUrl": "https://arxiv.org/abs/2612.09718",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 19,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.09718"
+        }
+      ],
+      "normalized": 0.775,
+      "score": 0.93
+    },
+    {
+      "id": "167ed9608ef8",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://arxiv.org/abs/2612.13675",
+      "canonicalUrl": "https://arxiv.org/abs/2612.13675",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 17,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.13675"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 0.9
+    },
+    {
+      "id": "ac9c77723b46",
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "url": "https://arxiv.org/abs/2612.12434",
+      "canonicalUrl": "https://arxiv.org/abs/2612.12434",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 15,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.12434"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 0.84
+    },
+    {
+      "id": "523461f2535f",
+      "title": "What Memory Do World Models Need?",
+      "url": "https://arxiv.org/abs/2612.13504",
+      "canonicalUrl": "https://arxiv.org/abs/2612.13504",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 14,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.13504"
+        }
+      ],
+      "normalized": 0.65,
+      "score": 0.78
+    },
+    {
+      "id": "c9907d58cc68",
+      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+      "url": "https://arxiv.org/abs/2612.12225",
+      "canonicalUrl": "https://arxiv.org/abs/2612.12225",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.12225"
+        }
+      ],
+      "normalized": 0.625,
+      "score": 0.75
+    },
+    {
+      "id": "3c2921f4ee40",
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "canonicalUrl": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+      "domain": "isellsoap.net",
+      "createdAt": "2026-12-09T00:33:18.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 82,
+          "comments": 103,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50816789"
+        }
+      ],
+      "normalized": 0.529,
+      "score": 0.693
+    },
+    {
+      "id": "db87bb4d5fc1",
+      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "url": "https://arxiv.org/abs/2612.06285",
+      "canonicalUrl": "https://arxiv.org/abs/2612.06285",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 11,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.06285"
+        }
+      ],
+      "normalized": 0.55,
+      "score": 0.66
+    },
+    {
+      "id": "f54a7178371d",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "https://arxiv.org/abs/2612.13684",
+      "canonicalUrl": "https://arxiv.org/abs/2612.13684",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 11,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.13684"
+        }
+      ],
+      "normalized": 0.55,
+      "score": 0.66
+    },
+    {
+      "id": "83a2979fac4c",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.11333",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11333",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 11,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11333"
+        }
+      ],
+      "normalized": 0.55,
+      "score": 0.66
+    },
+    {
+      "id": "af8e5d064b15",
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "url": "https://arxiv.org/abs/2612.11567",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11567",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 6,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11567"
+        }
+      ],
+      "normalized": 0.45,
+      "score": 0.54
+    },
+    {
+      "id": "258d6bd047a4",
+      "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+      "url": "https://arxiv.org/abs/2612.11172",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11172",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 5,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11172"
+        }
+      ],
+      "normalized": 0.4,
+      "score": 0.48
+    },
+    {
+      "id": "f241e3297966",
+      "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+      "url": "https://arxiv.org/abs/2612.11698",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11698",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11698"
+        }
+      ],
+      "normalized": 0.35,
+      "score": 0.42
+    }
+  ]
+}
