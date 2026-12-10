@@ -1,292 +1,286 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T09:40:19.584Z",
+  "generatedAt": "2026-12-10T02:00:42.618Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "028d5d75929c",
-      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-      "url": "https://www.anthropic.com/legal/aup",
-      "canonicalUrl": "https://anthropic.com/legal/aup",
-      "domain": "anthropic.com",
-      "createdAt": "2026-12-09T06:18:25.000Z",
+      "id": "88bb3f2e1967",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-09T23:56:27.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 3.995
+    },
+    {
+      "id": "eb05ed311a74",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-09T22:58:54.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 2.73
+    },
+    {
+      "id": "24dfa296ca63",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-09T22:49:53.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 2.589
+    },
+    {
+      "id": "14fd495f21ac",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "canonicalUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "domain": "blog.google",
+      "createdAt": "2026-12-09T22:38:06.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 49,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50819079"
+          "points": 70,
+          "comments": 77,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50830140"
         }
       ],
-      "normalized": 0.333,
-      "score": 1.62
+      "normalized": 0.441,
+      "score": 2.134
     },
     {
-      "id": "906f91eaddff",
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "url": "https://arxiv.org/abs/2612.05657",
-      "canonicalUrl": "https://arxiv.org/abs/2612.05657",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 63,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.05657"
-        }
-      ],
-      "normalized": 0.975,
-      "score": 1.17
-    },
-    {
-      "id": "32f87eb073f9",
-      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-      "url": "https://arxiv.org/abs/2612.12517",
-      "canonicalUrl": "https://arxiv.org/abs/2612.12517",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 47,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.12517"
-        }
-      ],
-      "normalized": 0.95,
-      "score": 1.14
-    },
-    {
-      "id": "0092603c14a9",
-      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
-      "url": "https://arxiv.org/abs/2612.09718",
-      "canonicalUrl": "https://arxiv.org/abs/2612.09718",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 19,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.09718"
-        }
-      ],
-      "normalized": 0.775,
-      "score": 0.93
-    },
-    {
-      "id": "167ed9608ef8",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "url": "https://arxiv.org/abs/2612.13675",
-      "canonicalUrl": "https://arxiv.org/abs/2612.13675",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 17,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.13675"
-        }
-      ],
-      "normalized": 0.75,
-      "score": 0.9
-    },
-    {
-      "id": "ac9c77723b46",
-      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-      "url": "https://arxiv.org/abs/2612.12434",
-      "canonicalUrl": "https://arxiv.org/abs/2612.12434",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 15,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.12434"
-        }
-      ],
-      "normalized": 0.7,
-      "score": 0.84
-    },
-    {
-      "id": "523461f2535f",
-      "title": "What Memory Do World Models Need?",
-      "url": "https://arxiv.org/abs/2612.13504",
-      "canonicalUrl": "https://arxiv.org/abs/2612.13504",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 14,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.13504"
-        }
-      ],
-      "normalized": 0.65,
-      "score": 0.78
-    },
-    {
-      "id": "c9907d58cc68",
-      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
-      "url": "https://arxiv.org/abs/2612.12225",
-      "canonicalUrl": "https://arxiv.org/abs/2612.12225",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 12,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.12225"
-        }
-      ],
-      "normalized": 0.625,
-      "score": 0.75
-    },
-    {
-      "id": "3c2921f4ee40",
-      "title": "AI made me quit my developer career",
-      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-      "canonicalUrl": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
-      "domain": "isellsoap.net",
-      "createdAt": "2026-12-09T00:33:18.000Z",
+      "id": "97ddb9f278c0",
+      "title": "The Last Boring Slide",
+      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "canonicalUrl": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "domain": "claude.ai",
+      "createdAt": "2026-12-09T22:02:28.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 82,
-          "comments": 103,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50816789"
+          "points": 77,
+          "comments": 73,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50829626"
         }
       ],
-      "normalized": 0.529,
-      "score": 0.693
+      "normalized": 0.475,
+      "score": 1.903
     },
     {
-      "id": "db87bb4d5fc1",
-      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
-      "url": "https://arxiv.org/abs/2612.06285",
-      "canonicalUrl": "https://arxiv.org/abs/2612.06285",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
+      "id": "f7fd13af6eca",
+      "title": "Nvidia 10Q",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+      "canonicalUrl": "https://sec.gov/edgar/browse?CIK=1045810",
+      "domain": "sec.gov",
+      "createdAt": "2026-12-09T22:07:02.000Z",
       "appearances": [
         {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 11,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.06285"
+          "source": "hn",
+          "label": "HN",
+          "points": 71,
+          "comments": 33,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50829695"
         }
       ],
-      "normalized": 0.55,
-      "score": 0.66
+      "normalized": 0.449,
+      "score": 1.843
     },
     {
-      "id": "f54a7178371d",
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "url": "https://arxiv.org/abs/2612.13684",
-      "canonicalUrl": "https://arxiv.org/abs/2612.13684",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
+      "id": "3251a18237ff",
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "canonicalUrl": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "domain": "bsky.app",
+      "createdAt": "2026-12-09T20:56:23.000Z",
       "appearances": [
         {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 11,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.13684"
+          "source": "hn",
+          "label": "HN",
+          "points": 84,
+          "comments": 35,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50828710"
         }
       ],
-      "normalized": 0.55,
-      "score": 0.66
+      "normalized": 0.517,
+      "score": 1.528
     },
     {
-      "id": "83a2979fac4c",
-      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
-      "url": "https://arxiv.org/abs/2612.11333",
-      "canonicalUrl": "https://arxiv.org/abs/2612.11333",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
+      "id": "7f620094f3e0",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "canonicalUrl": "https://claude.com/resources/articles/explore-artifacts",
+      "domain": "claude.com",
+      "createdAt": "2026-12-09T21:50:25.000Z",
       "appearances": [
         {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 11,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.11333"
+          "source": "hn",
+          "label": "HN",
+          "points": 41,
+          "comments": 24,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50829443"
         }
       ],
-      "normalized": 0.55,
-      "score": 0.66
+      "normalized": 0.288,
+      "score": 1.089
     },
     {
-      "id": "af8e5d064b15",
-      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
-      "url": "https://arxiv.org/abs/2612.11567",
-      "canonicalUrl": "https://arxiv.org/abs/2612.11567",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
+      "id": "6d5cae9ab628",
+      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+      "url": "https://nearauth.ai/continuous-authentication",
+      "canonicalUrl": "https://nearauth.ai/continuous-authentication",
+      "domain": "nearauth.ai",
+      "createdAt": "2026-12-09T21:57:34.000Z",
       "appearances": [
         {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 6,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.11567"
+          "source": "hn",
+          "label": "HN",
+          "points": 33,
+          "comments": 44,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50829555"
         }
       ],
-      "normalized": 0.45,
-      "score": 0.54
+      "normalized": 0.263,
+      "score": 1.028
     },
     {
-      "id": "258d6bd047a4",
-      "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
-      "url": "https://arxiv.org/abs/2612.11172",
-      "canonicalUrl": "https://arxiv.org/abs/2612.11172",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
+      "id": "4fd2cc89ad01",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "canonicalUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-09T19:14:53.000Z",
       "appearances": [
         {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 5,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.11172"
+          "source": "rss",
+          "label": "Hugging Face",
+          "points": null,
+          "comments": null
         }
       ],
-      "normalized": 0.4,
-      "score": 0.48
+      "normalized": 0.5,
+      "score": 1.005
     },
     {
-      "id": "f241e3297966",
-      "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
-      "url": "https://arxiv.org/abs/2612.11698",
-      "canonicalUrl": "https://arxiv.org/abs/2612.11698",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-09T00:00:00.000Z",
+      "id": "46b36d30aa79",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "canonicalUrl": "https://bbc.com/news/articles/cmg46px4gee7o",
+      "domain": "bbc.com",
+      "createdAt": "2026-12-09T17:06:21.000Z",
       "appearances": [
         {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 4,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.11698"
+          "source": "hn",
+          "label": "HN",
+          "points": 212,
+          "comments": 196,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50825328"
         }
       ],
-      "normalized": 0.35,
-      "score": 0.42
+      "normalized": 0.712,
+      "score": 0.965
+    },
+    {
+      "id": "ca703b2957d0",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "canonicalUrl": "https://weightspacelabs.ai/theta",
+      "domain": "weightspacelabs.ai",
+      "createdAt": "2026-12-09T14:59:58.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 486,
+          "comments": 164,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50823377"
+        }
+      ],
+      "normalized": 0.873,
+      "score": 0.861
+    },
+    {
+      "id": "d724972858ae",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50822944",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-09T14:23:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 738,
+          "comments": 700,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50822944"
+        }
+      ],
+      "normalized": 0.941,
+      "score": 0.855
+    },
+    {
+      "id": "550e879ddd76",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "canonicalUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "domain": "openai.com",
+      "createdAt": "2026-12-09T18:00:00.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.791
+    },
+    {
+      "id": "ea9365aaf40a",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "canonicalUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-09T17:04:49.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Hugging Face",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.675
     }
   ]
 }
