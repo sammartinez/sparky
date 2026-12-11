@@ -1,290 +1,292 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T12:59:46.282Z",
+  "generatedAt": "2026-12-11T05:02:09.644Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "2a964702e794",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "canonicalUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "domain": "huggingface.co",
-      "createdAt": "2026-12-10T09:18:08.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Hugging Face",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 2.184
-    },
-    {
-      "id": "e427db6d3950",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "canonicalUrl": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks",
-      "domain": "ollyconn.com",
-      "createdAt": "2026-12-10T08:34:00.000Z",
+      "id": "eccf946fc529",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "canonicalUrl": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-11T02:39:54.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 78,
-          "comments": 24,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50835309"
+          "points": 219,
+          "comments": 99,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50847856"
         }
       ],
-      "normalized": 0.471,
-      "score": 1.652
+      "normalized": 0.71,
+      "score": 4.989
     },
     {
-      "id": "9e301a2a1979",
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "canonicalUrl": "https://simonwillison.net/2026/Dec/10/claude-model-4",
-      "domain": "simonwillison.net",
-      "createdAt": "2026-12-10T07:35:15.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Simon Willison",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 1.36
-    },
-    {
-      "id": "1eeca6e0621d",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "canonicalUrl": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "domain": "sarajacobs.house.gov",
-      "createdAt": "2026-12-10T04:24:35.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 368,
-          "comments": 264,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50833479"
-        }
-      ],
-      "normalized": 0.853,
-      "score": 1.22
-    },
-    {
-      "id": "99e0292001e9",
-      "title": "Ask HN: Where Is the AI Productivity?",
-      "url": "https://news.ycombinator.com/item?id=50835699",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=50835699",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-10T09:25:20.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 29,
-          "comments": 59,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50835699"
-        }
-      ],
-      "normalized": 0.196,
-      "score": 0.89
-    },
-    {
-      "id": "e48dacd50913",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "canonicalUrl": "https://github.com/facebookresearch/universal-brain",
-      "domain": "github.com",
-      "createdAt": "2026-12-10T02:39:35.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 265,
-          "comments": 153,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50832741"
-        }
-      ],
-      "normalized": 0.814,
-      "score": 0.884
-    },
-    {
-      "id": "6e8baab3d452",
-      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-      "url": "https://arxiv.org/abs/2612.13820",
-      "canonicalUrl": "https://arxiv.org/abs/2612.13820",
+      "id": "1825652f24ef",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "canonicalUrl": "https://arxiv.org/abs/2612.17172",
       "domain": "arxiv.org",
-      "createdAt": "2026-12-10T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 111,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.13820"
-        }
-      ],
-      "normalized": 0.975,
-      "score": 0.745
-    },
-    {
-      "id": "c581b66a0838",
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold",
-      "canonicalUrl": "https://github.com/apple-aiml-research/ml-simplefold",
-      "domain": "github.com",
-      "createdAt": "2026-12-10T06:20:01.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 48,
-          "comments": 0,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50834275"
-        }
-      ],
-      "normalized": 0.363,
-      "score": 0.744
-    },
-    {
-      "id": "e2291dad6da6",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "url": "https://arxiv.org/abs/2612.11463",
-      "canonicalUrl": "https://arxiv.org/abs/2612.11463",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-10T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 80,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.11463"
-        }
-      ],
-      "normalized": 0.925,
-      "score": 0.707
-    },
-    {
-      "id": "be8d227365bc",
-      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-      "url": "https://arxiv.org/abs/2612.15097",
-      "canonicalUrl": "https://arxiv.org/abs/2612.15097",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-10T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 46,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.15097"
-        }
-      ],
-      "normalized": 0.9,
-      "score": 0.688
-    },
-    {
-      "id": "9b095186bab1",
-      "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
-      "url": "https://arxiv.org/abs/2612.14240",
-      "canonicalUrl": "https://arxiv.org/abs/2612.14240",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-10T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 30,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.14240"
-        }
-      ],
-      "normalized": 0.875,
-      "score": 0.669
-    },
-    {
-      "id": "b76d69e18fb3",
-      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
-      "url": "https://arxiv.org/abs/2612.13254",
-      "canonicalUrl": "https://arxiv.org/abs/2612.13254",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-10T00:00:00.000Z",
+      "createdAt": "2026-12-11T00:00:00.000Z",
       "appearances": [
         {
           "source": "hf",
           "label": "HF Papers",
           "points": 28,
           "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.13254"
+          "discussionUrl": "https://huggingface.co/papers/2612.17172"
         }
       ],
-      "normalized": 0.85,
-      "score": 0.65
+      "normalized": 0.95,
+      "score": 2.835
     },
     {
-      "id": "c8d023c28380",
-      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
-      "url": "https://arxiv.org/abs/2612.05870",
-      "canonicalUrl": "https://arxiv.org/abs/2612.05870",
+      "id": "bafc26aba5e4",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "url": "https://arxiv.org/abs/2612.17346",
+      "canonicalUrl": "https://arxiv.org/abs/2612.17346",
       "domain": "arxiv.org",
-      "createdAt": "2026-12-10T00:00:00.000Z",
+      "createdAt": "2026-12-11T00:00:00.000Z",
       "appearances": [
         {
           "source": "hf",
           "label": "HF Papers",
-          "points": 19,
+          "points": 15,
           "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.05870"
+          "discussionUrl": "https://huggingface.co/papers/2612.17346"
         }
       ],
-      "normalized": 0.75,
-      "score": 0.573
+      "normalized": 0.925,
+      "score": 2.76
     },
     {
-      "id": "4bd47cd23cea",
-      "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
-      "url": "https://arxiv.org/abs/2612.01540",
-      "canonicalUrl": "https://arxiv.org/abs/2612.01540",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-10T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 16,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.01540"
-        }
-      ],
-      "normalized": 0.725,
-      "score": 0.554
-    },
-    {
-      "id": "31333bd81bd6",
-      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-      "domain": "techcrunch.com",
-      "createdAt": "2026-12-10T00:38:34.000Z",
+      "id": "8b15b12db47f",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "canonicalUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+      "domain": "alignment.anthropic.com",
+      "createdAt": "2026-12-11T01:42:06.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 137,
-          "comments": 57,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50831621"
+          "points": 97,
+          "comments": 63,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50847451"
         }
       ],
-      "normalized": 0.637,
-      "score": 0.527
+      "normalized": 0.5,
+      "score": 2.456
+    },
+    {
+      "id": "2c61b796a68c",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "canonicalUrl": "https://arxiv.org/abs/2612.15631",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.15631"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 2.387
+    },
+    {
+      "id": "a95ade6afc28",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "url": "https://arxiv.org/abs/2612.14377",
+      "canonicalUrl": "https://arxiv.org/abs/2612.14377",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.14377"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 2.387
+    },
+    {
+      "id": "114bc786e79d",
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "url": "https://arxiv.org/abs/2612.16310",
+      "canonicalUrl": "https://arxiv.org/abs/2612.16310",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.16310"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 2.238
+    },
+    {
+      "id": "d2f809aac2a7",
+      "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+      "url": "https://arxiv.org/abs/2612.09618",
+      "canonicalUrl": "https://arxiv.org/abs/2612.09618",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.09618"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 2.089
+    },
+    {
+      "id": "87cd26af73e3",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "url": "https://arxiv.org/abs/2612.15683",
+      "canonicalUrl": "https://arxiv.org/abs/2612.15683",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 7,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.15683"
+        }
+      ],
+      "normalized": 0.675,
+      "score": 2.014
+    },
+    {
+      "id": "1eb1bdb8342f",
+      "title": "Perdura: The Model Decides, the Runtime Keeps State",
+      "url": "https://arxiv.org/abs/2612.05288",
+      "canonicalUrl": "https://arxiv.org/abs/2612.05288",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 6,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.05288"
+        }
+      ],
+      "normalized": 0.575,
+      "score": 1.716
+    },
+    {
+      "id": "5e918d586cb7",
+      "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+      "url": "https://arxiv.org/abs/2612.14489",
+      "canonicalUrl": "https://arxiv.org/abs/2612.14489",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 6,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.14489"
+        }
+      ],
+      "normalized": 0.575,
+      "score": 1.716
+    },
+    {
+      "id": "d86e9e8183bb",
+      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+      "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+      "canonicalUrl": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+      "domain": "applescoop.org",
+      "createdAt": "2026-12-11T01:58:35.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 46,
+          "comments": 44,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50847550"
+        }
+      ],
+      "normalized": 0.29,
+      "score": 1.568
+    },
+    {
+      "id": "67293e50a308",
+      "title": "Can Coding Agents Build Search Engines?",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "canonicalUrl": "https://arxiv.org/abs/2612.16984",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.16984"
+        }
+      ],
+      "normalized": 0.475,
+      "score": 1.417
+    },
+    {
+      "id": "315b1944e606",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "canonicalUrl": "https://github.com/BaaRai/ARTEX",
+      "domain": "github.com",
+      "createdAt": "2026-12-11T00:31:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 74,
+          "comments": 26,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50846892"
+        }
+      ],
+      "normalized": 0.387,
+      "score": 1.329
+    },
+    {
+      "id": "a11d57f90ec8",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "canonicalUrl": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "domain": "blog.dera.page",
+      "createdAt": "2026-12-10T20:13:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 510,
+          "comments": 288,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50843712"
+        }
+      ],
+      "normalized": 0.903,
+      "score": 1.243
     }
   ]
 }
