@@ -1,8 +1,185 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T13:41:21.574Z",
+  "generatedAt": "2026-12-12T04:52:59.299Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "a0beaac744c1",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "canonicalUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "domain": "openai.com",
+      "createdAt": "2026-12-11T18:57:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1250,
+          "comments": 710,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
+        },
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        },
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.981,
+      "score": 2.268
+    },
+    {
+      "id": "ce7d4f8bbca6",
+      "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+      "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+      "canonicalUrl": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding",
+      "domain": "research.google",
+      "createdAt": "2026-12-12T00:53:08.240Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 0,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 1.989
+    },
+    {
+      "id": "8582da8610c6",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-11T23:52:35.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 1.503
+    },
+    {
+      "id": "8176e92ea46f",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "canonicalUrl": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "domain": "artificialanalysis.ai",
+      "createdAt": "2026-12-11T21:12:51.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 329,
+          "comments": 135,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
+        }
+      ],
+      "normalized": 0.741,
+      "score": 1.247
+    },
+    {
+      "id": "33cb3a08de18",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "canonicalUrl": "https://arxiv.org/abs/2509.24372",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-11T17:12:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 189,
+          "comments": 39,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
+        },
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine"
+        }
+      ],
+      "normalized": 0.593,
+      "score": 0.803
+    },
+    {
+      "id": "63e9e78e8631",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "canonicalUrl": "https://cryptography-letter.ai/",
+      "domain": "cryptography-letter.ai",
+      "createdAt": "2026-12-11T13:13:34.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 388,
+          "comments": 110,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50852427"
+        },
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 23,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/qtl2h5/statement_from_cryptography"
+        }
+      ],
+      "normalized": 0.815,
+      "score": 0.696
+    },
+    {
+      "id": "ecd947f27e2c",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "canonicalUrl": "https://twitter.com/jcenters/status/2131159012800626885",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-11T16:36:22.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 394,
+          "comments": 290,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50855390"
+        }
+      ],
+      "normalized": 0.824,
+      "score": 0.688
+    },
+    {
+      "id": "76cf2a922ea1",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50854831",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-11T15:57:15.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 158,
+          "comments": 84,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50854831"
+        }
+      ],
+      "normalized": 0.546,
+      "score": 0.421
+    },
     {
       "id": "c1f065810919",
       "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
@@ -20,45 +197,44 @@
         }
       ],
       "normalized": 0.731,
-      "score": 8.904
+      "score": 0.386
     },
     {
-      "id": "9a4edaca56c9",
-      "title": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "canonicalUrl": "https://openface.co/",
-      "domain": "openface.co",
-      "createdAt": "2026-12-11T08:57:01.000Z",
+      "id": "02690a331a4e",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "canonicalUrl": "https://eraofai.org/",
+      "domain": "eraofai.org",
+      "createdAt": "2026-12-12T01:34:36.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 87,
-          "comments": 22,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50850418"
+          "points": 23,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50861666"
         }
       ],
-      "normalized": 0.419,
-      "score": 1.352
+      "normalized": 0.074,
+      "score": 0.367
     },
     {
-      "id": "53dcdd769bcd",
-      "title": "Anthropic claims that their internal model can improve itself",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "canonicalUrl": "https://anthropic.com/news/risk-report-updates",
-      "domain": "anthropic.com",
-      "createdAt": "2026-12-11T09:13:04.000Z",
+      "id": "dd771960aa9c",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "canonicalUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "domain": "deepmind.google",
+      "createdAt": "2026-12-11T14:59:34.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 80,
-          "comments": 53,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50850547"
+          "source": "rss",
+          "label": "Google DeepMind",
+          "points": null,
+          "comments": null
         }
       ],
-      "normalized": 0.387,
-      "score": 1.343
+      "normalized": 0.5,
+      "score": 0.344
     },
     {
       "id": "f41254cd83eb",
@@ -77,7 +253,45 @@
         }
       ],
       "normalized": 0.892,
-      "score": 1.256
+      "score": 0.256
+    },
+    {
+      "id": "bd53a3c1b9ae",
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "canonicalUrl": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "domain": "blog.nginx.org",
+      "createdAt": "2026-12-11T17:03:34.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 54,
+          "comments": 50,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50855832"
+        }
+      ],
+      "normalized": 0.287,
+      "score": 0.254
+    },
+    {
+      "id": "35709a2b033c",
+      "title": "Google raises Gemini 4 prices by 25%",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "canonicalUrl": "https://aistudio.google.com/docs/changelog",
+      "domain": "aistudio.google.com",
+      "createdAt": "2026-12-11T19:42:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 38,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50858149"
+        }
+      ],
+      "normalized": 0.176,
+      "score": 0.228
     },
     {
       "id": "abb26cd63179",
@@ -96,197 +310,7 @@
         }
       ],
       "normalized": 0.656,
-      "score": 1.17
-    },
-    {
-      "id": "a88e0d0936ae",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "canonicalUrl": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-11T01:58:35.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 318,
-          "comments": 186,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50847550"
-        }
-      ],
-      "normalized": 0.785,
-      "score": 0.705
-    },
-    {
-      "id": "90fe38dc1ffa",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "url": "https://arxiv.org/abs/2612.17181",
-      "canonicalUrl": "https://arxiv.org/abs/2612.17181",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 81,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.17181"
-        }
-      ],
-      "normalized": 0.95,
-      "score": 0.669
-    },
-    {
-      "id": "33a5d8c152bb",
-      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-      "url": "https://arxiv.org/abs/2612.17246",
-      "canonicalUrl": "https://arxiv.org/abs/2612.17246",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 80,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.17246"
-        }
-      ],
-      "normalized": 0.925,
-      "score": 0.652
-    },
-    {
-      "id": "61ffe75f8708",
-      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-      "url": "https://arxiv.org/abs/2612.16321",
-      "canonicalUrl": "https://arxiv.org/abs/2612.16321",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 30,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.16321"
-        }
-      ],
-      "normalized": 0.85,
-      "score": 0.599
-    },
-    {
-      "id": "0f8ce43c6b80",
-      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-      "url": "https://arxiv.org/abs/2612.16918",
-      "canonicalUrl": "https://arxiv.org/abs/2612.16918",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 29,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.16918"
-        }
-      ],
-      "normalized": 0.825,
-      "score": 0.581
-    },
-    {
-      "id": "309eba1eae44",
-      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.15230",
-      "canonicalUrl": "https://arxiv.org/abs/2612.15230",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 28,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.15230"
-        }
-      ],
-      "normalized": 0.75,
-      "score": 0.528
-    },
-    {
-      "id": "44a598c01a3f",
-      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
-      "url": "https://arxiv.org/abs/2612.17335",
-      "canonicalUrl": "https://arxiv.org/abs/2612.17335",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 26,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.17335"
-        }
-      ],
-      "normalized": 0.725,
-      "score": 0.511
-    },
-    {
-      "id": "0471468bd664",
-      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-      "url": "https://arxiv.org/abs/2612.16694",
-      "canonicalUrl": "https://arxiv.org/abs/2612.16694",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 21,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.16694"
-        }
-      ],
-      "normalized": 0.65,
-      "score": 0.458
-    },
-    {
-      "id": "2b7ed072fd5b",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "url": "https://arxiv.org/abs/2612.17336",
-      "canonicalUrl": "https://arxiv.org/abs/2612.17336",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 20,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.17336"
-        }
-      ],
-      "normalized": 0.625,
-      "score": 0.44
-    },
-    {
-      "id": "b2d8c67c9c2f",
-      "title": "Real-Time VLAs with World Model Foresight",
-      "url": "https://arxiv.org/abs/2612.17132",
-      "canonicalUrl": "https://arxiv.org/abs/2612.17132",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-11T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 15,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.17132"
-        }
-      ],
-      "normalized": 0.55,
-      "score": 0.388
+      "score": 0.206
     }
   ]
 }
