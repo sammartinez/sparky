@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T11:41:58.578Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "b64b7b2ec1fe",
+      "title": "Ask HN: How to measure what a token-saving tool saves?",
+      "url": "https://news.ycombinator.com/item?id=50874373",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50874373",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-13T09:36:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50874373"
+        }
+      ],
+      "normalized": 0.034,
+      "score": 0.271
+    },
+    {
+      "id": "4ca6c4869eb8",
+      "title": "SciFi Book Awards Browser",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "canonicalUrl": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb",
+      "domain": "claude.ai",
+      "createdAt": "2026-12-13T04:48:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 18,
+          "comments": 11,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50872955"
+        }
+      ],
+      "normalized": 0.102,
+      "score": 0.2
+    },
+    {
+      "id": "f2b02da991f5",
+      "title": "A.I. Wealth Is Transforming Philanthropy",
+      "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "canonicalUrl": "https://newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "domain": "newyorker.com",
+      "createdAt": "2026-12-12T20:14:42.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 18,
+          "comments": 10,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50869116"
+        }
+      ],
+      "normalized": 0.102,
+      "score": 0.059
+    },
+    {
+      "id": "4ae5f33e4eda",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "canonicalUrl": "https://cribbinsb.github.io/nanocodec",
+      "domain": "cribbinsb.github.io",
+      "createdAt": "2026-12-12T16:36:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 20,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50866957"
+        }
+      ],
+      "normalized": 0.125,
+      "score": 0.052
+    },
+    {
+      "id": "b39a32196b67",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "canonicalUrl": "https://blog.peng.ly/advent-of-code-is-shrinking",
+      "domain": "blog.peng.ly",
+      "createdAt": "2026-12-12T07:46:04.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 29,
+          "comments": 46,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50863489"
+        }
+      ],
+      "normalized": 0.205,
+      "score": 0.045
+    },
+    {
+      "id": "499fef9afb25",
+      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "canonicalUrl": "https://bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "domain": "bloomberg.com",
+      "createdAt": "2026-12-12T05:36:53.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 27,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50862931"
+        }
+      ],
+      "normalized": 0.17,
+      "score": 0.033
+    },
+    {
+      "id": "a7cd9ac5cd8c",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "canonicalUrl": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "domain": "rocm.blogs.amd.com",
+      "createdAt": "2026-12-12T01:27:55.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 12,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50861626"
+        }
+      ],
+      "normalized": 0.034,
+      "score": 0.005
+    },
+    {
+      "id": "9626ee5afb9e",
+      "title": "AI Effect",
+      "url": "https://en.wikipedia.org/wiki/AI_effect",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/AI_effect",
+      "domain": "en.wikipedia.org",
+      "createdAt": "2026-12-13T02:41:12.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 11,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50872297"
+        }
+      ],
+      "normalized": 0,
+      "score": 0
+    },
+    {
+      "id": "ebf5a1280b4d",
+      "title": "Human babies are better than AI at learning language",
+      "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+      "canonicalUrl": "https://rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+      "domain": "rnz.co.nz",
+      "createdAt": "2026-12-13T04:44:17.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 11,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50872932"
+        }
+      ],
+      "normalized": 0,
+      "score": 0
+    }
+  ]
+}
