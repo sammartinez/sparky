@@ -1,8 +1,160 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T13:41:16.018Z",
+  "generatedAt": "2026-12-13T03:37:17.600Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "9bb58167b7f2",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "canonicalUrl": "https://math.mit.edu/~drew/erh",
+      "domain": "math.mit.edu",
+      "createdAt": "2026-12-12T22:48:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 215,
+          "comments": 128,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50870672"
+        }
+      ],
+      "normalized": 0.743,
+      "score": 2.353
+    },
+    {
+      "id": "2ad5f6db6efd",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "canonicalUrl": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "domain": "github.com",
+      "createdAt": "2026-12-12T21:35:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 112,
+          "comments": 69,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50869920"
+        }
+      ],
+      "normalized": 0.593,
+      "score": 1.395
+    },
+    {
+      "id": "1195a2b09fa1",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "canonicalUrl": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "domain": "wsj.com",
+      "createdAt": "2026-12-12T21:00:02.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 144,
+          "comments": 128,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50869544"
+        }
+      ],
+      "normalized": 0.646,
+      "score": 1.337
+    },
+    {
+      "id": "eb3bbaf1174c",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "canonicalUrl": "https://claude.com/pricing",
+      "domain": "claude.com",
+      "createdAt": "2026-12-12T21:12:15.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 58,
+          "comments": 61,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50869666"
+        }
+      ],
+      "normalized": 0.416,
+      "score": 0.899
+    },
+    {
+      "id": "d845ed77c56a",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "canonicalUrl": "https://100toolkit.com/blog/uvb-76",
+      "domain": "100toolkit.com",
+      "createdAt": "2026-12-12T21:12:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 48,
+          "comments": 18,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50869673"
+        }
+      ],
+      "normalized": 0.372,
+      "score": 0.805
+    },
+    {
+      "id": "0aae29b487e7",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "canonicalUrl": "https://the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "domain": "the-express.com",
+      "createdAt": "2026-12-12T18:43:23.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 66,
+          "comments": 47,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50868206"
+        }
+      ],
+      "normalized": 0.469,
+      "score": 0.637
+    },
+    {
+      "id": "cce7c9c91829",
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "canonicalUrl": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-12T22:03:58.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 28,
+          "comments": 7,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50870210"
+        }
+      ],
+      "normalized": 0.168,
+      "score": 0.441
+    },
+    {
+      "id": "28ec7aa43f90",
+      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "canonicalUrl": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop",
+      "domain": "burrittcenter.com",
+      "createdAt": "2026-12-12T18:44:52.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 32,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50868221"
+        }
+      ],
+      "normalized": 0.248,
+      "score": 0.338
+    },
     {
       "id": "e1872195c96c",
       "title": "Search smuggling: AI rigs its research to prove its point",
@@ -20,45 +172,64 @@
         }
       ],
       "normalized": 0.72,
-      "score": 1.243
+      "score": 0.246
     },
     {
-      "id": "eaae64db614e",
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=50864361",
+      "id": "ed455fa4563c",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "canonicalUrl": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "domain": "mlq.ai",
+      "createdAt": "2026-12-12T21:18:38.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 15,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50869724"
+        }
+      ],
+      "normalized": 0.08,
+      "score": 0.176
+    },
+    {
+      "id": "9b3dc7516fcc",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "canonicalUrl": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "domain": "bleepingcomputer.com",
+      "createdAt": "2026-12-12T18:52:38.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 22,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50868301"
+        }
+      ],
+      "normalized": 0.106,
+      "score": 0.148
+    },
+    {
+      "id": "3b1a8741b8dd",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50859956",
       "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-12T10:19:00.000Z",
+      "createdAt": "2026-12-11T22:04:24.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 28,
-          "comments": 12,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50864361"
+          "points": 87,
+          "comments": 120,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50859956"
         }
       ],
-      "normalized": 0.159,
-      "score": 0.769
-    },
-    {
-      "id": "b39a32196b67",
-      "title": "Is AI killing Advent of Code? It's half the size it used to be",
-      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-      "canonicalUrl": "https://blog.peng.ly/advent-of-code-is-shrinking",
-      "domain": "blog.peng.ly",
-      "createdAt": "2026-12-12T07:46:04.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 24,
-          "comments": 42,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50863489"
-        }
-      ],
-      "normalized": 0.11,
-      "score": 0.265
+      "normalized": 0.558,
+      "score": 0.112
     },
     {
       "id": "9a4edaca56c9",
@@ -77,7 +248,26 @@
         }
       ],
       "normalized": 0.951,
-      "score": 0.2
+      "score": 0.102
+    },
+    {
+      "id": "eaae64db614e",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50864361",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-12T10:19:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 28,
+          "comments": 12,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50864361"
+        }
+      ],
+      "normalized": 0.159,
+      "score": 0.077
     },
     {
       "id": "a88e0d0936ae",
@@ -96,197 +286,7 @@
         }
       ],
       "normalized": 0.902,
-      "score": 0.131
-    },
-    {
-      "id": "53dcdd769bcd",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "canonicalUrl": "https://anthropic.com/news/risk-report-updates",
-      "domain": "anthropic.com",
-      "createdAt": "2026-12-11T09:13:04.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 124,
-          "comments": 109,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50850547"
-        }
-      ],
-      "normalized": 0.512,
-      "score": 0.109
-    },
-    {
-      "id": "c872800097ff",
-      "title": "AI is about to bestow income inequality we've never seen before",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "canonicalUrl": "https://theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "domain": "theguardian.com",
-      "createdAt": "2026-12-11T12:02:15.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 65,
-          "comments": 33,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50860283"
-        }
-      ],
-      "normalized": 0.415,
-      "score": 0.105
-    },
-    {
-      "id": "703283178650",
-      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
-      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
-      "canonicalUrl": "https://politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
-      "domain": "politico.com",
-      "createdAt": "2026-12-11T03:02:37.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 46,
-          "comments": 5,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50848000"
-        }
-      ],
-      "normalized": 0.293,
-      "score": 0.045
-    },
-    {
-      "id": "d3c3c59d0a2b",
-      "title": "OpenAI is looking to IPO in early 2027",
-      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-      "canonicalUrl": "https://businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-      "domain": "businessinsider.com",
-      "createdAt": "2026-12-11T22:14:12.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 14,
-          "comments": 0,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50860085"
-        }
-      ],
-      "normalized": 0.073,
-      "score": 0.043
-    },
-    {
-      "id": "f1ac9c4f03f0",
-      "title": "The Warning Signs Flashing Red About America's Unprecedented Bet on AI",
-      "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
-      "canonicalUrl": "https://wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
-      "domain": "wsj.com",
-      "createdAt": "2026-12-11T16:54:18.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 18,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50855668"
-        }
-      ],
-      "normalized": 0.098,
-      "score": 0.035
-    },
-    {
-      "id": "63ac3dcd4812",
-      "title": "Google engineer resigns over 'reckless pace of AI development'",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "domain": "techcrunch.com",
-      "createdAt": "2026-12-11T16:48:30.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 15,
-          "comments": 7,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50855575"
-        }
-      ],
-      "normalized": 0.085,
-      "score": 0.03
-    },
-    {
-      "id": "d64aafc2eea3",
-      "title": "AI's 'Three Mile Island' Is Coming in 2027",
-      "url": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23",
-      "canonicalUrl": "https://wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23",
-      "domain": "wsj.com",
-      "createdAt": "2026-12-11T18:26:42.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 13,
-          "comments": 4,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50857001"
-        }
-      ],
-      "normalized": 0.061,
-      "score": 0.025
-    },
-    {
-      "id": "c1def6b03912",
-      "title": "Character.ai to sell 21M chat histories in bankruptcy",
-      "url": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html",
-      "canonicalUrl": "https://techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html",
-      "domain": "techspot.com",
-      "createdAt": "2026-12-11T07:32:13.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 24,
-          "comments": 4,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50849793"
-        }
-      ],
-      "normalized": 0.11,
-      "score": 0.021
-    },
-    {
-      "id": "a7cd9ac5cd8c",
-      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
-      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
-      "canonicalUrl": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
-      "domain": "rocm.blogs.amd.com",
-      "createdAt": "2026-12-12T01:27:55.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 12,
-          "comments": 1,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50861626"
-        }
-      ],
-      "normalized": 0.024,
-      "score": 0.021
-    },
-    {
-      "id": "05e0d99b3abb",
-      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
-      "url": "https://github.com/A79-ai/ampup-memory",
-      "canonicalUrl": "https://github.com/A79-ai/ampup-memory",
-      "domain": "github.com",
-      "createdAt": "2026-12-11T18:12:12.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 12,
-          "comments": 6,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50856791"
-        }
-      ],
-      "normalized": 0.024,
-      "score": 0.01
+      "score": 0.074
     }
   ]
 }
