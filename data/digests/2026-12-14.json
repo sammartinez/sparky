@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T12:27:39.303Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "6dd2adaed787",
+      "title": "DeepSeek-v4.1-Flash-1214 is out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "canonicalUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-14T12:06:02.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 16,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50888693"
+        }
+      ],
+      "normalized": 0.093,
+      "score": 1.989
+    },
+    {
+      "id": "f3cebef4336e",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "canonicalUrl": "https://arxiv.org/abs/2612.17072",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 58,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.17072"
+        }
+      ],
+      "normalized": 0.938,
+      "score": 0.765
+    },
+    {
+      "id": "bb0ef3103d46",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://arxiv.org/abs/2612.18627",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18627",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 46,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18627"
+        }
+      ],
+      "normalized": 0.906,
+      "score": 0.739
+    },
+    {
+      "id": "8cc4257bbba3",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "url": "https://arxiv.org/abs/2612.17541",
+      "canonicalUrl": "https://arxiv.org/abs/2612.17541",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 37,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.17541"
+        }
+      ],
+      "normalized": 0.875,
+      "score": 0.714
+    },
+    {
+      "id": "49cea4cd3dfb",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "url": "https://arxiv.org/abs/2612.18985",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18985",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 32,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18985"
+        }
+      ],
+      "normalized": 0.844,
+      "score": 0.688
+    },
+    {
+      "id": "91c5cc399bdf",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "url": "https://arxiv.org/abs/2612.18226",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18226",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 18,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18226"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 0.612
+    },
+    {
+      "id": "e49d6a96d978",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.18769",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18769",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 15,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18769"
+        }
+      ],
+      "normalized": 0.719,
+      "score": 0.586
+    },
+    {
+      "id": "384f3dd62ae9",
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "url": "https://arxiv.org/abs/2612.18943",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18943",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18943"
+        }
+      ],
+      "normalized": 0.688,
+      "score": 0.561
+    },
+    {
+      "id": "867cbde04a7f",
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.13193",
+      "canonicalUrl": "https://arxiv.org/abs/2612.13193",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.13193"
+        }
+      ],
+      "normalized": 0.625,
+      "score": 0.51
+    },
+    {
+      "id": "e667c5804294",
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "url": "https://arxiv.org/abs/2612.18324",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18324",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18324"
+        }
+      ],
+      "normalized": 0.625,
+      "score": 0.51
+    },
+    {
+      "id": "86c304ae15a2",
+      "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.16368",
+      "canonicalUrl": "https://arxiv.org/abs/2612.16368",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 11,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.16368"
+        }
+      ],
+      "normalized": 0.563,
+      "score": 0.459
+    },
+    {
+      "id": "676ec7a55e43",
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "url": "https://arxiv.org/abs/2612.16349",
+      "canonicalUrl": "https://arxiv.org/abs/2612.16349",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 10,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.16349"
+        }
+      ],
+      "normalized": 0.531,
+      "score": 0.433
+    },
+    {
+      "id": "31caad895da0",
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "url": "https://arxiv.org/abs/2612.03355",
+      "canonicalUrl": "https://arxiv.org/abs/2612.03355",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.03355"
+        }
+      ],
+      "normalized": 0.375,
+      "score": 0.306
+    },
+    {
+      "id": "282e4d5b03eb",
+      "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+      "url": "https://arxiv.org/abs/2612.18631",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18631",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18631"
+        }
+      ],
+      "normalized": 0.375,
+      "score": 0.306
+    },
+    {
+      "id": "d3845684c565",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "url": "https://arxiv.org/abs/2612.17342",
+      "canonicalUrl": "https://arxiv.org/abs/2612.17342",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.17342"
+        }
+      ],
+      "normalized": 0.219,
+      "score": 0.178
+    }
+  ]
+}
