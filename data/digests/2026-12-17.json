@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:28:25.358Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "4f282129605c",
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "canonicalUrl": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "domain": "huggingnews.com",
+      "createdAt": "2026-12-17T16:05:10.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 174,
+          "comments": 49,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50937919"
+        }
+      ],
+      "normalized": 0.615,
+      "score": 6.844
+    },
+    {
+      "id": "883d468a9108",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "canonicalUrl": "https://opencode.ai/changelog/v2.6.0",
+      "domain": "opencode.ai",
+      "createdAt": "2026-12-17T15:01:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 363,
+          "comments": 183,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50936753"
+        }
+      ],
+      "normalized": 0.769,
+      "score": 5.225
+    },
+    {
+      "id": "ed2ff309407a",
+      "title": "New Mistral Model",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "canonicalUrl": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-17T15:30:01.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 96,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50937281"
+        }
+      ],
+      "normalized": 0.433,
+      "score": 3.611
+    },
+    {
+      "id": "86c522757f4d",
+      "title": "Christianity as an Alignment Technology",
+      "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+      "canonicalUrl": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+      "domain": "asteriskmag.com",
+      "createdAt": "2026-12-17T13:50:11.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 59,
+          "comments": 115,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50935726"
+        }
+      ],
+      "normalized": 0.337,
+      "score": 1.497
+    },
+    {
+      "id": "5305cc29dec7",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50933107",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-17T09:18:12.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 546,
+          "comments": 271,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50933107"
+        }
+      ],
+      "normalized": 0.856,
+      "score": 1.316
+    },
+    {
+      "id": "4838cb784b65",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "canonicalUrl": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "domain": "economist.com",
+      "createdAt": "2026-12-17T13:40:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 36,
+          "comments": 82,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50935626"
+        }
+      ],
+      "normalized": 0.183,
+      "score": 0.773
+    },
+    {
+      "id": "c0c6a7683368",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "canonicalUrl": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+      "domain": "proofsandprompts.com",
+      "createdAt": "2026-12-17T04:20:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 287,
+          "comments": 290,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50930674"
+        }
+      ],
+      "normalized": 0.721,
+      "score": 0.543
+    },
+    {
+      "id": "0554cc18f6c5",
+      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+      "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+      "canonicalUrl": "https://wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+      "domain": "wsj.com",
+      "createdAt": "2026-12-17T12:24:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 32,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50934735"
+        }
+      ],
+      "normalized": 0.154,
+      "score": 0.457
+    },
+    {
+      "id": "4939c6a75753",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "url": "https://arxiv.org/abs/2612.26709",
+      "canonicalUrl": "https://arxiv.org/abs/2612.26709",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 32,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.26709"
+        }
+      ],
+      "normalized": 0.829,
+      "score": 0.396
+    },
+    {
+      "id": "e63d508cde81",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "url": "https://arxiv.org/abs/2612.23913",
+      "canonicalUrl": "https://arxiv.org/abs/2612.23913",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 31,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.23913"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 0.382
+    },
+    {
+      "id": "b5c0df2c1f6b",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.23105",
+      "canonicalUrl": "https://arxiv.org/abs/2612.23105",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 17,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.23105"
+        }
+      ],
+      "normalized": 0.714,
+      "score": 0.341
+    },
+    {
+      "id": "8961d8e84c05",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "url": "https://arxiv.org/abs/2612.26249",
+      "canonicalUrl": "https://arxiv.org/abs/2612.26249",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.26249"
+        }
+      ],
+      "normalized": 0.657,
+      "score": 0.314
+    },
+    {
+      "id": "46a107ca0988",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "domain": "blog.google",
+      "createdAt": "2026-12-16T20:07:25.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 352,
+          "comments": 137,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50925298"
+        }
+      ],
+      "normalized": 0.76,
+      "score": 0.262
+    },
+    {
+      "id": "3907e6687bbe",
+      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.10899",
+      "canonicalUrl": "https://arxiv.org/abs/2612.10899",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 8,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.10899"
+        }
+      ],
+      "normalized": 0.543,
+      "score": 0.259
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "canonicalUrl": "https://openai.com/business/customer-stories/perfectted",
+      "domain": "openai.com",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.239
+    }
+  ]
+}
