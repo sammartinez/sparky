@@ -1,25 +1,178 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T20:38:37.836Z",
+  "generatedAt": "2026-12-17T04:40:07.428Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "057414f2b5dc",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "canonicalUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "domain": "deepmind.google",
-      "createdAt": "2026-12-16T20:03:38.000Z",
+      "id": "5dea721207c0",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "url": "https://arxiv.org/abs/2612.21936",
+      "canonicalUrl": "https://arxiv.org/abs/2612.21936",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
       "appearances": [
         {
-          "source": "rss",
-          "label": "Google DeepMind",
-          "points": null,
-          "comments": null
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 18,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.21936"
         }
       ],
-      "normalized": 0.5,
-      "score": 9.059
+      "normalized": 0.95,
+      "score": 3.122
+    },
+    {
+      "id": "2b8c32762ad3",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "url": "https://arxiv.org/abs/2612.26190",
+      "canonicalUrl": "https://arxiv.org/abs/2612.26190",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 14,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.26190"
+        }
+      ],
+      "normalized": 0.9,
+      "score": 2.958
+    },
+    {
+      "id": "ae943c8f3d36",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50927814",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-16T23:28:40.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1206,
+          "comments": 547,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50927814"
+        }
+      ],
+      "normalized": 0.981,
+      "score": 2.816
+    },
+    {
+      "id": "a2a1fb96aed9",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://arxiv.org/abs/2612.26079",
+      "canonicalUrl": "https://arxiv.org/abs/2612.26079",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 11,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.26079"
+        }
+      ],
+      "normalized": 0.85,
+      "score": 2.793
+    },
+    {
+      "id": "078af4872fbc",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "url": "https://arxiv.org/abs/2612.24998",
+      "canonicalUrl": "https://arxiv.org/abs/2612.24998",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 9,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.24998"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 2.465
+    },
+    {
+      "id": "7ae2946bb0aa",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "canonicalUrl": "https://wisdomtable.ai/",
+      "domain": "wisdomtable.ai",
+      "createdAt": "2026-12-16T23:02:25.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 189,
+          "comments": 45,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50927560"
+        }
+      ],
+      "normalized": 0.648,
+      "score": 1.672
+    },
+    {
+      "id": "ce0fbc02420a",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://arxiv.org/abs/2612.11568",
+      "canonicalUrl": "https://arxiv.org/abs/2612.11568",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.11568"
+        }
+      ],
+      "normalized": 0.3,
+      "score": 0.986
+    },
+    {
+      "id": "2cf0b6beb661",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.25599",
+      "canonicalUrl": "https://arxiv.org/abs/2612.25599",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-17T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.25599"
+        }
+      ],
+      "normalized": 0.3,
+      "score": 0.986
+    },
+    {
+      "id": "a71bd5054116",
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "canonicalUrl": "https://dev.meta.ai/models/muse-ember",
+      "domain": "dev.meta.ai",
+      "createdAt": "2026-12-16T20:31:53.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 153,
+          "comments": 67,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50925648"
+        }
+      ],
+      "normalized": 0.611,
+      "score": 0.945
     },
     {
       "id": "6d1aade10c4e",
@@ -38,83 +191,25 @@
         }
       ],
       "normalized": 0.903,
-      "score": 3.034
+      "score": 0.723
     },
     {
-      "id": "5e50b562eab3",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "canonicalUrl": "https://allstate.com/serviceupdate",
-      "domain": "allstate.com",
-      "createdAt": "2026-12-16T16:22:03.000Z",
+      "id": "057414f2b5dc",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "canonicalUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "domain": "deepmind.google",
+      "createdAt": "2026-12-16T20:03:38.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 315,
-          "comments": 241,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50921788"
+          "source": "rss",
+          "label": "Google DeepMind",
+          "points": null,
+          "comments": null
         }
       ],
-      "normalized": 0.814,
-      "score": 2.984
-    },
-    {
-      "id": "87cedf3ae512",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "canonicalUrl": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "domain": "mrinank.substack.com",
-      "createdAt": "2026-12-16T17:29:10.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 114,
-          "comments": 52,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50922761"
-        }
-      ],
-      "normalized": 0.549,
-      "score": 2.863
-    },
-    {
-      "id": "161021f55146",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "canonicalUrl": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "domain": "requesty.ai",
-      "createdAt": "2026-12-16T16:53:55.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 168,
-          "comments": 57,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50922254"
-        }
-      ],
-      "normalized": 0.664,
-      "score": 2.853
-    },
-    {
-      "id": "c2d84007833d",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "canonicalUrl": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "domain": "math.mit.edu",
-      "createdAt": "2026-12-16T19:15:05.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 49,
-          "comments": 14,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50924467"
-        }
-      ],
-      "normalized": 0.257,
-      "score": 2.847
+      "normalized": 0.5,
+      "score": 0.713
     },
     {
       "id": "9416cef38355",
@@ -133,7 +228,26 @@
         }
       ],
       "normalized": 0.876,
-      "score": 2.834
+      "score": 0.69
+    },
+    {
+      "id": "5e50b562eab3",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "canonicalUrl": "https://allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "createdAt": "2026-12-16T16:22:03.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 315,
+          "comments": 241,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50921788"
+        }
+      ],
+      "normalized": 0.814,
+      "score": 0.678
     },
     {
       "id": "80bbb0937fe6",
@@ -152,139 +266,26 @@
         }
       ],
       "normalized": 0.726,
-      "score": 2.676
+      "score": 0.606
     },
     {
-      "id": "175c9f6fbaf8",
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=50922488",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-16T17:10:35.000Z",
+      "id": "161021f55146",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "canonicalUrl": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "domain": "requesty.ai",
+      "createdAt": "2026-12-16T16:53:55.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 113,
-          "comments": 170,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50922488"
+          "points": 168,
+          "comments": 57,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50922254"
         }
       ],
-      "normalized": 0.54,
-      "score": 2.537
-    },
-    {
-      "id": "46a107ca0988",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "domain": "blog.google",
-      "createdAt": "2026-12-16T20:07:25.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 32,
-          "comments": 2,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50925298"
-        }
-      ],
-      "normalized": 0.133,
-      "score": 2.514
-    },
-    {
-      "id": "bfc94a6a68f6",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "canonicalUrl": "https://techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "domain": "techspot.com",
-      "createdAt": "2026-12-16T16:24:50.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 154,
-          "comments": 152,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50921838"
-        }
-      ],
-      "normalized": 0.637,
-      "score": 2.367
-    },
-    {
-      "id": "07fc61cf5d9f",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "canonicalUrl": "https://github.com/saadkamal/opensky",
-      "domain": "github.com",
-      "createdAt": "2026-12-16T15:19:06.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 307,
-          "comments": 86,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50920909"
-        }
-      ],
-      "normalized": 0.796,
-      "score": 2.21
-    },
-    {
-      "id": "23695ecd0b83",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "canonicalUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "domain": "deepmind.google",
-      "createdAt": "2026-12-16T16:00:35.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Google DeepMind",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 1.659
-    },
-    {
-      "id": "28aaf88e7a3c",
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "canonicalUrl": "https://github.com/kaicianflone/LoomNano",
-      "domain": "github.com",
-      "createdAt": "2026-12-16T17:40:07.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 49,
-          "comments": 5,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50922922"
-        }
-      ],
-      "normalized": 0.257,
-      "score": 1.429
-    },
-    {
-      "id": "c71cee1a244d",
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "canonicalUrl": "https://anthropic.com/research/economic-index-december-2026-report",
-      "domain": "anthropic.com",
-      "createdAt": "2026-12-16T18:13:35.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 36,
-          "comments": 35,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50923471"
-        }
-      ],
-      "normalized": 0.186,
-      "score": 1.282
+      "normalized": 0.664,
+      "score": 0.592
     }
   ]
 }
