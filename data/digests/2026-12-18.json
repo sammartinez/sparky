@@ -1,26 +1,223 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T17:10:43.105Z",
+  "generatedAt": "2026-12-19T03:52:17.742Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "5a77f8cdd42c",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "canonicalUrl": "https://github.com/anthropics/rattle",
-      "domain": "github.com",
-      "createdAt": "2026-12-18T16:15:01.000Z",
+      "id": "64dacc568130",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "canonicalUrl": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "createdAt": "2026-12-19T01:45:19.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 138,
-          "comments": 68,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50953345"
+          "points": 101,
+          "comments": 62,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50960304"
+        },
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research"
         }
       ],
-      "normalized": 0.559,
-      "score": 8.075
+      "normalized": 0.522,
+      "score": 6.134
+    },
+    {
+      "id": "0aac0c93d4c4",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "canonicalUrl": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "domain": "modulovalue.com",
+      "createdAt": "2026-12-18T23:17:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 340,
+          "comments": 82,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50958822"
+        }
+      ],
+      "normalized": 0.832,
+      "score": 2.799
+    },
+    {
+      "id": "0767f447e2de",
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "canonicalUrl": "https://dev.meta.ai/models/muse-video",
+      "domain": "dev.meta.ai",
+      "createdAt": "2026-12-19T01:23:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 61,
+          "comments": 39,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50960160"
+        }
+      ],
+      "normalized": 0.372,
+      "score": 2.495
+    },
+    {
+      "id": "d874c8388b54",
+      "title": "A Cascaded Approach to Duplex Problems",
+      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+      "canonicalUrl": "https://avartha.ai/blog/cascaded-approach-to-duplex",
+      "domain": "avartha.ai",
+      "createdAt": "2026-12-18T23:29:52.493Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 1,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 1.783
+    },
+    {
+      "id": "c0c7f0abf1ca",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "canonicalUrl": "https://dev.meta.ai/models/muse-glimmer",
+      "domain": "dev.meta.ai",
+      "createdAt": "2026-12-18T21:21:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 375,
+          "comments": 118,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50957517"
+        }
+      ],
+      "normalized": 0.841,
+      "score": 1.78
+    },
+    {
+      "id": "4dd9438ca941",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "canonicalUrl": "https://github.com/V3sr/chonk.cpp",
+      "domain": "github.com",
+      "createdAt": "2026-12-18T19:57:18.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 234,
+          "comments": 78,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50956530"
+        }
+      ],
+      "normalized": 0.726,
+      "score": 1.168
+    },
+    {
+      "id": "a112d738e686",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "canonicalUrl": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-18T20:30:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 135,
+          "comments": 221,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50956920"
+        }
+      ],
+      "normalized": 0.566,
+      "score": 1.011
+    },
+    {
+      "id": "3089d0aea305",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "canonicalUrl": "https://arxiv.org/abs/2612.28930",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-18T22:32:29.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 51,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50958326"
+        }
+      ],
+      "normalized": 0.301,
+      "score": 0.834
+    },
+    {
+      "id": "0cb3dd213412",
+      "title": "The Issue with Nvidia No One Is Talking About",
+      "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+      "canonicalUrl": "https://meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+      "domain": "meidasplus.com",
+      "createdAt": "2026-12-18T21:36:10.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 48,
+          "comments": 40,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50957659"
+        }
+      ],
+      "normalized": 0.292,
+      "score": 0.652
+    },
+    {
+      "id": "056f282c45ab",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "canonicalUrl": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "domain": "apnews.com",
+      "createdAt": "2026-12-18T18:16:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 109,
+          "comments": 58,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50955160"
+        }
+      ],
+      "normalized": 0.531,
+      "score": 0.645
+    },
+    {
+      "id": "fddb1fea5de4",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50954030",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-18T16:59:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 151,
+          "comments": 230,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50954030"
+        }
+      ],
+      "normalized": 0.602,
+      "score": 0.605
     },
     {
       "id": "fb9ba942e81c",
@@ -39,64 +236,45 @@
         }
       ],
       "normalized": 0.586,
-      "score": 7.272
+      "score": 0.514
     },
     {
-      "id": "65edaaa6e9c8",
-      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
-      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "canonicalUrl": "https://wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "domain": "wsj.com",
-      "createdAt": "2026-12-18T15:26:17.000Z",
+      "id": "5a77f8cdd42c",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "canonicalUrl": "https://github.com/anthropics/rattle",
+      "domain": "github.com",
+      "createdAt": "2026-12-18T16:15:01.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 37,
-          "comments": 23,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50952722"
+          "points": 138,
+          "comments": 68,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50953345"
         }
       ],
-      "normalized": 0.252,
-      "score": 2.347
+      "normalized": 0.559,
+      "score": 0.508
     },
     {
-      "id": "e0581570da59",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "canonicalUrl": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "domain": "community.wolfram.com",
-      "createdAt": "2026-12-18T13:52:56.000Z",
+      "id": "53dcb33cbd44",
+      "title": "Muse Glimmer 1.5 30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "canonicalUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-18T21:09:37.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 52,
-          "comments": 14,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50951473"
+          "points": 32,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50957324"
         }
       ],
-      "normalized": 0.324,
-      "score": 1.614
-    },
-    {
-      "id": "1ac17e5a29e6",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "canonicalUrl": "https://hamel.dev/blog/posts/benchmarks",
-      "domain": "hamel.dev",
-      "createdAt": "2026-12-18T08:44:07.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 327,
-          "comments": 138,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50948647"
-        }
-      ],
-      "normalized": 0.829,
-      "score": 1.215
+      "normalized": 0.195,
+      "score": 0.396
     },
     {
       "id": "3aeade938fba",
@@ -121,176 +299,7 @@
         }
       ],
       "normalized": 0.604,
-      "score": 1.174
-    },
-    {
-      "id": "75dcf071e3ca",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "canonicalUrl": "https://github.com/web-casa/divemakeup",
-      "domain": "github.com",
-      "createdAt": "2026-12-18T05:30:04.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 221,
-          "comments": 104,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50947359"
-        }
-      ],
-      "normalized": 0.766,
-      "score": 0.691
-    },
-    {
-      "id": "e9aa80ce53e9",
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "canonicalUrl": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths",
-      "domain": "theintercept.com",
-      "createdAt": "2026-12-18T09:50:47.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 55,
-          "comments": 32,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50949205"
-        }
-      ],
-      "normalized": 0.333,
-      "score": 0.598
-    },
-    {
-      "id": "e73420fba4ba",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "canonicalUrl": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-      "domain": "simonwillison.net",
-      "createdAt": "2026-12-18T07:10:13.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Simon Willison",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 0.57
-    },
-    {
-      "id": "74508508946e",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "url": "https://arxiv.org/abs/2612.23279",
-      "canonicalUrl": "https://arxiv.org/abs/2612.23279",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-18T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 314,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.23279"
-        }
-      ],
-      "normalized": 0.975,
-      "score": 0.479
-    },
-    {
-      "id": "9a3a7634c665",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "url": "https://arxiv.org/abs/2612.29160",
-      "canonicalUrl": "https://arxiv.org/abs/2612.29160",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-18T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 57,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.29160"
-        }
-      ],
-      "normalized": 0.95,
-      "score": 0.466
-    },
-    {
-      "id": "5dc4fb0b6588",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "url": "https://arxiv.org/abs/2612.28743",
-      "canonicalUrl": "https://arxiv.org/abs/2612.28743",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-18T07:55:04.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 59,
-          "comments": 55,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50948271"
-        }
-      ],
-      "normalized": 0.36,
-      "score": 0.461
-    },
-    {
-      "id": "24ad0c2004e3",
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "url": "https://arxiv.org/abs/2612.29238",
-      "canonicalUrl": "https://arxiv.org/abs/2612.29238",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-18T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 56,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.29238"
-        }
-      ],
-      "normalized": 0.925,
-      "score": 0.454
-    },
-    {
-      "id": "d7ca280d4634",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "url": "https://arxiv.org/abs/2612.28817",
-      "canonicalUrl": "https://arxiv.org/abs/2612.28817",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-18T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 41,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.28817"
-        }
-      ],
-      "normalized": 0.875,
-      "score": 0.429
-    },
-    {
-      "id": "e86c773126ef",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "canonicalUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "domain": "huggingface.co",
-      "createdAt": "2026-12-18T05:00:13.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Hugging Face",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 0.423
+      "score": 0.351
     }
   ]
 }
