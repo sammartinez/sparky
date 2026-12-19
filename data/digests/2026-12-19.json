@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T16:19:24.605Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "c8674f293dc3",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "canonicalUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-19T14:06:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 384,
+          "comments": 137,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50965083"
+        }
+      ],
+      "normalized": 0.798,
+      "score": 5.983
+    },
+    {
+      "id": "92c3c7709d0a",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "canonicalUrl": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "domain": "npr.org",
+      "createdAt": "2026-12-19T13:39:22.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 122,
+          "comments": 100,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50964854"
+        }
+      ],
+      "normalized": 0.539,
+      "score": 3.369
+    },
+    {
+      "id": "a1a197df4e34",
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "canonicalUrl": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-19T12:36:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 34,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50964415"
+        }
+      ],
+      "normalized": 0.258,
+      "score": 1.119
+    },
+    {
+      "id": "550f5b152a1e",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50960937",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-19T03:07:18.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 350,
+          "comments": 123,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50960937"
+        }
+      ],
+      "normalized": 0.742,
+      "score": 0.553
+    },
+    {
+      "id": "8e43121a6f6e",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "canonicalUrl": "https://mlnews.fyi/",
+      "domain": "mlnews.fyi",
+      "createdAt": "2026-12-19T07:25:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 27,
+          "comments": 20,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50962553"
+        }
+      ],
+      "normalized": 0.157,
+      "score": 0.214
+    },
+    {
+      "id": "1ac17e5a29e6",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "canonicalUrl": "https://hamel.dev/blog/posts/benchmarks",
+      "domain": "hamel.dev",
+      "createdAt": "2026-12-18T08:44:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 536,
+          "comments": 189,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50948647"
+        }
+      ],
+      "normalized": 0.865,
+      "score": 0.155
+    },
+    {
+      "id": "0cd7002d287f",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "canonicalUrl": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-19T04:20:40.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 22,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50961357"
+        }
+      ],
+      "normalized": 0.135,
+      "score": 0.117
+    },
+    {
+      "id": "e0581570da59",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "canonicalUrl": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "domain": "community.wolfram.com",
+      "createdAt": "2026-12-18T13:52:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 88,
+          "comments": 27,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50951473"
+        }
+      ],
+      "normalized": 0.461,
+      "score": 0.111
+    },
+    {
+      "id": "7937d54a3be5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "canonicalUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "domain": "openai.com",
+      "createdAt": "2026-12-18T11:30:00.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.104
+    },
+    {
+      "id": "65edaaa6e9c8",
+      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "canonicalUrl": "https://wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "domain": "wsj.com",
+      "createdAt": "2026-12-18T15:26:17.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 57,
+          "comments": 49,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50952722"
+        }
+      ],
+      "normalized": 0.371,
+      "score": 0.099
+    },
+    {
+      "id": "75dcf071e3ca",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "canonicalUrl": "https://github.com/web-casa/divemakeup",
+      "domain": "github.com",
+      "createdAt": "2026-12-18T05:30:04.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 292,
+          "comments": 123,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50947359"
+        }
+      ],
+      "normalized": 0.652,
+      "score": 0.099
+    },
+    {
+      "id": "d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "canonicalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "domain": "openai.com",
+      "createdAt": "2026-12-18T08:00:00.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "OpenAI",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.086
+    },
+    {
+      "id": "e9aa80ce53e9",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "canonicalUrl": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths",
+      "domain": "theintercept.com",
+      "createdAt": "2026-12-18T09:50:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 72,
+          "comments": 42,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50949205"
+        }
+      ],
+      "normalized": 0.438,
+      "score": 0.083
+    },
+    {
+      "id": "e73420fba4ba",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-18T07:10:13.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.082
+    },
+    {
+      "id": "ed2847f19d7d",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "canonicalUrl": "https://gr.inc/releases/relic",
+      "domain": "gr.inc",
+      "createdAt": "2026-12-18T04:32:10.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 146,
+          "comments": 62,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50946994"
+        }
+      ],
+      "normalized": 0.551,
+      "score": 0.08
+    }
+  ]
+}
