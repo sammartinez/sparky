@@ -1,8 +1,141 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T16:19:24.605Z",
+  "generatedAt": "2026-12-20T03:40:12.678Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "a23db0bd849a",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "canonicalUrl": "https://daniellitt.com/research-preview",
+      "domain": "daniellitt.com",
+      "createdAt": "2026-12-20T02:16:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 127,
+          "comments": 22,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50972693"
+        }
+      ],
+      "normalized": 0.575,
+      "score": 6.378
+    },
+    {
+      "id": "1718d8664132",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "canonicalUrl": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "domain": "github.com",
+      "createdAt": "2026-12-20T01:22:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 76,
+          "comments": 23,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50972351"
+        }
+      ],
+      "normalized": 0.443,
+      "score": 3.215
+    },
+    {
+      "id": "7bbd39d1de25",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "canonicalUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "domain": "lukasschwab.me",
+      "createdAt": "2026-12-19T22:47:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 520,
+          "comments": 244,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50971112"
+        }
+      ],
+      "normalized": 0.877,
+      "score": 2.722
+    },
+    {
+      "id": "23904829fbf7",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "canonicalUrl": "https://dumpclaude.com/",
+      "domain": "dumpclaude.com",
+      "createdAt": "2026-12-19T21:29:21.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 236,
+          "comments": 57,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50970379"
+        }
+      ],
+      "normalized": 0.698,
+      "score": 1.588
+    },
+    {
+      "id": "d608a5b0482f",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "canonicalUrl": "https://github.com/the-shop/mitnc",
+      "domain": "github.com",
+      "createdAt": "2026-12-19T16:14:51.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1741,
+          "comments": 415,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50966598"
+        }
+      ],
+      "normalized": 0.981,
+      "score": 0.915
+    },
+    {
+      "id": "7517a8673365",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "canonicalUrl": "https://sshu.sh/",
+      "domain": "sshu.sh",
+      "createdAt": "2026-12-19T22:27:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 42,
+          "comments": 11,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50970919"
+        }
+      ],
+      "normalized": 0.274,
+      "score": 0.782
+    },
+    {
+      "id": "ac17a9ca2147",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "canonicalUrl": "https://reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+      "domain": "reuters.com",
+      "createdAt": "2026-12-19T20:04:52.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 59,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50969502"
+        }
+      ],
+      "normalized": 0.368,
+      "score": 0.629
+    },
     {
       "id": "c8674f293dc3",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -20,7 +153,64 @@
         }
       ],
       "normalized": 0.798,
-      "score": 5.983
+      "score": 0.57
+    },
+    {
+      "id": "51792dbb7157",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "canonicalUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "domain": "cloud.google.com",
+      "createdAt": "2026-12-19T16:58:16.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 100,
+          "comments": 27,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50967147"
+        }
+      ],
+      "normalized": 0.528,
+      "score": 0.545
+    },
+    {
+      "id": "2a0b03d4cf0d",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "canonicalUrl": "https://manifold.security/blog/chicane-open-source-web-decoy",
+      "domain": "manifold.security",
+      "createdAt": "2026-12-19T17:41:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 73,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50967788"
+        }
+      ],
+      "normalized": 0.415,
+      "score": 0.475
+    },
+    {
+      "id": "3068c01f1c20",
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "canonicalUrl": "https://youtube.com/watch?v=YGoV73qx12c",
+      "domain": "youtube.com",
+      "createdAt": "2026-12-19T16:08:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 73,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50966500"
+        }
+      ],
+      "normalized": 0.415,
+      "score": 0.382
     },
     {
       "id": "92c3c7709d0a",
@@ -39,26 +229,26 @@
         }
       ],
       "normalized": 0.539,
-      "score": 3.369
+      "score": 0.366
     },
     {
-      "id": "a1a197df4e34",
-      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-      "canonicalUrl": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "id": "682b1e9d3210",
+      "title": "Why Anthropic is in panic now",
+      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "canonicalUrl": "https://twitter.com/AryehDubois/status/2134304218479788331",
       "domain": "twitter.com",
-      "createdAt": "2026-12-19T12:36:06.000Z",
+      "createdAt": "2026-12-19T16:39:31.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 34,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50964415"
+          "points": 48,
+          "comments": 58,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50966878"
         }
       ],
-      "normalized": 0.258,
-      "score": 1.119
+      "normalized": 0.302,
+      "score": 0.298
     },
     {
       "id": "550f5b152a1e",
@@ -77,213 +267,26 @@
         }
       ],
       "normalized": 0.742,
-      "score": 0.553
+      "score": 0.203
     },
     {
-      "id": "8e43121a6f6e",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi/",
-      "canonicalUrl": "https://mlnews.fyi/",
-      "domain": "mlnews.fyi",
-      "createdAt": "2026-12-19T07:25:36.000Z",
+      "id": "be746a72cdf2",
+      "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+      "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+      "canonicalUrl": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local",
+      "domain": "blog.jetbrains.com",
+      "createdAt": "2026-12-19T12:49:47.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 27,
-          "comments": 20,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50962553"
+          "points": 37,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50964502"
         }
       ],
-      "normalized": 0.157,
-      "score": 0.214
-    },
-    {
-      "id": "1ac17e5a29e6",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "canonicalUrl": "https://hamel.dev/blog/posts/benchmarks",
-      "domain": "hamel.dev",
-      "createdAt": "2026-12-18T08:44:07.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 536,
-          "comments": 189,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50948647"
-        }
-      ],
-      "normalized": 0.865,
-      "score": 0.155
-    },
-    {
-      "id": "0cd7002d287f",
-      "title": "Anthropic Expands Blocks on LLM Research",
-      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "canonicalUrl": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-19T04:20:40.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 22,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50961357"
-        }
-      ],
-      "normalized": 0.135,
-      "score": 0.117
-    },
-    {
-      "id": "e0581570da59",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "canonicalUrl": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "domain": "community.wolfram.com",
-      "createdAt": "2026-12-18T13:52:56.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 88,
-          "comments": 27,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50951473"
-        }
-      ],
-      "normalized": 0.461,
-      "score": 0.111
-    },
-    {
-      "id": "7937d54a3be5",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "canonicalUrl": "https://openai.com/index/human-oversight-of-ai-research",
-      "domain": "openai.com",
-      "createdAt": "2026-12-18T11:30:00.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 0.104
-    },
-    {
-      "id": "65edaaa6e9c8",
-      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
-      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "canonicalUrl": "https://wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "domain": "wsj.com",
-      "createdAt": "2026-12-18T15:26:17.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 57,
-          "comments": 49,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50952722"
-        }
-      ],
-      "normalized": 0.371,
-      "score": 0.099
-    },
-    {
-      "id": "75dcf071e3ca",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "canonicalUrl": "https://github.com/web-casa/divemakeup",
-      "domain": "github.com",
-      "createdAt": "2026-12-18T05:30:04.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 292,
-          "comments": 123,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50947359"
-        }
-      ],
-      "normalized": 0.652,
-      "score": 0.099
-    },
-    {
-      "id": "d7e1ba763c15",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "canonicalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "domain": "openai.com",
-      "createdAt": "2026-12-18T08:00:00.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 0.086
-    },
-    {
-      "id": "e9aa80ce53e9",
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "canonicalUrl": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths",
-      "domain": "theintercept.com",
-      "createdAt": "2026-12-18T09:50:47.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 72,
-          "comments": 42,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50949205"
-        }
-      ],
-      "normalized": 0.438,
-      "score": 0.083
-    },
-    {
-      "id": "e73420fba4ba",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "canonicalUrl": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-      "domain": "simonwillison.net",
-      "createdAt": "2026-12-18T07:10:13.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Simon Willison",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 0.082
-    },
-    {
-      "id": "ed2847f19d7d",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
-      "canonicalUrl": "https://gr.inc/releases/relic",
-      "domain": "gr.inc",
-      "createdAt": "2026-12-18T04:32:10.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 146,
-          "comments": 62,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50946994"
-        }
-      ],
-      "normalized": 0.551,
-      "score": 0.08
+      "normalized": 0.255,
+      "score": 0.158
     }
   ]
 }
