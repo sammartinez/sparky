@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T16:35:23.592Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "293a93e68933",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "canonicalUrl": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "createdAt": "2026-12-20T12:37:23.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 843,
+          "comments": 369,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50976255"
+        }
+      ],
+      "normalized": 0.915,
+      "score": 3.676
+    },
+    {
+      "id": "8bb62a1bcd12",
+      "title": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50977135",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-20T14:12:38.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 68,
+          "comments": 116,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50977135"
+        }
+      ],
+      "normalized": 0.38,
+      "score": 2.664
+    },
+    {
+      "id": "63cf05c9cb3f",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "canonicalUrl": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "domain": "compute.cheap",
+      "createdAt": "2026-12-20T02:44:21.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 465,
+          "comments": 219,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50972876"
+        }
+      ],
+      "normalized": 0.887,
+      "score": 0.614
+    },
+    {
+      "id": "08370e2544ea",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "canonicalUrl": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "domain": "publicseminar.org",
+      "createdAt": "2026-12-20T07:51:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 43,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50974465"
+        }
+      ],
+      "normalized": 0.268,
+      "score": 0.374
+    },
+    {
+      "id": "417ea60b79b0",
+      "title": "Claude Sabotaged Latest Strata Release",
+      "url": "https://twitter.com/coldniko/status/2134318279757865235",
+      "canonicalUrl": "https://twitter.com/coldniko/status/2134318279757865235",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-20T06:17:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 34,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50973966"
+        }
+      ],
+      "normalized": 0.197,
+      "score": 0.216
+    },
+    {
+      "id": "a1a197df4e34",
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "canonicalUrl": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-19T12:36:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 93,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50964415"
+        }
+      ],
+      "normalized": 0.493,
+      "score": 0.108
+    },
+    {
+      "id": "c8c822eef02a",
+      "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard",
+      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "canonicalUrl": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai",
+      "domain": "fortune.com",
+      "createdAt": "2026-12-20T11:57:53.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 16,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50975925"
+        }
+      ],
+      "normalized": 0.014,
+      "score": 0.047
+    },
+    {
+      "id": "3d537560bfee",
+      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+      "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+      "canonicalUrl": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly",
+      "domain": "jacob.gold",
+      "createdAt": "2026-12-19T21:58:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 26,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50970628"
+        }
+      ],
+      "normalized": 0.099,
+      "score": 0.042
+    },
+    {
+      "id": "8e43121a6f6e",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "canonicalUrl": "https://mlnews.fyi/",
+      "domain": "mlnews.fyi",
+      "createdAt": "2026-12-19T07:25:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 34,
+          "comments": 26,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50962553"
+        }
+      ],
+      "normalized": 0.197,
+      "score": 0.033
+    },
+    {
+      "id": "2fc20da89f0b",
+      "title": "US retail investors' exposure to AI stocks grows to more than a third",
+      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "canonicalUrl": "https://ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "domain": "ft.com",
+      "createdAt": "2026-12-19T18:37:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 24,
+          "comments": 9,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50968446"
+        }
+      ],
+      "normalized": 0.085,
+      "score": 0.028
+    },
+    {
+      "id": "28c77ab7fed2",
+      "title": "Show HN: A live map of what your agents are doing",
+      "url": "https://github.com/ktataa/patchbay",
+      "canonicalUrl": "https://github.com/ktataa/patchbay",
+      "domain": "github.com",
+      "createdAt": "2026-12-19T12:36:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 27,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50964416"
+        }
+      ],
+      "normalized": 0.113,
+      "score": 0.025
+    },
+    {
+      "id": "16481617ebf5",
+      "title": "Improve HN: Hide all AI-related posts (including this one)",
+      "url": "https://news.ycombinator.com/item?id=50970720",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=50970720",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-19T22:07:12.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 22,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50970720"
+        }
+      ],
+      "normalized": 0.042,
+      "score": 0.018
+    },
+    {
+      "id": "3bcd4dd3635c",
+      "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "domain": "theguardian.com",
+      "createdAt": "2026-12-19T17:39:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 23,
+          "comments": 4,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50967763"
+        }
+      ],
+      "normalized": 0.056,
+      "score": 0.017
+    },
+    {
+      "id": "b699aefa9262",
+      "title": "Notes from Atop the AI Summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "canonicalUrl": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "domain": "idlewords.com",
+      "createdAt": "2026-12-19T14:23:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 23,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50965255"
+        }
+      ],
+      "normalized": 0.056,
+      "score": 0.014
+    },
+    {
+      "id": "e6081a13b2d9",
+      "title": "HSBC blocks customers from linking AI tools to accounts",
+      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "canonicalUrl": "https://thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "domain": "thetimes.com",
+      "createdAt": "2026-12-19T17:39:15.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 20,
+          "comments": 4,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50967756"
+        }
+      ],
+      "normalized": 0.028,
+      "score": 0.009
+    }
+  ]
+}
