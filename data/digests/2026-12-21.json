@@ -1,8 +1,204 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T20:38:29.787Z",
+  "generatedAt": "2026-12-22T05:34:21.330Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "54e59e78cd45",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "canonicalUrl": "https://anthropic.com/news/piloting-a-speed-limit",
+      "domain": "anthropic.com",
+      "createdAt": "2026-12-22T03:54:11.217Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/6k4pys/piloting_speed_limit_on_ai_self"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 4.816
+    },
+    {
+      "id": "dabee13d6878",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "canonicalUrl": "https://kevinnbass.github.io/anthropic-network-money-congress",
+      "domain": "kevinnbass.github.io",
+      "createdAt": "2026-12-22T03:33:41.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 166,
+          "comments": 45,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51001448"
+        }
+      ],
+      "normalized": 0.579,
+      "score": 4.747
+    },
+    {
+      "id": "cbf4bdeb4754",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "canonicalUrl": "https://kimi.ai/blog/kimi-k3-2-flash",
+      "domain": "kimi.ai",
+      "createdAt": "2026-12-22T02:10:43.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 339,
+          "comments": 81,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51000756"
+        }
+      ],
+      "normalized": 0.818,
+      "score": 3.939
+    },
+    {
+      "id": "73ecc1a3f729",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "canonicalUrl": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+      "domain": "mutable.cc",
+      "createdAt": "2026-12-22T02:18:16.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 296,
+          "comments": 126,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51000839"
+        }
+      ],
+      "normalized": 0.752,
+      "score": 3.778
+    },
+    {
+      "id": "beabcd4d735e",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51000903",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-22T02:25:42.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 139,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51000903"
+        }
+      ],
+      "normalized": 0.537,
+      "score": 2.817
+    },
+    {
+      "id": "7f261ffd7950",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-21T23:47:39.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 247,
+          "comments": 47,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50999634"
+        },
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.719,
+      "score": 2.687
+    },
+    {
+      "id": "93b81fb35a5e",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "canonicalUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "domain": "claude.ai",
+      "createdAt": "2026-12-21T23:34:20.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1411,
+          "comments": 441,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50999227"
+        }
+      ],
+      "normalized": 0.983,
+      "score": 2.329
+    },
+    {
+      "id": "493e03c062df",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://arxiv.org/abs/2612.18102",
+      "canonicalUrl": "https://arxiv.org/abs/2612.18102",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 26,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.18102"
+        }
+      ],
+      "normalized": 0.85,
+      "score": 2.222
+    },
+    {
+      "id": "1c90fd1d060e",
+      "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+      "url": "https://arxiv.org/abs/2612.19105",
+      "canonicalUrl": "https://arxiv.org/abs/2612.19105",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 4,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.19105"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 1.307
+    },
+    {
+      "id": "27cc86e273ba",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "canonicalUrl": "https://commontraces.org/",
+      "domain": "commontraces.org",
+      "createdAt": "2026-12-21T19:52:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 593,
+          "comments": 231,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50996047"
+        }
+      ],
+      "normalized": 0.909,
+      "score": 1.087
+    },
     {
       "id": "4600b918ad26",
       "title": "Opus 5.6 and Sonnet 5.6",
@@ -20,7 +216,64 @@
         }
       ],
       "normalized": 0.809,
-      "score": 10.921
+      "score": 0.927
+    },
+    {
+      "id": "df811de4e4c4",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "canonicalUrl": "https://iacr.org/policy/ai_statement.html",
+      "domain": "iacr.org",
+      "createdAt": "2026-12-21T22:56:11.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 67,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=50998800"
+        }
+      ],
+      "normalized": 0.43,
+      "score": 0.887
+    },
+    {
+      "id": "438d03b6e8cb",
+      "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+      "url": "https://arxiv.org/abs/2612.31529",
+      "canonicalUrl": "https://arxiv.org/abs/2612.31529",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.31529"
+        }
+      ],
+      "normalized": 0.3,
+      "score": 0.784
+    },
+    {
+      "id": "3b16e45b78dc",
+      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.26994",
+      "canonicalUrl": "https://arxiv.org/abs/2612.26994",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-22T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.26994"
+        }
+      ],
+      "normalized": 0.3,
+      "score": 0.784
     },
     {
       "id": "7a9108268539",
@@ -39,270 +292,7 @@
         }
       ],
       "normalized": 0.777,
-      "score": 6.496
-    },
-    {
-      "id": "cd8a3e583269",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "canonicalUrl": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "domain": "assets.claude.com",
-      "createdAt": "2026-12-21T19:20:53.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 140,
-          "comments": 71,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50995436"
-        }
-      ],
-      "normalized": 0.479,
-      "score": 5.601
-    },
-    {
-      "id": "a1a890e0b687",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "canonicalUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "domain": "huggingface.co",
-      "createdAt": "2026-12-21T18:12:39.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Hugging Face",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 3.43
-    },
-    {
-      "id": "eea8360e369a",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "canonicalUrl": "https://frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum",
-      "domain": "frontiermodelforum.org",
-      "createdAt": "2026-12-21T19:10:16.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 39,
-          "comments": 21,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50995231"
-        }
-      ],
-      "normalized": 0.277,
-      "score": 2.945
-    },
-    {
-      "id": "6c6bf9729b70",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "canonicalUrl": "https://openai.com/index/voyager",
-      "domain": "openai.com",
-      "createdAt": "2026-12-21T13:58:01.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 450,
-          "comments": 342,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50990681"
-        },
-        {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.84,
-      "score": 2.581
-    },
-    {
-      "id": "d7185ea5b9e1",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "canonicalUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "domain": "huggingface.co",
-      "createdAt": "2026-12-21T17:08:49.000Z",
-      "appearances": [
-        {
-          "source": "rss",
-          "label": "Hugging Face",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 2.329
-    },
-    {
-      "id": "72623fe19413",
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "canonicalUrl": "https://simmsreeve.com/blog/lucky",
-      "domain": "simmsreeve.com",
-      "createdAt": "2026-12-21T14:47:45.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 821,
-          "comments": 430,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50991352"
-        }
-      ],
-      "normalized": 0.936,
-      "score": 2.296
-    },
-    {
-      "id": "515dc3851df4",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "canonicalUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
-      "domain": "research.jfrog.com",
-      "createdAt": "2026-12-21T15:50:02.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 198,
-          "comments": 68,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50992330"
-        }
-      ],
-      "normalized": 0.628,
-      "score": 1.988
-    },
-    {
-      "id": "5e5f07dcdb1a",
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "canonicalUrl": "https://cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "domain": "cardiff.ac.uk",
-      "createdAt": "2026-12-21T16:49:21.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 59,
-          "comments": 87,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50993159"
-        }
-      ],
-      "normalized": 0.351,
-      "score": 1.475
-    },
-    {
-      "id": "dc7abe2ad90a",
-      "title": "Cancel your Pro, Max, or Ultra subscription",
-      "url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
-      "canonicalUrl": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
-      "domain": "support.claude.com",
-      "createdAt": "2026-12-21T16:28:38.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 33,
-          "comments": 2,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50992860"
-        }
-      ],
-      "normalized": 0.191,
-      "score": 0.725
-    },
-    {
-      "id": "161319e6b534",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "canonicalUrl": "https://openai.com/index/gpt-ada-physics",
-      "domain": "openai.com",
-      "createdAt": "2026-12-21T06:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 278,
-          "comments": 114,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50990663"
-        },
-        {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.713,
-      "score": 0.677
-    },
-    {
-      "id": "f63c4d8b71c5",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development/",
-      "canonicalUrl": "https://openai.com/index/next-generation-game-development",
-      "domain": "openai.com",
-      "createdAt": "2026-12-21T05:44:00.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 44,
-          "comments": 68,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50990964"
-        },
-        {
-          "source": "rss",
-          "label": "OpenAI",
-          "points": null,
-          "comments": null
-        }
-      ],
-      "normalized": 0.5,
-      "score": 0.462
-    },
-    {
-      "id": "d4ba9351ec99",
-      "title": "Epic Games Prohibits AI Models to Train on Their Content",
-      "url": "https://legal.epicgames.com/epicgames/tos/preview",
-      "canonicalUrl": "https://legal.epicgames.com/epicgames/tos/preview",
-      "domain": "legal.epicgames.com",
-      "createdAt": "2026-12-21T09:38:13.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 62,
-          "comments": 63,
-          "discussionUrl": "https://news.ycombinator.com/item?id=50988148"
-        }
-      ],
-      "normalized": 0.362,
-      "score": 0.357
-    },
-    {
-      "id": "a41d089ee055",
-      "title": "Can Video Generation Models Really Learn to Reason?",
-      "url": "https://arxiv.org/abs/2612.19990",
-      "canonicalUrl": "https://arxiv.org/abs/2612.19990",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-21T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 52,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.19990"
-        }
-      ],
-      "normalized": 0.886,
-      "score": 0.322
+      "score": 0.778
     }
   ]
 }
