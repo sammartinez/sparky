@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T18:34:00.430Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "817f3317d116",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "canonicalUrl": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "domain": "claude.com",
+      "createdAt": "2026-12-22T17:21:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 312,
+          "comments": 173,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51009951"
+        }
+      ],
+      "normalized": 0.732,
+      "score": 8.977
+    },
+    {
+      "id": "a43f31c48af5",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "canonicalUrl": "https://garygitton.com/notes/rattle-lineage-audit",
+      "domain": "garygitton.com",
+      "createdAt": "2026-12-22T17:56:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 80,
+          "comments": 29,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51010508"
+        }
+      ],
+      "normalized": 0.455,
+      "score": 8.036
+    },
+    {
+      "id": "89ef39eb0c8b",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "canonicalUrl": "https://mistral.ai/news/mistral-discovery",
+      "domain": "mistral.ai",
+      "createdAt": "2026-12-22T15:58:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 601,
+          "comments": 119,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51008586"
+        }
+      ],
+      "normalized": 0.846,
+      "score": 5.427
+    },
+    {
+      "id": "621567efe863",
+      "title": "Proofs and Prompts",
+      "url": "https://proofsandprompts.com/",
+      "canonicalUrl": "https://proofsandprompts.com/",
+      "domain": "proofsandprompts.com",
+      "createdAt": "2026-12-22T16:44:21.830Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 2,
+          "comments": 1,
+          "discussionUrl": "https://lobste.rs/s/7ueqq7/proofs_prompts"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 4.464
+    },
+    {
+      "id": "26e178db62bc",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "domain": "theguardian.com",
+      "createdAt": "2026-12-22T15:33:22.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 71,
+          "comments": 93,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51008187"
+        }
+      ],
+      "normalized": 0.423,
+      "score": 2.324
+    },
+    {
+      "id": "05b4320b4b5f",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "canonicalUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "domain": "deepmind.google",
+      "createdAt": "2026-12-22T14:02:46.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Google DeepMind",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 1.711
+    },
+    {
+      "id": "75587086e101",
+      "title": "Creepy AI in a Doctor's Visit",
+      "url": "https://news.ycombinator.com/item?id=51010164",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51010164",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-22T17:35:41.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 24,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51010164"
+        }
+      ],
+      "normalized": 0.106,
+      "score": 1.488
+    },
+    {
+      "id": "1d334f1fc6a5",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-22T09:36:14.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1133,
+          "comments": 492,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51004044"
+        }
+      ],
+      "normalized": 0.951,
+      "score": 1.278
+    },
+    {
+      "id": "93cc9d30d67c",
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "canonicalUrl": "https://404media.co/please-stop-talking-to-me-with-ai",
+      "domain": "404media.co",
+      "createdAt": "2026-12-22T14:13:17.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 54,
+          "comments": 21,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51006986"
+        }
+      ],
+      "normalized": 0.333,
+      "score": 1.198
+    },
+    {
+      "id": "b441cd3bb972",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51002983",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-22T07:34:38.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1202,
+          "comments": 334,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51002983"
+        }
+      ],
+      "normalized": 0.959,
+      "score": 0.95
+    },
+    {
+      "id": "1f76f061d2a9",
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "canonicalUrl": "https://vals.ai/research/hand-built-language-model",
+      "domain": "vals.ai",
+      "createdAt": "2026-12-22T11:50:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 82,
+          "comments": 29,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51005287"
+        }
+      ],
+      "normalized": 0.463,
+      "score": 0.939
+    },
+    {
+      "id": "4df21df891e2",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-22T07:21:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 986,
+          "comments": 434,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51002896"
+        }
+      ],
+      "normalized": 0.935,
+      "score": 0.898
+    },
+    {
+      "id": "8419cc728897",
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "canonicalUrl": "https://irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "domain": "irif.fr",
+      "createdAt": "2026-12-22T10:59:44.279Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 30,
+          "comments": 9,
+          "discussionUrl": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.858
+    },
+    {
+      "id": "6a204b9f7d4e",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "canonicalUrl": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "domain": "comentr.com",
+      "createdAt": "2026-12-22T06:05:14.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1498,
+          "comments": 456,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51002442"
+        }
+      ],
+      "normalized": 0.984,
+      "score": 0.801
+    },
+    {
+      "id": "aa348ae1e40d",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "canonicalUrl": "https://xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
+      "domain": "xda-developers.com",
+      "createdAt": "2026-12-22T10:13:44.080Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 19,
+          "comments": 6,
+          "discussionUrl": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.746
+    }
+  ]
+}
