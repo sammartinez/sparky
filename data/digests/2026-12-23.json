@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:28:21.566Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "66afeb9eb35e",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "canonicalUrl": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+      "domain": "vectorware.com",
+      "createdAt": "2026-12-23T16:29:20.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 122,
+          "comments": 43,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51025260"
+        }
+      ],
+      "normalized": 0.679,
+      "score": 5.637
+    },
+    {
+      "id": "a8f7dfc4bab6",
+      "title": "OpenAI also becomes unusable – what next?",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51025085",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-23T16:17:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 77,
+          "comments": 77,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51025085"
+        }
+      ],
+      "normalized": 0.536,
+      "score": 4.077
+    },
+    {
+      "id": "d4896ba89d60",
+      "title": "Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51025030",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-23T16:13:27.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 74,
+          "comments": 66,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51025030"
+        }
+      ],
+      "normalized": 0.512,
+      "score": 3.788
+    },
+    {
+      "id": "8d83c6f157ba",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "canonicalUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-23T14:42:01.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 278,
+          "comments": 58,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51023701"
+        }
+      ],
+      "normalized": 0.827,
+      "score": 3.526
+    },
+    {
+      "id": "a1fa4feb96a2",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "canonicalUrl": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "domain": "notebookcheck.net",
+      "createdAt": "2026-12-23T13:19:20.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 479,
+          "comments": 137,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51022703"
+        }
+      ],
+      "normalized": 0.893,
+      "score": 2.588
+    },
+    {
+      "id": "caf11fb46704",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "canonicalUrl": "https://github.com/erfanzar/inferrex",
+      "domain": "github.com",
+      "createdAt": "2026-12-23T13:43:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 232,
+          "comments": 57,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51022963"
+        }
+      ],
+      "normalized": 0.798,
+      "score": 2.565
+    },
+    {
+      "id": "cba5c849331e",
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "canonicalUrl": "https://anthropic.com/research/oss-scanner-dec-2026",
+      "domain": "anthropic.com",
+      "createdAt": "2026-12-23T16:41:44.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 32,
+          "comments": 15,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51025439"
+        }
+      ],
+      "normalized": 0.232,
+      "score": 2.123
+    },
+    {
+      "id": "d284682679f5",
+      "title": "The Great AI Freakout Is Coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "canonicalUrl": "https://fortressofdoors.com/the-great-ai-freakout-is-coming",
+      "domain": "fortressofdoors.com",
+      "createdAt": "2026-12-23T13:24:42.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 117,
+          "comments": 203,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51022760"
+        }
+      ],
+      "normalized": 0.667,
+      "score": 1.977
+    },
+    {
+      "id": "dfab52972b91",
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "canonicalUrl": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "domain": "symbolic.software",
+      "createdAt": "2026-12-23T12:58:14.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 88,
+          "comments": 26,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51022452"
+        }
+      ],
+      "normalized": 0.601,
+      "score": 1.598
+    },
+    {
+      "id": "82987d83eb44",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51021542",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-23T11:29:39.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 145,
+          "comments": 101,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51021542"
+        }
+      ],
+      "normalized": 0.708,
+      "score": 1.363
+    },
+    {
+      "id": "accfebce9b94",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-23T08:57:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 462,
+          "comments": 353,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51020354"
+        }
+      ],
+      "normalized": 0.881,
+      "score": 1.084
+    },
+    {
+      "id": "1dbe473a8056",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51019938",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-23T08:07:08.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1456,
+          "comments": 615,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51019938"
+        }
+      ],
+      "normalized": 0.982,
+      "score": 1.064
+    },
+    {
+      "id": "af21fd9b9415",
+      "title": "What Claude 3D Builds produces",
+      "url": "https://compilecad.com/claude-3d-builds",
+      "canonicalUrl": "https://compilecad.com/claude-3d-builds",
+      "domain": "compilecad.com",
+      "createdAt": "2026-12-23T14:08:29.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 31,
+          "comments": 29,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51023248"
+        }
+      ],
+      "normalized": 0.214,
+      "score": 0.773
+    },
+    {
+      "id": "e73662f8cc69",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "canonicalUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "domain": "platform.kimi.ai",
+      "createdAt": "2026-12-23T06:27:34.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 386,
+          "comments": 128,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51019176"
+        }
+      ],
+      "normalized": 0.857,
+      "score": 0.74
+    },
+    {
+      "id": "2e81f23ff368",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "canonicalUrl": "https://adriankrebs.ch/hn-lab-sentiment",
+      "domain": "adriankrebs.ch",
+      "createdAt": "2026-12-23T17:46:50.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 14,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51026332"
+        }
+      ],
+      "normalized": 0.042,
+      "score": 0.701
+    }
+  ]
+}
