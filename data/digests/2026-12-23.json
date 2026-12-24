@@ -1,292 +1,292 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T18:28:21.566Z",
+  "generatedAt": "2026-12-24T04:53:37.704Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "66afeb9eb35e",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "canonicalUrl": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
-      "domain": "vectorware.com",
-      "createdAt": "2026-12-23T16:29:20.000Z",
+      "id": "97e4543fac59",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "canonicalUrl": "https://arxiv.org/abs/2612.37536",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-24T00:00:00.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 122,
-          "comments": 43,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51025260"
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 41,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.37536"
         }
       ],
-      "normalized": 0.679,
-      "score": 5.637
+      "normalized": 0.975,
+      "score": 3.018
     },
     {
-      "id": "a8f7dfc4bab6",
-      "title": "OpenAI also becomes unusable – what next?",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51025085",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-23T16:17:24.000Z",
+      "id": "43ab78c2f747",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "url": "https://arxiv.org/abs/2612.34691",
+      "canonicalUrl": "https://arxiv.org/abs/2612.34691",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-24T00:00:00.000Z",
       "appearances": [
         {
-          "source": "hn",
-          "label": "HN",
-          "points": 77,
-          "comments": 77,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51025085"
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 23,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.34691"
         }
       ],
-      "normalized": 0.536,
-      "score": 4.077
+      "normalized": 0.925,
+      "score": 2.864
     },
     {
-      "id": "d4896ba89d60",
-      "title": "Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51025030",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-23T16:13:27.000Z",
+      "id": "73a1428e1633",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "canonicalUrl": "https://micjm.com/blog/opus-5.6-most-condescending",
+      "domain": "micjm.com",
+      "createdAt": "2026-12-23T23:53:32.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 74,
-          "comments": 66,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51025030"
+          "points": 327,
+          "comments": 184,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51030873"
         }
       ],
-      "normalized": 0.512,
-      "score": 3.788
+      "normalized": 0.863,
+      "score": 2.598
     },
     {
-      "id": "8d83c6f157ba",
-      "title": "GLM-5.4 Weights Released",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "canonicalUrl": "https://huggingface.co/zai-org/GLM-5.4",
-      "domain": "huggingface.co",
-      "createdAt": "2026-12-23T14:42:01.000Z",
+      "id": "6c91f7592eaf",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "canonicalUrl": "https://devin.ai/blog/neon-vs-opus",
+      "domain": "devin.ai",
+      "createdAt": "2026-12-23T23:51:07.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 278,
-          "comments": 58,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51023701"
-        }
-      ],
-      "normalized": 0.827,
-      "score": 3.526
-    },
-    {
-      "id": "a1fa4feb96a2",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "canonicalUrl": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "domain": "notebookcheck.net",
-      "createdAt": "2026-12-23T13:19:20.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 479,
-          "comments": 137,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51022703"
-        }
-      ],
-      "normalized": 0.893,
-      "score": 2.588
-    },
-    {
-      "id": "caf11fb46704",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "canonicalUrl": "https://github.com/erfanzar/inferrex",
-      "domain": "github.com",
-      "createdAt": "2026-12-23T13:43:24.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 232,
+          "points": 184,
           "comments": 57,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51022963"
+          "discussionUrl": "https://news.ycombinator.com/item?id=51030851"
         }
       ],
-      "normalized": 0.798,
-      "score": 2.565
+      "normalized": 0.774,
+      "score": 2.306
     },
     {
-      "id": "cba5c849331e",
-      "title": "OSS Scanner: Early results and updates",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "canonicalUrl": "https://anthropic.com/research/oss-scanner-dec-2026",
-      "domain": "anthropic.com",
-      "createdAt": "2026-12-23T16:41:44.000Z",
+      "id": "de4fc503b115",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "canonicalUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "domain": "huggingface.co",
+      "createdAt": "2026-12-24T00:49:37.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 32,
-          "comments": 15,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51025439"
+          "points": 87,
+          "comments": 33,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51031390"
         }
       ],
-      "normalized": 0.232,
-      "score": 2.123
+      "normalized": 0.583,
+      "score": 2.273
     },
     {
-      "id": "d284682679f5",
-      "title": "The Great AI Freakout Is Coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "canonicalUrl": "https://fortressofdoors.com/the-great-ai-freakout-is-coming",
-      "domain": "fortressofdoors.com",
-      "createdAt": "2026-12-23T13:24:42.000Z",
+      "id": "5878bb90b176",
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "url": "https://arxiv.org/abs/2612.38896",
+      "canonicalUrl": "https://arxiv.org/abs/2612.38896",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-24T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.38896"
+        }
+      ],
+      "normalized": 0.425,
+      "score": 1.316
+    },
+    {
+      "id": "a8570e82dccf",
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+      "url": "https://arxiv.org/abs/2612.20083",
+      "canonicalUrl": "https://arxiv.org/abs/2612.20083",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-24T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.20083"
+        }
+      ],
+      "normalized": 0.425,
+      "score": 1.316
+    },
+    {
+      "id": "a2b4d40c2b16",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51027707",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-23T19:26:21.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 117,
-          "comments": 203,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51022760"
+          "points": 508,
+          "comments": 200,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51027707"
         }
       ],
-      "normalized": 0.667,
-      "score": 1.977
+      "normalized": 0.923,
+      "score": 1.145
     },
     {
-      "id": "dfab52972b91",
-      "title": "Making sense of Anthropic's crypto dump",
-      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-      "canonicalUrl": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-      "domain": "symbolic.software",
-      "createdAt": "2026-12-23T12:58:14.000Z",
+      "id": "ed787b969499",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "canonicalUrl": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "domain": "the-decoder.com",
+      "createdAt": "2026-12-23T20:58:30.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 88,
-          "comments": 26,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51022452"
+          "points": 93,
+          "comments": 80,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51028795"
         }
       ],
       "normalized": 0.601,
-      "score": 1.598
+      "score": 0.967
     },
     {
-      "id": "82987d83eb44",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51021542",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-23T11:29:39.000Z",
+      "id": "3ac06279d1ef",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "canonicalUrl": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "domain": "e2b.dev",
+      "createdAt": "2026-12-23T19:56:25.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 145,
-          "comments": 101,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51021542"
+          "points": 137,
+          "comments": 73,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51028083"
         }
       ],
-      "normalized": 0.708,
-      "score": 1.363
+      "normalized": 0.69,
+      "score": 0.929
     },
     {
-      "id": "accfebce9b94",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-23T08:57:45.000Z",
+      "id": "eff1e3cd2885",
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "canonicalUrl": "https://runbeyondreality.com/",
+      "domain": "runbeyondreality.com",
+      "createdAt": "2026-12-23T23:06:06.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 462,
-          "comments": 353,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51020354"
+          "points": 44,
+          "comments": 18,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51030392"
         }
       ],
-      "normalized": 0.881,
-      "score": 1.084
+      "normalized": 0.327,
+      "score": 0.813
     },
     {
-      "id": "1dbe473a8056",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51019938",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-23T08:07:08.000Z",
+      "id": "d398d128310b",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "canonicalUrl": "https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "domain": "theatlantic.com",
+      "createdAt": "2026-12-23T19:02:35.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 1456,
-          "comments": 615,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51019938"
+          "points": 133,
+          "comments": 133,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51027369"
         }
       ],
-      "normalized": 0.982,
-      "score": 1.064
+      "normalized": 0.685,
+      "score": 0.799
     },
     {
-      "id": "af21fd9b9415",
-      "title": "What Claude 3D Builds produces",
-      "url": "https://compilecad.com/claude-3d-builds",
-      "canonicalUrl": "https://compilecad.com/claude-3d-builds",
-      "domain": "compilecad.com",
-      "createdAt": "2026-12-23T14:08:29.000Z",
+      "id": "f1e934b3ab8e",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "canonicalUrl": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "domain": "perplexity.ai",
+      "createdAt": "2026-12-23T20:41:53.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 31,
-          "comments": 29,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51023248"
+          "points": 65,
+          "comments": 30,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51028620"
         }
       ],
-      "normalized": 0.214,
-      "score": 0.773
+      "normalized": 0.476,
+      "score": 0.729
     },
     {
-      "id": "e73662f8cc69",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "canonicalUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "domain": "platform.kimi.ai",
-      "createdAt": "2026-12-23T06:27:34.000Z",
+      "id": "519b2e2b6df6",
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "canonicalUrl": "https://baseten.co/blog/inference-engineering-for-decision-models",
+      "domain": "baseten.co",
+      "createdAt": "2026-12-23T17:15:15.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 386,
-          "comments": 128,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51019176"
+          "points": 104,
+          "comments": 12,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51025904"
         }
       ],
-      "normalized": 0.857,
-      "score": 0.74
+      "normalized": 0.643,
+      "score": 0.583
     },
     {
-      "id": "2e81f23ff368",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "canonicalUrl": "https://adriankrebs.ch/hn-lab-sentiment",
-      "domain": "adriankrebs.ch",
-      "createdAt": "2026-12-23T17:46:50.000Z",
+      "id": "b78a12b81079",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "canonicalUrl": "https://gpumart.com/listings",
+      "domain": "gpumart.com",
+      "createdAt": "2026-12-23T19:34:22.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 14,
-          "comments": 2,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51026332"
+          "points": 59,
+          "comments": 95,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51027798"
         }
       ],
-      "normalized": 0.042,
-      "score": 0.701
+      "normalized": 0.446,
+      "score": 0.566
     }
   ]
 }
