@@ -1,8 +1,160 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T18:07:29.884Z",
+  "generatedAt": "2026-12-25T04:39:42.182Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "02209ff4855b",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://arxiv.org/abs/2612.32186",
+      "canonicalUrl": "https://arxiv.org/abs/2612.32186",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-25T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 31,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.32186"
+        }
+      ],
+      "normalized": 0.875,
+      "score": 2.881
+    },
+    {
+      "id": "968e2711056e",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://arxiv.org/abs/2612.31967",
+      "canonicalUrl": "https://arxiv.org/abs/2612.31967",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-25T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 16,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.31967"
+        }
+      ],
+      "normalized": 0.75,
+      "score": 2.469
+    },
+    {
+      "id": "fca35c8fb238",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "url": "https://arxiv.org/abs/2612.40964",
+      "canonicalUrl": "https://arxiv.org/abs/2612.40964",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-25T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 7,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.40964"
+        }
+      ],
+      "normalized": 0.525,
+      "score": 1.729
+    },
+    {
+      "id": "f547ff23a583",
+      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+      "url": "https://arxiv.org/abs/2612.32047",
+      "canonicalUrl": "https://arxiv.org/abs/2612.32047",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-25T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 5,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.32047"
+        }
+      ],
+      "normalized": 0.475,
+      "score": 1.564
+    },
+    {
+      "id": "b37816112f40",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "canonicalUrl": "https://github.com/openai/codex/issues/70477",
+      "domain": "github.com",
+      "createdAt": "2026-12-24T20:02:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 469,
+          "comments": 203,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51042083"
+        }
+      ],
+      "normalized": 0.882,
+      "score": 1.253
+    },
+    {
+      "id": "a6666e59d27d",
+      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+      "url": "https://arxiv.org/abs/2612.38977",
+      "canonicalUrl": "https://arxiv.org/abs/2612.38977",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-25T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.38977"
+        }
+      ],
+      "normalized": 0.375,
+      "score": 1.235
+    },
+    {
+      "id": "e4ce19a1da91",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://arxiv.org/abs/2612.35524",
+      "canonicalUrl": "https://arxiv.org/abs/2612.35524",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-25T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.35524"
+        }
+      ],
+      "normalized": 0.375,
+      "score": 1.235
+    },
+    {
+      "id": "4f51a83d38ad",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "canonicalUrl": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "domain": "rockdesk.io",
+      "createdAt": "2026-12-24T22:16:21.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 102,
+          "comments": 33,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51043481"
+        }
+      ],
+      "normalized": 0.527,
+      "score": 1.146
+    },
     {
       "id": "536452d52a5b",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
@@ -20,45 +172,7 @@
         }
       ],
       "normalized": 0.694,
-      "score": 4.797
-    },
-    {
-      "id": "d2d3b7129bf9",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51039208",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-24T15:58:39.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 90,
-          "comments": 96,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51039208"
-        }
-      ],
-      "normalized": 0.476,
-      "score": 3.676
-    },
-    {
-      "id": "22c048dda326",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "canonicalUrl": "https://reddit.com/r/codex/s/Tgrc4tzo4a",
-      "domain": "reddit.com",
-      "createdAt": "2026-12-24T12:47:51.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 321,
-          "comments": 190,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51036911"
-        }
-      ],
-      "normalized": 0.806,
-      "score": 2.237
+      "score": 0.533
     },
     {
       "id": "d259095bd86a",
@@ -77,7 +191,64 @@
         }
       ],
       "normalized": 0.968,
-      "score": 2.024
+      "score": 0.478
+    },
+    {
+      "id": "22c048dda326",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "canonicalUrl": "https://reddit.com/r/codex/s/Tgrc4tzo4a",
+      "domain": "reddit.com",
+      "createdAt": "2026-12-24T12:47:51.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 321,
+          "comments": 190,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51036911"
+        }
+      ],
+      "normalized": 0.806,
+      "score": 0.45
+    },
+    {
+      "id": "d2d3b7129bf9",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51039208",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-24T15:58:39.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 90,
+          "comments": 96,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51039208"
+        }
+      ],
+      "normalized": 0.476,
+      "score": 0.378
+    },
+    {
+      "id": "7c332bec9a91",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "canonicalUrl": "https://404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
+      "domain": "404media.co",
+      "createdAt": "2026-12-24T17:17:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 63,
+          "comments": 20,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51040212"
+        }
+      ],
+      "normalized": 0.391,
+      "score": 0.368
     },
     {
       "id": "d7b04f0e5a16",
@@ -96,197 +267,26 @@
         }
       ],
       "normalized": 0.581,
-      "score": 1.961
+      "score": 0.35
     },
     {
-      "id": "51e56dac23a3",
-      "title": "I'm an AI Researcher. I Had AI Psychosis",
-      "url": "https://thewalrus.ca/ai-psychosis/",
-      "canonicalUrl": "https://thewalrus.ca/ai-psychosis",
-      "domain": "thewalrus.ca",
-      "createdAt": "2026-12-24T15:18:54.000Z",
+      "id": "2d874e8c9d36",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "canonicalUrl": "https://theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+      "domain": "theatlantic.com",
+      "createdAt": "2026-12-24T18:55:36.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 25,
-          "comments": 15,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51038697"
+          "points": 47,
+          "comments": 22,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51041330"
         }
       ],
-      "normalized": 0.105,
-      "score": 0.62
-    },
-    {
-      "id": "8d4483d5f38e",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "canonicalUrl": "https://reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-      "domain": "reddit.com",
-      "createdAt": "2026-12-24T05:23:39.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 185,
-          "comments": 68,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51033607"
-        }
-      ],
-      "normalized": 0.685,
-      "score": 0.541
-    },
-    {
-      "id": "11af01232ac1",
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "canonicalUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "domain": "openai.com",
-      "createdAt": "2026-12-24T02:13:48.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 429,
-          "comments": 439,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51032133"
-        }
-      ],
-      "normalized": 0.879,
-      "score": 0.489
-    },
-    {
-      "id": "32df23d98fbf",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "url": "https://arxiv.org/abs/2612.39766",
-      "canonicalUrl": "https://arxiv.org/abs/2612.39766",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 185,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.39766"
-        }
-      ],
-      "normalized": 0.975,
-      "score": 0.439
-    },
-    {
-      "id": "32366c815f7c",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "url": "https://arxiv.org/abs/2612.39625",
-      "canonicalUrl": "https://arxiv.org/abs/2612.39625",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 51,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.39625"
-        }
-      ],
-      "normalized": 0.875,
-      "score": 0.394
-    },
-    {
-      "id": "595cc9abe176",
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "url": "https://arxiv.org/abs/2612.38306",
-      "canonicalUrl": "https://arxiv.org/abs/2612.38306",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 30,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.38306"
-        }
-      ],
-      "normalized": 0.8,
-      "score": 0.36
-    },
-    {
-      "id": "21fee8e22001",
-      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-      "url": "https://arxiv.org/abs/2612.39200",
-      "canonicalUrl": "https://arxiv.org/abs/2612.39200",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 22,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.39200"
-        }
-      ],
-      "normalized": 0.725,
-      "score": 0.326
-    },
-    {
-      "id": "96c7632a28c2",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "url": "https://arxiv.org/abs/2612.38888",
-      "canonicalUrl": "https://arxiv.org/abs/2612.38888",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 14,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.38888"
-        }
-      ],
-      "normalized": 0.675,
-      "score": 0.304
-    },
-    {
-      "id": "859c16e42cb5",
-      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.38446",
-      "canonicalUrl": "https://arxiv.org/abs/2612.38446",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 13,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.38446"
-        }
-      ],
-      "normalized": 0.625,
-      "score": 0.281
-    },
-    {
-      "id": "74edc454b4dd",
-      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-      "url": "https://arxiv.org/abs/2612.38570",
-      "canonicalUrl": "https://arxiv.org/abs/2612.38570",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 12,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.38570"
-        }
-      ],
-      "normalized": 0.6,
-      "score": 0.27
+      "normalized": 0.264,
+      "score": 0.313
     }
   ]
 }
