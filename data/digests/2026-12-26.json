@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T17:11:05.459Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "a9af9ae6594c",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "canonicalUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "domain": "epoch.ai",
+      "createdAt": "2026-12-26T16:19:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 111,
+          "comments": 36,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51062875"
+        }
+      ],
+      "normalized": 0.654,
+      "score": 9.841
+    },
+    {
+      "id": "b22f0f4dfc6c",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "canonicalUrl": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "domain": "futurism.com",
+      "createdAt": "2026-12-26T15:20:23.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 159,
+          "comments": 75,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51062008"
+        }
+      ],
+      "normalized": 0.748,
+      "score": 6.623
+    },
+    {
+      "id": "2dd5cb59a388",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "canonicalUrl": "https://github.com/CyberTofue/Superintelligence-1",
+      "domain": "github.com",
+      "createdAt": "2026-12-26T15:29:30.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 113,
+          "comments": 80,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51062125"
+        }
+      ],
+      "normalized": 0.661,
+      "score": 6.297
+    },
+    {
+      "id": "50a8c245c7a5",
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51060903",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-26T13:37:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 46,
+          "comments": 92,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51060903"
+        }
+      ],
+      "normalized": 0.339,
+      "score": 1.546
+    },
+    {
+      "id": "4379ac918329",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "canonicalUrl": "https://bbc.com/news/articles/c3rrr5gdreveo",
+      "domain": "bbc.com",
+      "createdAt": "2026-12-26T13:48:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 29,
+          "comments": 58,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51060978"
+        }
+      ],
+      "normalized": 0.157,
+      "score": 0.764
+    },
+    {
+      "id": "6305b525187b",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "canonicalUrl": "https://science.org/doi/10.1126/science.ael6556",
+      "domain": "science.org",
+      "createdAt": "2026-12-26T06:21:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 131,
+          "comments": 153,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51058031"
+        }
+      ],
+      "normalized": 0.701,
+      "score": 0.709
+    },
+    {
+      "id": "dd8a7e0f9141",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "domain": "simonwillison.net",
+      "createdAt": "2026-12-26T05:10:47.000Z",
+      "appearances": [
+        {
+          "source": "rss",
+          "label": "Simon Willison",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.432
+    },
+    {
+      "id": "0356183d565b",
+      "title": "If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "domain": "theguardian.com",
+      "createdAt": "2026-12-26T14:04:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 19,
+          "comments": 21,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51061116"
+        }
+      ],
+      "normalized": 0.079,
+      "score": 0.418
+    },
+    {
+      "id": "a56267cfe118",
+      "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
+      "url": "https://twitter.com/elonmusk/status/2136508265571721228",
+      "canonicalUrl": "https://twitter.com/elonmusk/status/2136508265571721228",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-26T01:23:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 37,
+          "comments": 13,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51056117"
+        }
+      ],
+      "normalized": 0.244,
+      "score": 0.137
+    },
+    {
+      "id": "f57779c6b1aa",
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "canonicalUrl": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-25T16:47:52.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 59,
+          "comments": 114,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51051239"
+        }
+      ],
+      "normalized": 0.433,
+      "score": 0.12
+    },
+    {
+      "id": "7b550a9586f2",
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "canonicalUrl": "https://jairajdevadiga.com/ai-is-an-anti-tool",
+      "domain": "jairajdevadiga.com",
+      "createdAt": "2026-12-25T16:21:01.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 59,
+          "comments": 43,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51050975"
+        }
+      ],
+      "normalized": 0.433,
+      "score": 0.116
+    },
+    {
+      "id": "10f1a0bf5879",
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51053043",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-25T19:42:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 40,
+          "comments": 27,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51053043"
+        }
+      ],
+      "normalized": 0.283,
+      "score": 0.097
+    },
+    {
+      "id": "c7525cd9462f",
+      "title": "How Perplexity made sessions faster",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "canonicalUrl": "https://perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "domain": "perplexity.ai",
+      "createdAt": "2026-12-25T12:30:48.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 56,
+          "comments": 20,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51048822"
+        }
+      ],
+      "normalized": 0.409,
+      "score": 0.086
+    },
+    {
+      "id": "b8553593681e",
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "url": "https://github.com/cr0sh/leo-public",
+      "canonicalUrl": "https://github.com/cr0sh/leo-public",
+      "domain": "github.com",
+      "createdAt": "2026-12-25T16:15:17.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 42,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51050915"
+        }
+      ],
+      "normalized": 0.315,
+      "score": 0.084
+    },
+    {
+      "id": "8f6e3795addd",
+      "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
+      "url": "https://twitter.com/MistralAI/status/2136113685974421903",
+      "canonicalUrl": "https://twitter.com/MistralAI/status/2136113685974421903",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-25T15:36:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 40,
+          "comments": 10,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51050546"
+        }
+      ],
+      "normalized": 0.283,
+      "score": 0.072
+    }
+  ]
+}
