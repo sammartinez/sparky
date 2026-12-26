@@ -1,8 +1,141 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T18:08:37.740Z",
+  "generatedAt": "2026-12-26T04:37:12.920Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "fd1532bd72be",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "canonicalUrl": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "domain": "artificialanalysis.ai",
+      "createdAt": "2026-12-26T01:55:21.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 76,
+          "comments": 89,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51056347"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 3.087
+    },
+    {
+      "id": "16fc53a67e13",
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "canonicalUrl": "https://ytimesy.com/blog/bash-only",
+      "domain": "ytimesy.com",
+      "createdAt": "2026-12-26T00:25:10.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 89,
+          "comments": 81,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51055600"
+        }
+      ],
+      "normalized": 0.583,
+      "score": 2.185
+    },
+    {
+      "id": "c95cdd6caf15",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "canonicalUrl": "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "domain": "lesswrong.com",
+      "createdAt": "2026-12-25T23:17:07.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 138,
+          "comments": 84,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51054983"
+        }
+      ],
+      "normalized": 0.708,
+      "score": 1.961
+    },
+    {
+      "id": "f277bd263e05",
+      "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+      "url": "https://news.ycombinator.com/item?id=51055881",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51055881",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-26T00:55:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 40,
+          "comments": 31,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51055881"
+        }
+      ],
+      "normalized": 0.292,
+      "score": 1.275
+    },
+    {
+      "id": "ed76c0b96ecd",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "canonicalUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-25T19:58:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 269,
+          "comments": 153,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51053188"
+        }
+      ],
+      "normalized": 0.867,
+      "score": 1.227
+    },
+    {
+      "id": "df397f7f5b0a",
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "canonicalUrl": "https://typesafe.ai/blog/jev-1-16",
+      "domain": "typesafe.ai",
+      "createdAt": "2026-12-25T19:15:02.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 154,
+          "comments": 84,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51052794"
+        }
+      ],
+      "normalized": 0.767,
+      "score": 0.964
+    },
+    {
+      "id": "fa5f6478473b",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "url": "https://heartofthelake.art/",
+      "canonicalUrl": "https://heartofthelake.art/",
+      "domain": "heartofthelake.art",
+      "createdAt": "2026-12-25T20:44:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 47,
+          "comments": 47,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51053701"
+        }
+      ],
+      "normalized": 0.35,
+      "score": 0.568
+    },
     {
       "id": "2f7888b38015",
       "title": "The Grug Brained AI-Developer: An LLM appendix",
@@ -27,7 +160,64 @@
         }
       ],
       "normalized": 0.5,
-      "score": 3.916
+      "score": 0.532
+    },
+    {
+      "id": "a69dc25c1eee",
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "canonicalUrl": "https://foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "domain": "foxnews.com",
+      "createdAt": "2026-12-26T02:32:50.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 17,
+          "comments": 14,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51056597"
+        }
+      ],
+      "normalized": 0.067,
+      "score": 0.532
+    },
+    {
+      "id": "43919d176085",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "canonicalUrl": "https://github.com/italianconcerto/roguelm",
+      "domain": "github.com",
+      "createdAt": "2026-12-25T17:48:18.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 75,
+          "comments": 10,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51051890"
+        }
+      ],
+      "normalized": 0.492,
+      "score": 0.499
+    },
+    {
+      "id": "324d29ff2f86",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "canonicalUrl": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "domain": "bair.berkeley.edu",
+      "createdAt": "2026-12-26T00:19:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 27,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51055548"
+        }
+      ],
+      "normalized": 0.125,
+      "score": 0.457
     },
     {
       "id": "4f2ac1f04158",
@@ -46,7 +236,7 @@
         }
       ],
       "normalized": 0.6,
-      "score": 3.891
+      "score": 0.456
     },
     {
       "id": "b6e88a239882",
@@ -65,235 +255,45 @@
         }
       ],
       "normalized": 0.516,
-      "score": 3.716
+      "score": 0.404
     },
     {
-      "id": "f57779c6b1aa",
-      "title": "I think I suffer from what I'd call AGI nihilism",
-      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
-      "canonicalUrl": "https://twitter.com/nicbstme/status/2135928039590805633",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-25T16:47:52.000Z",
+      "id": "9148e31342dd",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "canonicalUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "domain": "developers.googleblog.com",
+      "createdAt": "2026-12-25T17:35:19.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 45,
-          "comments": 54,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51051239"
+          "points": 57,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51051727"
         }
       ],
-      "normalized": 0.274,
-      "score": 3.112
+      "normalized": 0.4,
+      "score": 0.394
     },
     {
-      "id": "7b550a9586f2",
-      "title": "AI Is an Anti-Tool",
-      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-      "canonicalUrl": "https://jairajdevadiga.com/ai-is-an-anti-tool",
-      "domain": "jairajdevadiga.com",
-      "createdAt": "2026-12-25T16:21:01.000Z",
+      "id": "3dd20b667829",
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "canonicalUrl": "https://cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "domain": "cnn.com",
+      "createdAt": "2026-12-25T18:29:40.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 23,
-          "comments": 5,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51050975"
+          "points": 36,
+          "comments": 31,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51052341"
         }
       ],
-      "normalized": 0.095,
-      "score": 0.859
-    },
-    {
-      "id": "14eaf4081f65",
-      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
-      "canonicalUrl": "https://reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23",
-      "domain": "reuters.com",
-      "createdAt": "2026-12-25T14:17:42.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 29,
-          "comments": 0,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51049824"
-        }
-      ],
-      "normalized": 0.147,
-      "score": 0.613
-    },
-    {
-      "id": "c7525cd9462f",
-      "title": "How Perplexity made sessions faster",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "canonicalUrl": "https://perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "domain": "perplexity.ai",
-      "createdAt": "2026-12-25T12:30:48.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 40,
-          "comments": 18,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51048822"
-        }
-      ],
-      "normalized": 0.232,
-      "score": 0.597
-    },
-    {
-      "id": "d77e0a42b1be",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "url": "https://arxiv.org/abs/2612.41291",
-      "canonicalUrl": "https://arxiv.org/abs/2612.41291",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 91,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.41291"
-        }
-      ],
-      "normalized": 0.975,
-      "score": 0.438
-    },
-    {
-      "id": "4e9ac3b87a04",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "url": "https://arxiv.org/abs/2612.41368",
-      "canonicalUrl": "https://arxiv.org/abs/2612.41368",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 30,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.41368"
-        }
-      ],
-      "normalized": 0.85,
-      "score": 0.382
-    },
-    {
-      "id": "b68e38d59dea",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://arxiv.org/abs/2612.41450",
-      "canonicalUrl": "https://arxiv.org/abs/2612.41450",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 24,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.41450"
-        }
-      ],
-      "normalized": 0.775,
-      "score": 0.348
-    },
-    {
-      "id": "e9967235c586",
-      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-      "url": "https://arxiv.org/abs/2612.39025",
-      "canonicalUrl": "https://arxiv.org/abs/2612.39025",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 11,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.39025"
-        }
-      ],
-      "normalized": 0.675,
-      "score": 0.303
-    },
-    {
-      "id": "3449ccec8bc5",
-      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-      "url": "https://arxiv.org/abs/2612.41441",
-      "canonicalUrl": "https://arxiv.org/abs/2612.41441",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 11,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.41441"
-        }
-      ],
-      "normalized": 0.675,
-      "score": 0.303
-    },
-    {
-      "id": "3cbd52fb1c0c",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "url": "https://arxiv.org/abs/2612.40097",
-      "canonicalUrl": "https://arxiv.org/abs/2612.40097",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 9,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.40097"
-        }
-      ],
-      "normalized": 0.525,
-      "score": 0.236
-    },
-    {
-      "id": "b16705a682eb",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "url": "https://arxiv.org/abs/2612.40502",
-      "canonicalUrl": "https://arxiv.org/abs/2612.40502",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 8,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.40502"
-        }
-      ],
-      "normalized": 0.475,
-      "score": 0.213
-    },
-    {
-      "id": "c946ff155ee2",
-      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-      "url": "https://arxiv.org/abs/2612.41332",
-      "canonicalUrl": "https://arxiv.org/abs/2612.41332",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-25T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 8,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.41332"
-        }
-      ],
-      "normalized": 0.475,
-      "score": 0.213
+      "normalized": 0.267,
+      "score": 0.299
     }
   ]
 }
