@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T17:39:47.772Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "0f1ee0be9447",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "canonicalUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "domain": "deepmind.google",
+      "createdAt": "2026-12-27T14:50:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 106,
+          "comments": 124,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51074534"
+        },
+        {
+          "source": "rss",
+          "label": "Google DeepMind",
+          "points": null,
+          "comments": null
+        }
+      ],
+      "normalized": 0.596,
+      "score": 5.269
+    },
+    {
+      "id": "714b14c8ec58",
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "canonicalUrl": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app",
+      "domain": "softwaremechanic.mataroa.blog",
+      "createdAt": "2026-12-27T14:37:41.483Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 2.725
+    },
+    {
+      "id": "2439b5d51133",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "canonicalUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "domain": "epoch.ai",
+      "createdAt": "2026-12-27T13:29:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 165,
+          "comments": 92,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51073598"
+        }
+      ],
+      "normalized": 0.702,
+      "score": 2.651
+    },
+    {
+      "id": "d7bbb5154d79",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "canonicalUrl": "https://nippon.com/en/articles/-/58275",
+      "domain": "nippon.com",
+      "createdAt": "2026-12-27T09:16:39.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 356,
+          "comments": 209,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51072023"
+        }
+      ],
+      "normalized": 0.923,
+      "score": 1.367
+    },
+    {
+      "id": "936ec27989c7",
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "canonicalUrl": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "domain": "txt.ltdk.xyz",
+      "createdAt": "2026-12-27T14:29:52.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 26,
+          "comments": 52,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51074176"
+        }
+      ],
+      "normalized": 0.096,
+      "score": 0.5
+    },
+    {
+      "id": "f89281e19a49",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "canonicalUrl": "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "domain": "intel.com",
+      "createdAt": "2026-12-27T04:46:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 112,
+          "comments": 55,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51070459"
+        }
+      ],
+      "normalized": 0.644,
+      "score": 0.498
+    },
+    {
+      "id": "271add791d1f",
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "canonicalUrl": "https://jeremycai.com/writing/new-model-decay",
+      "domain": "jeremycai.com",
+      "createdAt": "2026-12-27T04:25:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 40,
+          "comments": 35,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51070318"
+        }
+      ],
+      "normalized": 0.298,
+      "score": 0.221
+    },
+    {
+      "id": "c96c95537583",
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "canonicalUrl": "https://youtube.com/watch?v=ILOnf8ZRgcY",
+      "domain": "youtube.com",
+      "createdAt": "2026-12-27T09:10:31.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 25,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51071978"
+        }
+      ],
+      "normalized": 0.077,
+      "score": 0.112
+    },
+    {
+      "id": "ed804e6edfe6",
+      "title": "Hater's Guide to the AI Bubble",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "canonicalUrl": "https://wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble",
+      "domain": "wheresyoured.at",
+      "createdAt": "2026-12-27T03:27:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 28,
+          "comments": 13,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51069941"
+        }
+      ],
+      "normalized": 0.154,
+      "score": 0.102
+    },
+    {
+      "id": "1cb23b769cfb",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "canonicalUrl": "https://github.com/MuhammadSadiyev/zllm",
+      "domain": "github.com",
+      "createdAt": "2026-12-26T20:11:08.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 28,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51066020"
+        }
+      ],
+      "normalized": 0.154,
+      "score": 0.052
+    },
+    {
+      "id": "0356183d565b",
+      "title": "If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "domain": "theguardian.com",
+      "createdAt": "2026-12-26T14:04:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 34,
+          "comments": 29,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51061116"
+        }
+      ],
+      "normalized": 0.221,
+      "score": 0.05
+    },
+    {
+      "id": "4379ac918329",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "canonicalUrl": "https://bbc.com/news/articles/c3rrr5gdreveo",
+      "domain": "bbc.com",
+      "createdAt": "2026-12-26T13:48:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 34,
+          "comments": 71,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51060978"
+        }
+      ],
+      "normalized": 0.221,
+      "score": 0.049
+    },
+    {
+      "id": "9e4f10e18684",
+      "title": "Why biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "canonicalUrl": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "domain": "bartkolendowski.com",
+      "createdAt": "2026-12-26T19:49:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 18,
+          "comments": 43,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51065739"
+        }
+      ],
+      "normalized": 0.01,
+      "score": 0.003
+    },
+    {
+      "id": "b585c444163b",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "canonicalUrl": "https://npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "domain": "npr.org",
+      "createdAt": "2026-12-26T19:36:52.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 16,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51065582"
+        }
+      ],
+      "normalized": 0,
+      "score": 0
+    }
+  ]
+}
