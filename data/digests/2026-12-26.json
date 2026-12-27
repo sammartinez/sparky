@@ -1,26 +1,83 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T17:11:05.459Z",
+  "generatedAt": "2026-12-27T04:20:16.462Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "a9af9ae6594c",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "canonicalUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "domain": "epoch.ai",
-      "createdAt": "2026-12-26T16:19:19.000Z",
+      "id": "6b145269f384",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "canonicalUrl": "https://biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "domain": "biometricupdate.com",
+      "createdAt": "2026-12-26T23:38:35.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 111,
-          "comments": 36,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51062875"
+          "points": 112,
+          "comments": 53,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51068225"
         }
       ],
-      "normalized": 0.654,
-      "score": 9.841
+      "normalized": 0.659,
+      "score": 2.15
+    },
+    {
+      "id": "af9ca7a55eaa",
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51069669",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-27T02:48:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 30,
+          "comments": 37,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51069669"
+        }
+      ],
+      "normalized": 0.194,
+      "score": 2.001
+    },
+    {
+      "id": "86da082efb6c",
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "canonicalUrl": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai",
+      "domain": "momandpop.network",
+      "createdAt": "2026-12-27T02:36:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 23,
+          "comments": 19,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51069581"
+        }
+      ],
+      "normalized": 0.124,
+      "score": 1.163
+    },
+    {
+      "id": "cba9a4f4f7ff",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51063812",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-26T17:23:59.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 168,
+          "comments": 229,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51063812"
+        }
+      ],
+      "normalized": 0.791,
+      "score": 0.788
     },
     {
       "id": "b22f0f4dfc6c",
@@ -39,7 +96,26 @@
         }
       ],
       "normalized": 0.748,
-      "score": 6.623
+      "score": 0.572
+    },
+    {
+      "id": "a9af9ae6594c",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "canonicalUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "domain": "epoch.ai",
+      "createdAt": "2026-12-26T16:19:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 111,
+          "comments": 36,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51062875"
+        }
+      ],
+      "normalized": 0.654,
+      "score": 0.564
     },
     {
       "id": "2dd5cb59a388",
@@ -58,45 +134,64 @@
         }
       ],
       "normalized": 0.661,
-      "score": 6.297
+      "score": 0.515
     },
     {
-      "id": "50a8c245c7a5",
-      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-      "url": "https://news.ycombinator.com/item?id=51060903",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51060903",
+      "id": "209d3e29d40f",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "canonicalUrl": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "domain": "surgehq.ai",
+      "createdAt": "2026-12-26T17:32:50.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 68,
+          "comments": 14,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51063915"
+        }
+      ],
+      "normalized": 0.465,
+      "score": 0.473
+    },
+    {
+      "id": "5f2593d07934",
+      "title": "Can AI do your taxes? Not quite yet",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "canonicalUrl": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "domain": "blog.colelabs.dev",
+      "createdAt": "2026-12-26T22:49:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 27,
+          "comments": 57,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51067754"
+        }
+      ],
+      "normalized": 0.147,
+      "score": 0.39
+    },
+    {
+      "id": "01b3d3240030",
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "url": "https://news.ycombinator.com/item?id=51066065",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51066065",
       "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-26T13:37:46.000Z",
+      "createdAt": "2026-12-26T20:14:06.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 46,
-          "comments": 92,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51060903"
+          "points": 28,
+          "comments": 46,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51066065"
         }
       ],
-      "normalized": 0.339,
-      "score": 1.546
-    },
-    {
-      "id": "4379ac918329",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "canonicalUrl": "https://bbc.com/news/articles/c3rrr5gdreveo",
-      "domain": "bbc.com",
-      "createdAt": "2026-12-26T13:48:56.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 29,
-          "comments": 58,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51060978"
-        }
-      ],
-      "normalized": 0.157,
-      "score": 0.764
+      "normalized": 0.171,
+      "score": 0.265
     },
     {
       "id": "6305b525187b",
@@ -115,7 +210,45 @@
         }
       ],
       "normalized": 0.701,
-      "score": 0.709
+      "score": 0.23
+    },
+    {
+      "id": "50a8c245c7a5",
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51060903",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-26T13:37:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 46,
+          "comments": 92,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51060903"
+        }
+      ],
+      "normalized": 0.339,
+      "score": 0.213
+    },
+    {
+      "id": "db316314053c",
+      "title": "How Coding with AI Made Me a Dumber Software Engineer",
+      "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+      "canonicalUrl": "https://youtube.com/watch?v=WHIRZWgNsHo",
+      "domain": "youtube.com",
+      "createdAt": "2026-12-26T21:27:34.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 18,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51066902"
+        }
+      ],
+      "normalized": 0.085,
+      "score": 0.167
     },
     {
       "id": "dd8a7e0f9141",
@@ -133,159 +266,26 @@
         }
       ],
       "normalized": 0.5,
-      "score": 0.432
+      "score": 0.151
     },
     {
-      "id": "0356183d565b",
-      "title": "If AI is so good, why is no one using it?",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "canonicalUrl": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "domain": "theguardian.com",
-      "createdAt": "2026-12-26T14:04:26.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 19,
-          "comments": 21,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51061116"
-        }
-      ],
-      "normalized": 0.079,
-      "score": 0.418
-    },
-    {
-      "id": "a56267cfe118",
-      "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
-      "url": "https://twitter.com/elonmusk/status/2136508265571721228",
-      "canonicalUrl": "https://twitter.com/elonmusk/status/2136508265571721228",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-26T01:23:46.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 37,
-          "comments": 13,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51056117"
-        }
-      ],
-      "normalized": 0.244,
-      "score": 0.137
-    },
-    {
-      "id": "f57779c6b1aa",
-      "title": "I think I suffer from what I'd call AGI nihilism",
-      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
-      "canonicalUrl": "https://twitter.com/nicbstme/status/2135928039590805633",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-25T16:47:52.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 59,
-          "comments": 114,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51051239"
-        }
-      ],
-      "normalized": 0.433,
-      "score": 0.12
-    },
-    {
-      "id": "7b550a9586f2",
-      "title": "AI Is an Anti-Tool",
-      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-      "canonicalUrl": "https://jairajdevadiga.com/ai-is-an-anti-tool",
-      "domain": "jairajdevadiga.com",
-      "createdAt": "2026-12-25T16:21:01.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 59,
-          "comments": 43,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51050975"
-        }
-      ],
-      "normalized": 0.433,
-      "score": 0.116
-    },
-    {
-      "id": "10f1a0bf5879",
-      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "url": "https://news.ycombinator.com/item?id=51053043",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51053043",
+      "id": "338eef48c2b2",
+      "title": "Attack yourself using DeepSeek API",
+      "url": "https://news.ycombinator.com/item?id=51062079",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51062079",
       "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-25T19:42:37.000Z",
+      "createdAt": "2026-12-26T15:26:31.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 40,
-          "comments": 27,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51053043"
+          "points": 28,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51062079"
         }
       ],
-      "normalized": 0.283,
-      "score": 0.097
-    },
-    {
-      "id": "c7525cd9462f",
-      "title": "How Perplexity made sessions faster",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "canonicalUrl": "https://perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "domain": "perplexity.ai",
-      "createdAt": "2026-12-25T12:30:48.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 56,
-          "comments": 20,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51048822"
-        }
-      ],
-      "normalized": 0.409,
-      "score": 0.086
-    },
-    {
-      "id": "b8553593681e",
-      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-      "url": "https://github.com/cr0sh/leo-public",
-      "canonicalUrl": "https://github.com/cr0sh/leo-public",
-      "domain": "github.com",
-      "createdAt": "2026-12-25T16:15:17.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 42,
-          "comments": 8,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51050915"
-        }
-      ],
-      "normalized": 0.315,
-      "score": 0.084
-    },
-    {
-      "id": "8f6e3795addd",
-      "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
-      "url": "https://twitter.com/MistralAI/status/2136113685974421903",
-      "canonicalUrl": "https://twitter.com/MistralAI/status/2136113685974421903",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-25T15:36:31.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 40,
-          "comments": 10,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51050546"
-        }
-      ],
-      "normalized": 0.283,
-      "score": 0.072
+      "normalized": 0.171,
+      "score": 0.132
     }
   ]
 }
