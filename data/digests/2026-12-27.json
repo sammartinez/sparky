@@ -1,8 +1,274 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T17:39:47.772Z",
+  "generatedAt": "2026-12-28T04:47:54.807Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "5837efec41d7",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "canonicalUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-28T02:32:15.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 481,
+          "comments": 134,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51080837"
+        }
+      ],
+      "normalized": 0.945,
+      "score": 6.955
+    },
+    {
+      "id": "522784e822cb",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51080871",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-28T02:37:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 278,
+          "comments": 77,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51080871"
+        }
+      ],
+      "normalized": 0.872,
+      "score": 6.642
+    },
+    {
+      "id": "502c2948c8af",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "canonicalUrl": "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "domain": "zerohedge.com",
+      "createdAt": "2026-12-28T00:07:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 144,
+          "comments": 41,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51079731"
+        }
+      ],
+      "normalized": 0.716,
+      "score": 2.353
+    },
+    {
+      "id": "7ef323742ca3",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "url": "https://arxiv.org/abs/2612.39241",
+      "canonicalUrl": "https://arxiv.org/abs/2612.39241",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 11,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.39241"
+        }
+      ],
+      "normalized": 0.714,
+      "score": 2.267
+    },
+    {
+      "id": "3ad82c17e831",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "canonicalUrl": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "domain": "royalsociety.org",
+      "createdAt": "2026-12-28T00:19:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 73,
+          "comments": 39,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51079804"
+        }
+      ],
+      "normalized": 0.569,
+      "score": 1.973
+    },
+    {
+      "id": "73b3b05399e7",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "canonicalUrl": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "domain": "kotaku.com",
+      "createdAt": "2026-12-27T23:05:55.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 145,
+          "comments": 72,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51080089"
+        }
+      ],
+      "normalized": 0.725,
+      "score": 1.839
+    },
+    {
+      "id": "c32f2225fc4d",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "canonicalUrl": "https://echo.ls/smb1-ace",
+      "domain": "echo.ls",
+      "createdAt": "2026-12-28T00:21:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 55,
+          "comments": 14,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51079811"
+        }
+      ],
+      "normalized": 0.422,
+      "score": 1.475
+    },
+    {
+      "id": "308ef73869ab",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "canonicalUrl": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "domain": "ft.com",
+      "createdAt": "2026-12-27T19:28:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 207,
+          "comments": 146,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51077249"
+        }
+      ],
+      "normalized": 0.789,
+      "score": 1.001
+    },
+    {
+      "id": "dacc5e3bd5e0",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "canonicalUrl": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "domain": "github.com",
+      "createdAt": "2026-12-28T03:00:08.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 26,
+          "comments": 4,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51081082"
+        }
+      ],
+      "normalized": 0.101,
+      "score": 0.914
+    },
+    {
+      "id": "cbfeb43883fb",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "canonicalUrl": "https://apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "domain": "apollo.com",
+      "createdAt": "2026-12-27T21:24:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 68,
+          "comments": 76,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51078365"
+        }
+      ],
+      "normalized": 0.514,
+      "score": 0.912
+    },
+    {
+      "id": "14954d4097ba",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://arxiv.org/abs/2612.37610",
+      "canonicalUrl": "https://arxiv.org/abs/2612.37610",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.37610"
+        }
+      ],
+      "normalized": 0.286,
+      "score": 0.907
+    },
+    {
+      "id": "53084d857203",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "canonicalUrl": "https://chunkofcoal.com/posts/gpu-json",
+      "domain": "chunkofcoal.com",
+      "createdAt": "2026-12-27T16:51:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 518,
+          "comments": 92,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51075712"
+        }
+      ],
+      "normalized": 0.954,
+      "score": 0.831
+    },
+    {
+      "id": "e2a0e8235432",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "canonicalUrl": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "domain": "arnoldkling.substack.com",
+      "createdAt": "2026-12-27T19:18:59.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 106,
+          "comments": 97,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51077159"
+        }
+      ],
+      "normalized": 0.642,
+      "score": 0.794
+    },
+    {
+      "id": "d8942b519024",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "canonicalUrl": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+      "domain": "runtimenotes.com",
+      "createdAt": "2026-12-27T22:55:25.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 36,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51079145"
+        }
+      ],
+      "normalized": 0.303,
+      "score": 0.738
+    },
     {
       "id": "0f1ee0be9447",
       "title": "Dedicated Cryptanalysis Safeguards for Gemini",
@@ -26,254 +292,7 @@
         }
       ],
       "normalized": 0.596,
-      "score": 5.269
-    },
-    {
-      "id": "714b14c8ec58",
-      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
-      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
-      "canonicalUrl": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app",
-      "domain": "softwaremechanic.mataroa.blog",
-      "createdAt": "2026-12-27T14:37:41.483Z",
-      "appearances": [
-        {
-          "source": "lobsters",
-          "label": "Lobsters",
-          "points": 2,
-          "comments": 0,
-          "discussionUrl": "https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault"
-        }
-      ],
-      "normalized": 0.5,
-      "score": 2.725
-    },
-    {
-      "id": "2439b5d51133",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "canonicalUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "domain": "epoch.ai",
-      "createdAt": "2026-12-27T13:29:24.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 165,
-          "comments": 92,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51073598"
-        }
-      ],
-      "normalized": 0.702,
-      "score": 2.651
-    },
-    {
-      "id": "d7bbb5154d79",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "canonicalUrl": "https://nippon.com/en/articles/-/58275",
-      "domain": "nippon.com",
-      "createdAt": "2026-12-27T09:16:39.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 356,
-          "comments": 209,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51072023"
-        }
-      ],
-      "normalized": 0.923,
-      "score": 1.367
-    },
-    {
-      "id": "936ec27989c7",
-      "title": "Rust's LLM policy doesn't work",
-      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-      "canonicalUrl": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
-      "domain": "txt.ltdk.xyz",
-      "createdAt": "2026-12-27T14:29:52.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 26,
-          "comments": 52,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51074176"
-        }
-      ],
-      "normalized": 0.096,
-      "score": 0.5
-    },
-    {
-      "id": "f89281e19a49",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "canonicalUrl": "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "domain": "intel.com",
-      "createdAt": "2026-12-27T04:46:00.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 112,
-          "comments": 55,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51070459"
-        }
-      ],
-      "normalized": 0.644,
-      "score": 0.498
-    },
-    {
-      "id": "271add791d1f",
-      "title": "New Model Decay",
-      "url": "https://jeremycai.com/writing/new-model-decay",
-      "canonicalUrl": "https://jeremycai.com/writing/new-model-decay",
-      "domain": "jeremycai.com",
-      "createdAt": "2026-12-27T04:25:33.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 40,
-          "comments": 35,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51070318"
-        }
-      ],
-      "normalized": 0.298,
-      "score": 0.221
-    },
-    {
-      "id": "c96c95537583",
-      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
-      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-      "canonicalUrl": "https://youtube.com/watch?v=ILOnf8ZRgcY",
-      "domain": "youtube.com",
-      "createdAt": "2026-12-27T09:10:31.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 25,
-          "comments": 5,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51071978"
-        }
-      ],
-      "normalized": 0.077,
-      "score": 0.112
-    },
-    {
-      "id": "ed804e6edfe6",
-      "title": "Hater's Guide to the AI Bubble",
-      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
-      "canonicalUrl": "https://wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble",
-      "domain": "wheresyoured.at",
-      "createdAt": "2026-12-27T03:27:47.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 28,
-          "comments": 13,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51069941"
-        }
-      ],
-      "normalized": 0.154,
-      "score": 0.102
-    },
-    {
-      "id": "1cb23b769cfb",
-      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm",
-      "canonicalUrl": "https://github.com/MuhammadSadiyev/zllm",
-      "domain": "github.com",
-      "createdAt": "2026-12-26T20:11:08.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 28,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51066020"
-        }
-      ],
-      "normalized": 0.154,
-      "score": 0.052
-    },
-    {
-      "id": "0356183d565b",
-      "title": "If AI is so good, why is no one using it?",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "canonicalUrl": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "domain": "theguardian.com",
-      "createdAt": "2026-12-26T14:04:26.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 34,
-          "comments": 29,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51061116"
-        }
-      ],
-      "normalized": 0.221,
-      "score": 0.05
-    },
-    {
-      "id": "4379ac918329",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "canonicalUrl": "https://bbc.com/news/articles/c3rrr5gdreveo",
-      "domain": "bbc.com",
-      "createdAt": "2026-12-26T13:48:56.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 34,
-          "comments": 71,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51060978"
-        }
-      ],
-      "normalized": 0.221,
-      "score": 0.049
-    },
-    {
-      "id": "9e4f10e18684",
-      "title": "Why biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "canonicalUrl": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "domain": "bartkolendowski.com",
-      "createdAt": "2026-12-26T19:49:28.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 18,
-          "comments": 43,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51065739"
-        }
-      ],
-      "normalized": 0.01,
-      "score": 0.003
-    },
-    {
-      "id": "b585c444163b",
-      "title": "Faith leaders warn AI personhood would harm society",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "canonicalUrl": "https://npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "domain": "npr.org",
-      "createdAt": "2026-12-26T19:36:52.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 16,
-          "comments": 3,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51065582"
-        }
-      ],
-      "normalized": 0,
-      "score": 0
+      "score": 0.611
     }
   ]
 }
