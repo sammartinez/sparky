@@ -1,8 +1,103 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T21:51:22.920Z",
+  "generatedAt": "2026-12-29T05:56:03.125Z",
   "windowHours": 36,
   "stories": [
+    {
+      "id": "93f2632c36eb",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "canonicalUrl": "https://emeraldbook.org/news/dec-2526-2",
+      "domain": "emeraldbook.org",
+      "createdAt": "2026-12-29T04:13:21.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 167,
+          "comments": 89,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51098769"
+        }
+      ],
+      "normalized": 0.661,
+      "score": 6.24
+    },
+    {
+      "id": "02098b1a61cb",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "canonicalUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "domain": "support.claude.com",
+      "createdAt": "2026-12-29T01:18:53.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 290,
+          "comments": 203,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51097445"
+        }
+      ],
+      "normalized": 0.806,
+      "score": 2.686
+    },
+    {
+      "id": "3118ce61d624",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "canonicalUrl": "https://openuncensored.com/",
+      "domain": "openuncensored.com",
+      "createdAt": "2026-12-29T01:30:04.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 85,
+          "comments": 48,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51097527"
+        }
+      ],
+      "normalized": 0.516,
+      "score": 1.81
+    },
+    {
+      "id": "0ee1ce9f9388",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "canonicalUrl": "https://edison-land.github.io/fraude?lang=en",
+      "domain": "edison-land.github.io",
+      "createdAt": "2026-12-28T20:39:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 473,
+          "comments": 93,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51093899"
+        }
+      ],
+      "normalized": 0.879,
+      "score": 1.124
+    },
+    {
+      "id": "88a17fcb436d",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "url": "https://arxiv.org/abs/2612.41890",
+      "canonicalUrl": "https://arxiv.org/abs/2612.41890",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 5,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.41890"
+        }
+      ],
+      "normalized": 0.462,
+      "score": 1.109
+    },
     {
       "id": "4534ed39f70b",
       "title": "Time to DeClaude",
@@ -20,7 +115,26 @@
         }
       ],
       "normalized": 0.8,
-      "score": 9.564
+      "score": 1.012
+    },
+    {
+      "id": "7a2c01255566",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "canonicalUrl": "https://inference.coop/",
+      "domain": "inference.coop",
+      "createdAt": "2026-12-29T00:18:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 61,
+          "comments": 9,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51096845"
+        }
+      ],
+      "normalized": 0.379,
+      "score": 0.98
     },
     {
       "id": "6d30b833ec75",
@@ -39,7 +153,45 @@
         }
       ],
       "normalized": 0.683,
-      "score": 8.231
+      "score": 0.867
+    },
+    {
+      "id": "2a48b3e683c2",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "canonicalUrl": "https://github.com/facebookresearch/stem-fission",
+      "domain": "github.com",
+      "createdAt": "2026-12-28T21:28:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 92,
+          "comments": 30,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51094636"
+        }
+      ],
+      "normalized": 0.524,
+      "score": 0.767
+    },
+    {
+      "id": "2d6b01c8115b",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "canonicalUrl": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
+      "domain": "fortune.com",
+      "createdAt": "2026-12-28T23:38:45.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 57,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51096430"
+        }
+      ],
+      "normalized": 0.339,
+      "score": 0.753
     },
     {
       "id": "eebd76522f50",
@@ -58,26 +210,7 @@
         }
       ],
       "normalized": 0.483,
-      "score": 4.004
-    },
-    {
-      "id": "94605790cd07",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "canonicalUrl": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "domain": "bleepingcomputer.com",
-      "createdAt": "2026-12-28T18:06:20.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 113,
-          "comments": 20,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51091536"
-        }
-      ],
-      "normalized": 0.525,
-      "score": 2.252
+      "score": 0.546
     },
     {
       "id": "b5ded3646b57",
@@ -96,26 +229,26 @@
         }
       ],
       "normalized": 0.967,
-      "score": 1.239
+      "score": 0.468
     },
     {
-      "id": "9077f78836cd",
-      "title": "Doomerism is more exhausting than AI",
-      "url": "https://news.ycombinator.com/item?id=51089986",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51089986",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-28T16:29:37.000Z",
+      "id": "94605790cd07",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "canonicalUrl": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "domain": "bleepingcomputer.com",
+      "createdAt": "2026-12-28T18:06:20.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 61,
-          "comments": 42,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51089986"
+          "points": 113,
+          "comments": 20,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51091536"
         }
       ],
-      "normalized": 0.408,
-      "score": 1.123
+      "normalized": 0.525,
+      "score": 0.464
     },
     {
       "id": "fc4b1a397af4",
@@ -134,159 +267,26 @@
         }
       ],
       "normalized": 0.817,
-      "score": 1.056
+      "score": 0.397
     },
     {
-      "id": "237cbba1f2ab",
-      "title": "Claude Desktop ran hidden system checks on users' PCs",
-      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
-      "canonicalUrl": "https://neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
-      "domain": "neowin.net",
-      "createdAt": "2026-12-28T18:51:26.000Z",
+      "id": "9077f78836cd",
+      "title": "Doomerism is more exhausting than AI",
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51089986",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-28T16:29:37.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
-          "points": 30,
-          "comments": 9,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51092266"
+          "points": 61,
+          "comments": 42,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51089986"
         }
       ],
-      "normalized": 0.183,
-      "score": 1.012
-    },
-    {
-      "id": "59847627a595",
-      "title": "AI will go down as the worst invention by humankind",
-      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-      "canonicalUrl": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind",
-      "domain": "ivanca.github.io",
-      "createdAt": "2026-12-28T13:25:04.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 51,
-          "comments": 53,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51087197"
-        }
-      ],
-      "normalized": 0.35,
-      "score": 0.513
-    },
-    {
-      "id": "49b13615502c",
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "url": "https://arxiv.org/abs/2612.41334",
-      "canonicalUrl": "https://arxiv.org/abs/2612.41334",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 14,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.41334"
-        }
-      ],
-      "normalized": 0.762,
-      "score": 0.252
-    },
-    {
-      "id": "9df5920a954c",
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "url": "https://arxiv.org/abs/2612.37545",
-      "canonicalUrl": "https://arxiv.org/abs/2612.37545",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 11,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.37545"
-        }
-      ],
-      "normalized": 0.619,
-      "score": 0.205
-    },
-    {
-      "id": "daa9afdc49cb",
-      "title": "Time for Anthropic to Build the Tower",
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-      "canonicalUrl": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
-      "domain": "kevin.burke.dev",
-      "createdAt": "2026-12-28T03:57:44.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 60,
-          "comments": 59,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51081568"
-        }
-      ],
-      "normalized": 0.4,
-      "score": 0.184
-    },
-    {
-      "id": "8c2938359d34",
-      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
-      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
-      "canonicalUrl": "https://twitter.com/mgrczyk/status/2136614860826067238",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-28T03:56:36.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 59,
-          "comments": 34,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51081563"
-        }
-      ],
-      "normalized": 0.383,
-      "score": 0.176
-    },
-    {
-      "id": "dede28bd6ef2",
-      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-      "url": "https://arxiv.org/abs/2612.37753",
-      "canonicalUrl": "https://arxiv.org/abs/2612.37753",
-      "domain": "arxiv.org",
-      "createdAt": "2026-12-28T00:00:00.000Z",
-      "appearances": [
-        {
-          "source": "hf",
-          "label": "HF Papers",
-          "points": 6,
-          "comments": 0,
-          "discussionUrl": "https://huggingface.co/papers/2612.37753"
-        }
-      ],
-      "normalized": 0.524,
-      "score": 0.174
-    },
-    {
-      "id": "2439b5d51133",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "canonicalUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "domain": "epoch.ai",
-      "createdAt": "2026-12-27T13:29:24.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 431,
-          "comments": 339,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51073598"
-        }
-      ],
-      "normalized": 0.858,
-      "score": 0.147
+      "normalized": 0.408,
+      "score": 0.296
     }
   ]
 }
