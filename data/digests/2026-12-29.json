@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T19:27:39.632Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "316265e313d8",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "canonicalUrl": "https://osano.ai/words/anthropic-is-evil",
+      "domain": "osano.ai",
+      "createdAt": "2026-12-29T18:35:08.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 105,
+          "comments": 48,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51107845"
+        }
+      ],
+      "normalized": 0.542,
+      "score": 8.097
+    },
+    {
+      "id": "c1761349393f",
+      "title": "Building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "canonicalUrl": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "domain": "media.ccc.de",
+      "createdAt": "2026-12-29T16:30:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 132,
+          "comments": 13,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51106023"
+        },
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/edkzvc/small_quirky_needy_building_language"
+        }
+      ],
+      "normalized": 0.58,
+      "score": 4.884
+    },
+    {
+      "id": "50f336f457de",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "canonicalUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "domain": "blog.github.com",
+      "createdAt": "2026-12-29T16:35:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 21,
+          "comments": 0,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51106096"
+        },
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 2,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 4.353
+    },
+    {
+      "id": "ba1488b8e819",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "canonicalUrl": "https://github.com/simeronAI/marlin",
+      "domain": "github.com",
+      "createdAt": "2026-12-29T15:45:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 282,
+          "comments": 72,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51105330"
+        }
+      ],
+      "normalized": 0.763,
+      "score": 3.319
+    },
+    {
+      "id": "d67f36dfc85e",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "canonicalUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "domain": "blog.google",
+      "createdAt": "2026-12-29T14:16:35.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1107,
+          "comments": 589,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51104011"
+        }
+      ],
+      "normalized": 0.954,
+      "score": 2.742
+    },
+    {
+      "id": "267d9a2dafc2",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "canonicalUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-29T14:26:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 665,
+          "comments": 294,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51104148"
+        }
+      ],
+      "normalized": 0.908,
+      "score": 2.727
+    },
+    {
+      "id": "b32dc927a78c",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "canonicalUrl": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "domain": "reddit.com",
+      "createdAt": "2026-12-29T15:18:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 142,
+          "comments": 21,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51104907"
+        }
+      ],
+      "normalized": 0.611,
+      "score": 2.323
+    },
+    {
+      "id": "f343a8a2fbad",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "canonicalUrl": "https://kantiai.com/",
+      "domain": "kantiai.com",
+      "createdAt": "2026-12-29T14:34:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 167,
+          "comments": 66,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51104266"
+        }
+      ],
+      "normalized": 0.656,
+      "score": 2.04
+    },
+    {
+      "id": "da9042ff8e70",
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "canonicalUrl": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "domain": "web.archive.org",
+      "createdAt": "2026-12-29T16:08:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 56,
+          "comments": 14,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51105698"
+        }
+      ],
+      "normalized": 0.313,
+      "score": 1.546
+    },
+    {
+      "id": "275a1740d585",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "canonicalUrl": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "domain": "notebookcheck.net",
+      "createdAt": "2026-12-29T11:37:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 593,
+          "comments": 341,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51102198"
+        }
+      ],
+      "normalized": 0.885,
+      "score": 1.447
+    },
+    {
+      "id": "6f243d75f71e",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "canonicalUrl": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "domain": "theverge.com",
+      "createdAt": "2026-12-29T11:12:53.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 530,
+          "comments": 214,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51101985"
+        }
+      ],
+      "normalized": 0.863,
+      "score": 1.309
+    },
+    {
+      "id": "a7b7571bad22",
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "canonicalUrl": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "domain": "garymarcus.substack.com",
+      "createdAt": "2026-12-29T10:49:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 154,
+          "comments": 34,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51101800"
+        }
+      ],
+      "normalized": 0.641,
+      "score": 0.911
+    },
+    {
+      "id": "5e4be06c3920",
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "url": "https://news.ycombinator.com/item?id=51104172",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51104172",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-29T14:28:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 48,
+          "comments": 48,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51104172"
+        }
+      ],
+      "normalized": 0.252,
+      "score": 0.76
+    },
+    {
+      "id": "70c27d3bbe64",
+      "title": "UK jobs being 'devoured' by AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "canonicalUrl": "https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "domain": "theguardian.com",
+      "createdAt": "2026-12-29T10:41:16.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 70,
+          "comments": 112,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51101734"
+        }
+      ],
+      "normalized": 0.389,
+      "score": 0.54
+    },
+    {
+      "id": "8618b92c0e47",
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "canonicalUrl": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "domain": "thereader.mitpress.mit.edu",
+      "createdAt": "2026-12-29T05:47:47.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 153,
+          "comments": 80,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51099528"
+        }
+      ],
+      "normalized": 0.634,
+      "score": 0.448
+    }
+  ]
+}
