@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T18:54:15.232Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "2621724d6d3f",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "canonicalUrl": "https://jonathanlhuang.com/llms",
+      "domain": "jonathanlhuang.com",
+      "createdAt": "2026-12-30T16:38:29.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 258,
+          "comments": 38,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51120884"
+        }
+      ],
+      "normalized": 0.778,
+      "score": 5.72
+    },
+    {
+      "id": "6396aec831b3",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "canonicalUrl": "https://github.com/xraymemory/shrooms.md",
+      "domain": "github.com",
+      "createdAt": "2026-12-30T16:34:35.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 102,
+          "comments": 39,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51120843"
+        }
+      ],
+      "normalized": 0.563,
+      "score": 4.033
+    },
+    {
+      "id": "e1f30e78175d",
+      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "canonicalUrl": "https://reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
+      "domain": "reuters.com",
+      "createdAt": "2026-12-30T18:09:34.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 25,
+          "comments": 5,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51121955"
+        }
+      ],
+      "normalized": 0.135,
+      "score": 2.192
+    },
+    {
+      "id": "952ddd90eaf4",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "canonicalUrl": "https://reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+      "domain": "reuters.com",
+      "createdAt": "2026-12-30T15:42:51.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 50,
+          "comments": 27,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51120164"
+        }
+      ],
+      "normalized": 0.341,
+      "score": 1.761
+    },
+    {
+      "id": "a2911bf31dd3",
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "canonicalUrl": "https://reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing",
+      "domain": "reddit.com",
+      "createdAt": "2026-12-30T15:05:26.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 50,
+          "comments": 27,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51119693"
+        }
+      ],
+      "normalized": 0.341,
+      "score": 1.436
+    },
+    {
+      "id": "49c312667cd9",
+      "title": "Elon Musk Copied Anthropic's A.I. and Got Caught",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "canonicalUrl": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "domain": "nytimes.com",
+      "createdAt": "2026-12-30T16:00:56.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 28,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51120401"
+        }
+      ],
+      "normalized": 0.175,
+      "score": 1.003
+    },
+    {
+      "id": "634cdff1e077",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "canonicalUrl": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "domain": "theverge.com",
+      "createdAt": "2026-12-30T12:10:02.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 73,
+          "comments": 21,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51117896"
+        }
+      ],
+      "normalized": 0.452,
+      "score": 0.914
+    },
+    {
+      "id": "828a36c6bf3d",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "canonicalUrl": "https://bbc.com/news/articles/c6877pgrel7jo",
+      "domain": "bbc.com",
+      "createdAt": "2026-12-30T17:19:20.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 17,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51121343"
+        }
+      ],
+      "normalized": 0.071,
+      "score": 0.719
+    },
+    {
+      "id": "575dae7545d7",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "canonicalUrl": "https://trinkle23897.github.io/beating-neural-nets",
+      "domain": "trinkle23897.github.io",
+      "createdAt": "2026-12-30T06:35:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 271,
+          "comments": 89,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51115249"
+        }
+      ],
+      "normalized": 0.802,
+      "score": 0.666
+    },
+    {
+      "id": "5d15ba3af120",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "canonicalUrl": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "domain": "twitter.com",
+      "createdAt": "2026-12-30T04:39:27.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1235,
+          "comments": 528,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51114459"
+        }
+      ],
+      "normalized": 0.976,
+      "score": 0.646
+    },
+    {
+      "id": "c5195e41b26a",
+      "title": "Anthropic's hidden tracking tool in Claude",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "canonicalUrl": "https://axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "domain": "axios.com",
+      "createdAt": "2026-12-30T08:09:29.522Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 1,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 0.512
+    },
+    {
+      "id": "47370b258365",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://arxiv.org/abs/2612.43893",
+      "canonicalUrl": "https://arxiv.org/abs/2612.43893",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 32,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.43893"
+        }
+      ],
+      "normalized": 0.857,
+      "score": 0.36
+    },
+    {
+      "id": "2612772ccf9b",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.45943",
+      "canonicalUrl": "https://arxiv.org/abs/2612.45943",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 13,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.45943"
+        }
+      ],
+      "normalized": 0.686,
+      "score": 0.288
+    },
+    {
+      "id": "316265e313d8",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "canonicalUrl": "https://osano.ai/words/anthropic-is-evil",
+      "domain": "osano.ai",
+      "createdAt": "2026-12-29T18:35:08.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 762,
+          "comments": 357,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51107845"
+        }
+      ],
+      "normalized": 0.944,
+      "score": 0.262
+    },
+    {
+      "id": "308b29644a28",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "url": "https://arxiv.org/abs/2612.46239",
+      "canonicalUrl": "https://arxiv.org/abs/2612.46239",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 9,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.46239"
+        }
+      ],
+      "normalized": 0.571,
+      "score": 0.24
+    }
+  ]
+}
