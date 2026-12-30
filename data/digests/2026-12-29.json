@@ -1,26 +1,235 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T19:27:39.632Z",
+  "generatedAt": "2026-12-30T04:56:37.437Z",
   "windowHours": 36,
   "stories": [
     {
-      "id": "316265e313d8",
-      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "canonicalUrl": "https://osano.ai/words/anthropic-is-evil",
-      "domain": "osano.ai",
-      "createdAt": "2026-12-29T18:35:08.000Z",
+      "id": "8b2c1a0b2466",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "canonicalUrl": "https://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "domain": "schwitzsplinters.blogspot.com",
+      "createdAt": "2026-12-30T01:09:28.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 138,
+          "comments": 146,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51112813"
+        }
+      ],
+      "normalized": 0.653,
+      "score": 2.772
+    },
+    {
+      "id": "8dd095b9509e",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.43788",
+      "canonicalUrl": "https://arxiv.org/abs/2612.43788",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 22,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.43788"
+        }
+      ],
+      "normalized": 0.9,
+      "score": 2.75
+    },
+    {
+      "id": "0dcc0d3d604a",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://arxiv.org/abs/2612.44245",
+      "canonicalUrl": "https://arxiv.org/abs/2612.44245",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 16,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.44245"
+        }
+      ],
+      "normalized": 0.85,
+      "score": 2.597
+    },
+    {
+      "id": "adfd2db599be",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "url": "https://arxiv.org/abs/2612.45443",
+      "canonicalUrl": "https://arxiv.org/abs/2612.45443",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 15,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.45443"
+        }
+      ],
+      "normalized": 0.8,
+      "score": 2.445
+    },
+    {
+      "id": "677072b70fbe",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "canonicalUrl": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "domain": "soullessmusic.com",
+      "createdAt": "2026-12-30T02:47:06.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 52,
+          "comments": 54,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51113632"
+        }
+      ],
+      "normalized": 0.307,
+      "score": 2.358
+    },
+    {
+      "id": "397838f231dd",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.37570",
+      "canonicalUrl": "https://arxiv.org/abs/2612.37570",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.37570"
+        }
+      ],
+      "normalized": 0.7,
+      "score": 2.139
+    },
+    {
+      "id": "d1e87d4ba6d8",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "url": "https://arxiv.org/abs/2612.43752",
+      "canonicalUrl": "https://arxiv.org/abs/2612.43752",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 11,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.43752"
+        }
+      ],
+      "normalized": 0.65,
+      "score": 1.986
+    },
+    {
+      "id": "de126e387041",
+      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "url": "https://arxiv.org/abs/2612.46746",
+      "canonicalUrl": "https://arxiv.org/abs/2612.46746",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 9,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.46746"
+        }
+      ],
+      "normalized": 0.575,
+      "score": 1.757
+    },
+    {
+      "id": "04e2405cb6fa",
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "url": "https://arxiv.org/abs/2612.46070",
+      "canonicalUrl": "https://arxiv.org/abs/2612.46070",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 6,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.46070"
+        }
+      ],
+      "normalized": 0.425,
+      "score": 1.299
+    },
+    {
+      "id": "b35e3a96d20e",
+      "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "canonicalUrl": "https://nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "domain": "nytimes.com",
+      "createdAt": "2026-12-29T20:48:02.000Z",
       "appearances": [
         {
           "source": "hn",
           "label": "HN",
           "points": 105,
-          "comments": 48,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51107845"
+          "comments": 28,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51109732"
         }
       ],
-      "normalized": 0.542,
-      "score": 8.097
+      "normalized": 0.587,
+      "score": 0.906
+    },
+    {
+      "id": "ebeca87cef0f",
+      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.40603",
+      "canonicalUrl": "https://arxiv.org/abs/2612.40603",
+      "domain": "arxiv.org",
+      "createdAt": "2026-12-30T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.40603"
+        }
+      ],
+      "normalized": 0.275,
+      "score": 0.84
+    },
+    {
+      "id": "ef66efe2cc6d",
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "canonicalUrl": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "domain": "daringfireball.net",
+      "createdAt": "2026-12-29T20:46:58.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 96,
+          "comments": 23,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51109718"
+        }
+      ],
+      "normalized": 0.533,
+      "score": 0.821
     },
     {
       "id": "c1761349393f",
@@ -46,7 +255,26 @@
         }
       ],
       "normalized": 0.58,
-      "score": 4.884
+      "score": 0.712
+    },
+    {
+      "id": "6766a1fcc3a8",
+      "title": "Opus 5.6 refuses to write Umber Finch",
+      "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+      "canonicalUrl": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+      "domain": "claude.ai",
+      "createdAt": "2026-12-29T20:34:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 85,
+          "comments": 22,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51109563"
+        }
+      ],
+      "normalized": 0.473,
+      "score": 0.704
     },
     {
       "id": "50f336f457de",
@@ -72,235 +300,7 @@
         }
       ],
       "normalized": 0.5,
-      "score": 4.353
-    },
-    {
-      "id": "ba1488b8e819",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "canonicalUrl": "https://github.com/simeronAI/marlin",
-      "domain": "github.com",
-      "createdAt": "2026-12-29T15:45:09.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 282,
-          "comments": 72,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51105330"
-        }
-      ],
-      "normalized": 0.763,
-      "score": 3.319
-    },
-    {
-      "id": "d67f36dfc85e",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "canonicalUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "domain": "blog.google",
-      "createdAt": "2026-12-29T14:16:35.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 1107,
-          "comments": 589,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51104011"
-        }
-      ],
-      "normalized": 0.954,
-      "score": 2.742
-    },
-    {
-      "id": "267d9a2dafc2",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "canonicalUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "domain": "twitter.com",
-      "createdAt": "2026-12-29T14:26:54.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 665,
-          "comments": 294,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51104148"
-        }
-      ],
-      "normalized": 0.908,
-      "score": 2.727
-    },
-    {
-      "id": "b32dc927a78c",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "canonicalUrl": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-      "domain": "reddit.com",
-      "createdAt": "2026-12-29T15:18:47.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 142,
-          "comments": 21,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51104907"
-        }
-      ],
-      "normalized": 0.611,
-      "score": 2.323
-    },
-    {
-      "id": "f343a8a2fbad",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
-      "canonicalUrl": "https://kantiai.com/",
-      "domain": "kantiai.com",
-      "createdAt": "2026-12-29T14:34:56.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 167,
-          "comments": 66,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51104266"
-        }
-      ],
-      "normalized": 0.656,
-      "score": 2.04
-    },
-    {
-      "id": "da9042ff8e70",
-      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
-      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
-      "canonicalUrl": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
-      "domain": "web.archive.org",
-      "createdAt": "2026-12-29T16:08:33.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 56,
-          "comments": 14,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51105698"
-        }
-      ],
-      "normalized": 0.313,
-      "score": 1.546
-    },
-    {
-      "id": "275a1740d585",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "canonicalUrl": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "domain": "notebookcheck.net",
-      "createdAt": "2026-12-29T11:37:46.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 593,
-          "comments": 341,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51102198"
-        }
-      ],
-      "normalized": 0.885,
-      "score": 1.447
-    },
-    {
-      "id": "6f243d75f71e",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "canonicalUrl": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "domain": "theverge.com",
-      "createdAt": "2026-12-29T11:12:53.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 530,
-          "comments": 214,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51101985"
-        }
-      ],
-      "normalized": 0.863,
-      "score": 1.309
-    },
-    {
-      "id": "a7b7571bad22",
-      "title": "Anthropic has lost the plot",
-      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "canonicalUrl": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "domain": "garymarcus.substack.com",
-      "createdAt": "2026-12-29T10:49:54.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 154,
-          "comments": 34,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51101800"
-        }
-      ],
-      "normalized": 0.641,
-      "score": 0.911
-    },
-    {
-      "id": "5e4be06c3920",
-      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-      "url": "https://news.ycombinator.com/item?id=51104172",
-      "canonicalUrl": "https://news.ycombinator.com/item?id=51104172",
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-12-29T14:28:09.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 48,
-          "comments": 48,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51104172"
-        }
-      ],
-      "normalized": 0.252,
-      "score": 0.76
-    },
-    {
-      "id": "70c27d3bbe64",
-      "title": "UK jobs being 'devoured' by AI",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "canonicalUrl": "https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "domain": "theguardian.com",
-      "createdAt": "2026-12-29T10:41:16.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 70,
-          "comments": 112,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51101734"
-        }
-      ],
-      "normalized": 0.389,
-      "score": 0.54
-    },
-    {
-      "id": "8618b92c0e47",
-      "title": "AI is making everything sound the same",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "canonicalUrl": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
-      "domain": "thereader.mitpress.mit.edu",
-      "createdAt": "2026-12-29T05:47:47.000Z",
-      "appearances": [
-        {
-          "source": "hn",
-          "label": "HN",
-          "points": 153,
-          "comments": 80,
-          "discussionUrl": "https://news.ycombinator.com/item?id=51099528"
-        }
-      ],
-      "normalized": 0.634,
-      "score": 0.448
+      "score": 0.621
     }
   ]
 }
