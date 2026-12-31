@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T19:18:02.806Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "d4ba8511066d",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "canonicalUrl": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "domain": "github.com",
+      "createdAt": "2026-12-31T19:00:34.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 74,
+          "comments": 7,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51137223"
+        }
+      ],
+      "normalized": 0.372,
+      "score": 8.356
+    },
+    {
+      "id": "1f3e04429abe",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "canonicalUrl": "https://youtube.com/watch?v=ec9bL6xDotI",
+      "domain": "youtube.com",
+      "createdAt": "2026-12-31T16:59:06.664Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 3,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 3.597
+    },
+    {
+      "id": "4ec137916908",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "canonicalUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "domain": "mooth.ai",
+      "createdAt": "2026-12-31T15:01:25.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 983,
+          "comments": 358,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51133672"
+        }
+      ],
+      "normalized": 0.965,
+      "score": 3.535
+    },
+    {
+      "id": "bef2c5567b9c",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "canonicalUrl": "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "domain": "tomshardware.com",
+      "createdAt": "2026-12-31T16:22:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 123,
+          "comments": 14,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51134890"
+        }
+      ],
+      "normalized": 0.558,
+      "score": 3.159
+    },
+    {
+      "id": "c0031e9907d3",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "canonicalUrl": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+      "domain": "247wallst.com",
+      "createdAt": "2026-12-31T15:09:24.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 190,
+          "comments": 190,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51133791"
+        }
+      ],
+      "normalized": 0.69,
+      "score": 2.629
+    },
+    {
+      "id": "6813f5359c9e",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "canonicalUrl": "https://brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "domain": "brendangregg.com",
+      "createdAt": "2026-12-31T12:15:39.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 214,
+          "comments": 36,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51131787"
+        },
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 1,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/8w3ymm/performance_prompts"
+        }
+      ],
+      "normalized": 0.752,
+      "score": 2.145
+    },
+    {
+      "id": "fd82ef929fc6",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "canonicalUrl": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+      "domain": "wwws.nightwatchcybersecurity.com",
+      "createdAt": "2026-12-31T14:04:36.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 173,
+          "comments": 106,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51132881"
+        }
+      ],
+      "normalized": 0.664,
+      "score": 1.889
+    },
+    {
+      "id": "48df318a4ebf",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "canonicalUrl": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "domain": "x.com",
+      "createdAt": "2026-12-31T16:34:00.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 56,
+          "comments": 52,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51135083"
+        }
+      ],
+      "normalized": 0.274,
+      "score": 1.671
+    },
+    {
+      "id": "19fe9ed6aa44",
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "canonicalUrl": "https://claude-safety-audit.hambonethewise.workers.dev/",
+      "domain": "claude-safety-audit.hambonethewise.workers.dev",
+      "createdAt": "2026-12-31T13:49:01.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 91,
+          "comments": 25,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51132673"
+        }
+      ],
+      "normalized": 0.442,
+      "score": 1.182
+    },
+    {
+      "id": "30ad3e9051d1",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "canonicalUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "domain": "github.com",
+      "createdAt": "2026-12-31T08:50:46.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 1277,
+          "comments": 424,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51130170"
+        }
+      ],
+      "normalized": 0.991,
+      "score": 1.058
+    },
+    {
+      "id": "59a42502f575",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "canonicalUrl": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "domain": "tamilguardian.com",
+      "createdAt": "2026-12-31T09:16:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 451,
+          "comments": 453,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51130327"
+        }
+      ],
+      "normalized": 0.876,
+      "score": 0.996
+    },
+    {
+      "id": "f0f5e73fa2f2",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "canonicalUrl": "https://gnu.org/philosophy/tentative-no-llm-code.html",
+      "domain": "gnu.org",
+      "createdAt": "2026-12-31T12:16:33.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 95,
+          "comments": 99,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51131794"
+        }
+      ],
+      "normalized": 0.46,
+      "score": 0.877
+    },
+    {
+      "id": "5217b11db7ee",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "canonicalUrl": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "domain": "reclaimthenet.org",
+      "createdAt": "2026-12-31T08:00:01.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 178,
+          "comments": 96,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51129875"
+        }
+      ],
+      "normalized": 0.681,
+      "score": 0.646
+    },
+    {
+      "id": "390e8a7e6904",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "canonicalUrl": "https://declauding.org/",
+      "domain": "declauding.org",
+      "createdAt": "2026-12-31T04:22:03.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 280,
+          "comments": 43,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51128612"
+        }
+      ],
+      "normalized": 0.814,
+      "score": 0.5
+    },
+    {
+      "id": "734c8aa3dd4a",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51130664",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-12-31T09:58:59.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 67,
+          "comments": 25,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51130664"
+        }
+      ],
+      "normalized": 0.327,
+      "score": 0.415
+    }
+  ]
+}
