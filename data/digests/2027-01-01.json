@@ -1,0 +1,292 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T19:16:32.585Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "bc7e0618687f",
+      "title": "Doing more with less in the age of AI",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "canonicalUrl": "https://paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai",
+      "domain": "paulox.net",
+      "createdAt": "2027-01-01T18:20:05.758Z",
+      "appearances": [
+        {
+          "source": "lobsters",
+          "label": "Lobsters",
+          "points": 1,
+          "comments": 0,
+          "discussionUrl": "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai"
+        }
+      ],
+      "normalized": 0.5,
+      "score": 7.174
+    },
+    {
+      "id": "776a445a0991",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "canonicalUrl": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "domain": "lesswrong.com",
+      "createdAt": "2027-01-01T16:38:30.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 115,
+          "comments": 31,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51148557"
+        }
+      ],
+      "normalized": 0.563,
+      "score": 3.56
+    },
+    {
+      "id": "c988cf4f6af0",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "canonicalUrl": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "domain": "thereader.mitpress.mit.edu",
+      "createdAt": "2027-01-01T15:04:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 350,
+          "comments": 287,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51147543"
+        }
+      ],
+      "normalized": 0.844,
+      "score": 3.166
+    },
+    {
+      "id": "0d418c92aa20",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "canonicalUrl": "https://timjansen.id/p/feed/post/21",
+      "domain": "timjansen.id",
+      "createdAt": "2027-01-01T15:42:20.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 173,
+          "comments": 118,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51147905"
+        }
+      ],
+      "normalized": 0.672,
+      "score": 3.053
+    },
+    {
+      "id": "a3ddbb634769",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "canonicalUrl": "https://twitter.com/Senerman/status/2138786177440219534",
+      "domain": "twitter.com",
+      "createdAt": "2027-01-01T17:37:41.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 52,
+          "comments": 12,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51149357"
+        }
+      ],
+      "normalized": 0.305,
+      "score": 2.966
+    },
+    {
+      "id": "bf144c40343e",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "canonicalUrl": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "domain": "forum.paradoxplaza.com",
+      "createdAt": "2027-01-01T16:24:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 65,
+          "comments": 72,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51148392"
+        }
+      ],
+      "normalized": 0.359,
+      "score": 2.082
+    },
+    {
+      "id": "21f74f94fecf",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51145835",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2027-01-01T12:02:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 385,
+          "comments": 247,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51145835"
+        }
+      ],
+      "normalized": 0.867,
+      "score": 1.587
+    },
+    {
+      "id": "685864ff4a58",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "canonicalUrl": "https://github.com/dimentary/dino-mp4",
+      "domain": "github.com",
+      "createdAt": "2027-01-01T15:29:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 55,
+          "comments": 4,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51147777"
+        }
+      ],
+      "normalized": 0.336,
+      "score": 1.43
+    },
+    {
+      "id": "a4b09ac8ea2b",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "canonicalUrl": "https://news.ycombinator.com/item?id=51146328",
+      "domain": "news.ycombinator.com",
+      "createdAt": "2027-01-01T13:04:49.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 148,
+          "comments": 316,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51146328"
+        }
+      ],
+      "normalized": 0.625,
+      "score": 1.417
+    },
+    {
+      "id": "774bc38cec7a",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "canonicalUrl": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "domain": "theverge.com",
+      "createdAt": "2027-01-01T17:20:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 25,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51149095"
+        }
+      ],
+      "normalized": 0.055,
+      "score": 0.465
+    },
+    {
+      "id": "580acbe29f49",
+      "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+      "url": "https://awfulaitools.com/blog2",
+      "canonicalUrl": "https://awfulaitools.com/blog2",
+      "domain": "awfulaitools.com",
+      "createdAt": "2027-01-01T15:59:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 28,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51148096"
+        }
+      ],
+      "normalized": 0.086,
+      "score": 0.43
+    },
+    {
+      "id": "cc7e8e18758b",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://arxiv.org/abs/2612.51192",
+      "canonicalUrl": "https://arxiv.org/abs/2612.51192",
+      "domain": "arxiv.org",
+      "createdAt": "2027-01-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 26,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.51192"
+        }
+      ],
+      "normalized": 0.929,
+      "score": 0.378
+    },
+    {
+      "id": "f411e45ff2fc",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://arxiv.org/abs/2612.51119",
+      "canonicalUrl": "https://arxiv.org/abs/2612.51119",
+      "domain": "arxiv.org",
+      "createdAt": "2027-01-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 20,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.51119"
+        }
+      ],
+      "normalized": 0.786,
+      "score": 0.32
+    },
+    {
+      "id": "9ba5edb74cea",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://arxiv.org/abs/2612.47935",
+      "canonicalUrl": "https://arxiv.org/abs/2612.47935",
+      "domain": "arxiv.org",
+      "createdAt": "2027-01-01T00:00:00.000Z",
+      "appearances": [
+        {
+          "source": "hf",
+          "label": "HF Papers",
+          "points": 12,
+          "comments": 0,
+          "discussionUrl": "https://huggingface.co/papers/2612.47935"
+        }
+      ],
+      "normalized": 0.714,
+      "score": 0.291
+    },
+    {
+      "id": "d4ba8511066d",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "canonicalUrl": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "domain": "github.com",
+      "createdAt": "2026-12-31T19:00:34.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 334,
+          "comments": 177,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51137223"
+        }
+      ],
+      "normalized": 0.836,
+      "score": 0.233
+    }
+  ]
+}
