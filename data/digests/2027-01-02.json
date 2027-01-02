@@ -1,0 +1,292 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T17:44:24.629Z",
+  "windowHours": 36,
+  "stories": [
+    {
+      "id": "1bb0fa0357dd",
+      "title": "AI doesn't seem to have lifted productivity",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "canonicalUrl": "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "domain": "economist.com",
+      "createdAt": "2027-01-02T16:32:42.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 140,
+          "comments": 193,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51161766"
+        }
+      ],
+      "normalized": 0.635,
+      "score": 7.852
+    },
+    {
+      "id": "18fd5790a590",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "canonicalUrl": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server",
+      "domain": "blog.georgovassilis.com",
+      "createdAt": "2027-01-02T15:19:13.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 79,
+          "comments": 63,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51160922"
+        }
+      ],
+      "normalized": 0.479,
+      "score": 3.302
+    },
+    {
+      "id": "6b613a10a0f0",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "canonicalUrl": "https://bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "domain": "bloomberg.com",
+      "createdAt": "2027-01-02T15:07:19.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 62,
+          "comments": 25,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51160796"
+        }
+      ],
+      "normalized": 0.385,
+      "score": 2.454
+    },
+    {
+      "id": "801642025b24",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "canonicalUrl": "https://data.pewdiepie.com/",
+      "domain": "data.pewdiepie.com",
+      "createdAt": "2027-01-02T11:58:16.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 184,
+          "comments": 163,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51159124"
+        }
+      ],
+      "normalized": 0.667,
+      "score": 1.664
+    },
+    {
+      "id": "d35dfff3e1d2",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "canonicalUrl": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "domain": "cacm.acm.org",
+      "createdAt": "2027-01-02T11:48:35.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 48,
+          "comments": 52,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51159069"
+        }
+      ],
+      "normalized": 0.302,
+      "score": 0.727
+    },
+    {
+      "id": "a3ddbb634769",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "canonicalUrl": "https://twitter.com/Senerman/status/2138786177440219534",
+      "domain": "twitter.com",
+      "createdAt": "2027-01-01T17:37:41.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 326,
+          "comments": 107,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51149357"
+        }
+      ],
+      "normalized": 0.792,
+      "score": 0.223
+    },
+    {
+      "id": "bf144c40343e",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "canonicalUrl": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "domain": "forum.paradoxplaza.com",
+      "createdAt": "2027-01-01T16:24:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 122,
+          "comments": 165,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51148392"
+        }
+      ],
+      "normalized": 0.604,
+      "score": 0.157
+    },
+    {
+      "id": "685864ff4a58",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "canonicalUrl": "https://github.com/dimentary/dino-mp4",
+      "domain": "github.com",
+      "createdAt": "2027-01-01T15:29:57.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 94,
+          "comments": 6,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51147777"
+        }
+      ],
+      "normalized": 0.521,
+      "score": 0.127
+    },
+    {
+      "id": "774bc38cec7a",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "canonicalUrl": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "domain": "theverge.com",
+      "createdAt": "2027-01-01T17:20:37.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 71,
+          "comments": 13,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51149095"
+        }
+      ],
+      "normalized": 0.438,
+      "score": 0.121
+    },
+    {
+      "id": "580acbe29f49",
+      "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+      "url": "https://awfulaitools.com/blog2",
+      "canonicalUrl": "https://awfulaitools.com/blog2",
+      "domain": "awfulaitools.com",
+      "createdAt": "2027-01-01T15:59:54.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 49,
+          "comments": 4,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51148096"
+        }
+      ],
+      "normalized": 0.313,
+      "score": 0.079
+    },
+    {
+      "id": "c40e0b0d9038",
+      "title": "Grok 5 has more horrendous terms than Anthropic",
+      "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+      "canonicalUrl": "https://twitter.com/digitalnoah/status/2139037363905220667",
+      "domain": "twitter.com",
+      "createdAt": "2027-01-01T22:10:32.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 29,
+          "comments": 3,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51152869"
+        }
+      ],
+      "normalized": 0.115,
+      "score": 0.046
+    },
+    {
+      "id": "0196a0ab860b",
+      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "canonicalUrl": "https://businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "domain": "businessinsider.com",
+      "createdAt": "2027-01-01T06:52:09.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 44,
+          "comments": 7,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51143717"
+        }
+      ],
+      "normalized": 0.281,
+      "score": 0.043
+    },
+    {
+      "id": "0de765d30f9f",
+      "title": "Porkbun's AI-generated blog post shilling for .web",
+      "url": "https://porkbun.com/tld/web",
+      "canonicalUrl": "https://porkbun.com/tld/web",
+      "domain": "porkbun.com",
+      "createdAt": "2027-01-01T22:43:18.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 23,
+          "comments": 8,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51153249"
+        }
+      ],
+      "normalized": 0.052,
+      "score": 0.022
+    },
+    {
+      "id": "3ef4e8610f86",
+      "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On",
+      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "canonicalUrl": "https://nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "domain": "nytimes.com",
+      "createdAt": "2027-01-02T01:06:51.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 14,
+          "comments": 2,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51154750"
+        }
+      ],
+      "normalized": 0.021,
+      "score": 0.011
+    },
+    {
+      "id": "f8d41468845f",
+      "title": "A modest proposal: Leave the AI out of email",
+      "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/",
+      "canonicalUrl": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email",
+      "domain": "sixcolors.com",
+      "createdAt": "2027-01-01T21:21:52.000Z",
+      "appearances": [
+        {
+          "source": "hn",
+          "label": "HN",
+          "points": 14,
+          "comments": 1,
+          "discussionUrl": "https://news.ycombinator.com/item?id=51152371"
+        }
+      ],
+      "normalized": 0.021,
+      "score": 0.008
+    }
+  ]
+}
